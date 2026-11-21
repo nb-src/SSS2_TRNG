@@ -1,4 +1,4 @@
-CC = gcc
+CC = gcc -static
 GCCFLAGS = -c -Wall
 ROOTDIR = .
 SRCDIR = $(ROOTDIR)/src
