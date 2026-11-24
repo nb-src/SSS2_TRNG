@@ -1,0 +1,10 @@
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: /tools/Xilinx/Vivado/2022.2/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 --maxdelay -L xil_defaultlib -L simprims_ver -L secureip --snapshot neoTRNG_tb_time_synth -transport_int_delays -pulse_r 0 -pulse_int_r 0 -pulse_e 0 -pulse_int_e 0 xil_defaultlib.neoTRNG_tb xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+ERROR: [VRFC 10-3146] binding entity '\neoTRNG\' does not have generic 'num_cells' [/home/abish/project_2/project_1test/project_1test.srcs/sim_1/new/sim.vhd:14]
+ERROR: [VRFC 10-3146] binding entity '\neoTRNG\' does not have generic 'num_inv_start' [/home/abish/project_2/project_1test/project_1test.srcs/sim_1/new/sim.vhd:15]
+ERROR: [VRFC 10-3146] binding entity '\neoTRNG\' does not have generic 'sim_mode' [/home/abish/project_2/project_1test/project_1test.srcs/sim_1/new/sim.vhd:16]
+ERROR: [XSIM 43-3322] Static elaboration of top level Verilog design unit(s) in library work failed.

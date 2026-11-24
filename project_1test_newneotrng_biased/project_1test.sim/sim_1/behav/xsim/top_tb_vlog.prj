@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../project_1test.gen/sources_1/bd/design_1/ipshared/ec67/hdl" --include "../../../../project_1test.gen/sources_1/bd/design_1/ipshared/ee60/hdl" --include "../../../../project_1test.gen/sources_1/bd/design_1/ipshared/f0b6/hdl/verilog" --include "../../../../project_1test.gen/sources_1/bd/design_1/ipshared/66be/hdl/verilog" --include "/opt/vivado/Vivado/2022.2/data/xilinx_vip/include" \
+"../../../../project_1test.gen/sources_1/ip/blk_mem_gen_0/sim/blk_mem_gen_0.v" \
+"../../../../project_1test.srcs/sources_1/new/bridge.v" \
+"../../../../project_1test.srcs/sources_1/new/top.v" \
+"../../../../project_1test.srcs/sim_1/new/toptest.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
