@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../project_1test.gen/sources_1/ip/blk_mem_gen_0/sim/blk_mem_gen_0.v" \
+"../../../../project_1test.srcs/sources_1/new/bridge.v" \
+"../../../../project_1test.srcs/sources_1/new/top.v" \
+"../../../../project_1test.srcs/sim_1/new/toptest.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

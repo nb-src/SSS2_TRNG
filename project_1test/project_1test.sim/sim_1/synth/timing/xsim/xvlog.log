@@ -1,0 +1,6 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/abish/project_2/project_1test/project_1test.sim/sim_1/synth/timing/xsim/neoTRNG_tb_time_synth.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module neoTRNG
+INFO: [VRFC 10-311] analyzing module neoTRNG_cell
+INFO: [VRFC 10-311] analyzing module neoTRNG_cell__parameterized1
+INFO: [VRFC 10-311] analyzing module neoTRNG_cell__parameterized3
+INFO: [VRFC 10-311] analyzing module glbl
