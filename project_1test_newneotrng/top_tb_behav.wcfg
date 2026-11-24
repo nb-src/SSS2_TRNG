@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="top_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="top_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="6,005.570000 us"></ZoomStartTime>
+      <ZoomEndTime time="6,017.090001 us"></ZoomEndTime>
+      <Cursor1Time time="6,015.170000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="236"></NameColumnWidth>
+      <ValueColumnWidth column_width="107"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="11" />
+   <wvobject type="logic" fp_name="/top_tb/clk">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/top_tb/reset_n">
+      <obj_property name="ElementShortName">reset_n</obj_property>
+      <obj_property name="ObjectShortName">reset_n</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/top_tb/enable_trng">
+      <obj_property name="ElementShortName">enable_trng</obj_property>
+      <obj_property name="ObjectShortName">enable_trng</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/top_tb/SIM_MODE">
+      <obj_property name="ElementShortName">SIM_MODE</obj_property>
+      <obj_property name="ObjectShortName">SIM_MODE</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/top_tb/uut/neo_valid">
+      <obj_property name="ElementShortName">neo_valid</obj_property>
+      <obj_property name="ObjectShortName">neo_valid</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/top_tb/uut/neo_data_out">
+      <obj_property name="ElementShortName">neo_data_out[7:0]</obj_property>
+      <obj_property name="ObjectShortName">neo_data_out[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/top_tb/uut/bram_dinb">
+      <obj_property name="ElementShortName">bram_dinb[31:0]</obj_property>
+      <obj_property name="ObjectShortName">bram_dinb[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/top_tb/uut/bram_web">
+      <obj_property name="ElementShortName">bram_web[3:0]</obj_property>
+      <obj_property name="ObjectShortName">bram_web[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/top_tb/uut/bram_enb">
+      <obj_property name="ElementShortName">bram_enb</obj_property>
+      <obj_property name="ObjectShortName">bram_enb</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/top_tb/uut/bram_addrb">
+      <obj_property name="ElementShortName">bram_addrb[31:0]</obj_property>
+      <obj_property name="ObjectShortName">bram_addrb[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/top_tb/uut/bram_inst/douta">
+      <obj_property name="ElementShortName">douta[31:0]</obj_property>
+      <obj_property name="ObjectShortName">douta[31:0]</obj_property>
+   </wvobject>
+</wave_config>

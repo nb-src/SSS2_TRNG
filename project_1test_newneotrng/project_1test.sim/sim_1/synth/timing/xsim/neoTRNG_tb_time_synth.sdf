@@ -1,0 +1,2158 @@
+(DELAYFILE 
+(SDFVERSION "3.0" )
+(DESIGN "neoTRNG")
+(DATE "Fri Nov 29 12:04:39 2024")
+(VENDOR "XILINX")
+(PROGRAM "Vivado")
+(VERSION "2022.2")
+(DIVIDER /)
+(TIMESCALE 1ps)
+(CELL 
+  (CELLTYPE "BUFG")
+  (INSTANCE clk_i_IBUF_BUFG_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (91.0:101.0:101.0) (91.0:101.0:101.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE clk_i_IBUF_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (838.1:971.7:971.7) (838.1:971.7:971.7))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "OBUF")
+  (INSTANCE data_o_OBUF\[0\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (2477.2:2633.5:2633.5) (2477.2:2633.5:2633.5))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "OBUF")
+  (INSTANCE data_o_OBUF\[1\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (2477.2:2633.5:2633.5) (2477.2:2633.5:2633.5))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "OBUF")
+  (INSTANCE data_o_OBUF\[2\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (2477.2:2633.5:2633.5) (2477.2:2633.5:2633.5))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "OBUF")
+  (INSTANCE data_o_OBUF\[3\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (2477.2:2633.5:2633.5) (2477.2:2633.5:2633.5))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "OBUF")
+  (INSTANCE data_o_OBUF\[4\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (2477.2:2633.5:2633.5) (2477.2:2633.5:2633.5))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "OBUF")
+  (INSTANCE data_o_OBUF\[5\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (2477.2:2633.5:2633.5) (2477.2:2633.5:2633.5))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "OBUF")
+  (INSTANCE data_o_OBUF\[6\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (2477.2:2633.5:2633.5) (2477.2:2633.5:2633.5))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "OBUF")
+  (INSTANCE data_o_OBUF\[7\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (2477.2:2633.5:2633.5) (2477.2:2633.5:2633.5))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE debias_sreg_reg\[0\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE debias_sreg_reg\[1\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE debias_state_reg)
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE enable_i_IBUF_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (838.1:971.7:971.7) (838.1:971.7:971.7))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__0)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[0\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[1\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[2\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[3\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[4\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sync_reg\[0\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sync_reg\[1\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT3")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/debias_sreg\[0\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I2 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I1 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_1__0)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]_i_1__0)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]_i_1__0)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]_i_1__0)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]_i_1__0)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[5\]\.latch_reg\[5\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[5\]\.latch_reg\[5\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[6\]\.latch_reg\[6\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[6\]\.latch_reg\[6\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[0\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[1\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[2\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[3\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[4\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[5\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[6\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sync_reg\[0\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sync_reg\[1\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT2")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/debias_state_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I1 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_1__1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]_i_1__1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]_i_1__1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]_i_1__1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]_i_1__1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[5\]\.latch_reg\[5\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[5\]\.latch_reg\[5\]_i_1__0)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[6\]\.latch_reg\[6\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[6\]\.latch_reg\[6\]_i_1__0)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[7\]\.latch_reg\[7\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[7\]\.latch_reg\[7\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[8\]\.latch_reg\[8\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (645.0:800.0:800.0))
+      (IOPATH G Q (378.0:469.0:469.0) (378.0:469.0:469.0))
+      (IOPATH GE Q (415.0:514.0:514.0) (415.0:514.0:514.0))
+      (IOPATH D Q (214.0:265.0:265.0) (214.0:265.0:265.0))
+    )
+  )
+    (TIMINGCHECK
+      (RECREM (negedge CLR) (negedge G) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (negedge G) (-78.0:-64.0:-64.0) (262.0:262.0:262.0))
+      (SETUPHOLD (posedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge GE) (negedge G) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[8\]\.latch_reg\[8\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT1")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[0\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[1\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[2\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[3\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[4\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[5\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[6\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[7\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[8\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sync_reg\[0\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sync_reg\[1\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE rstn_i_IBUF_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (838.1:971.7:971.7) (838.1:971.7:971.7))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT3")
+  (INSTANCE sample_cnt\[0\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I2 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I1 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT4")
+  (INSTANCE sample_cnt\[1\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I3 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I2 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I1 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT5")
+  (INSTANCE sample_cnt\[2\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I4 O (93.0:116.0:116.0) (93.0:116.0:116.0))
+      (IOPATH I3 O (121.0:150.0:150.0) (121.0:150.0:150.0))
+      (IOPATH I2 O (120.0:148.0:148.0) (120.0:148.0:148.0))
+      (IOPATH I1 O (118.0:146.0:146.0) (118.0:146.0:146.0))
+      (IOPATH I0 O (121.0:150.0:150.0) (121.0:150.0:150.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT6")
+  (INSTANCE sample_cnt\[3\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I5 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I4 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I3 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I2 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I1 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT6")
+  (INSTANCE sample_cnt\[4\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I5 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I4 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I3 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I2 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I1 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT2")
+  (INSTANCE sample_cnt\[4\]_i_2)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I1 O (93.0:116.0:116.0) (93.0:116.0:116.0))
+      (IOPATH I0 O (121.0:150.0:150.0) (121.0:150.0:150.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT4")
+  (INSTANCE sample_cnt\[5\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I3 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I2 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I1 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT4")
+  (INSTANCE sample_cnt\[6\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I3 O (121.0:150.0:150.0) (121.0:150.0:150.0))
+      (IOPATH I2 O (120.0:148.0:148.0) (120.0:148.0:148.0))
+      (IOPATH I1 O (93.0:116.0:116.0) (93.0:116.0:116.0))
+      (IOPATH I0 O (118.0:146.0:146.0) (118.0:146.0:146.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT5")
+  (INSTANCE sample_cnt\[6\]_i_2)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I4 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I3 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I2 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I1 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE sample_cnt_reg\[0\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE sample_cnt_reg\[1\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE sample_cnt_reg\[2\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE sample_cnt_reg\[3\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE sample_cnt_reg\[4\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE sample_cnt_reg\[5\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE sample_cnt_reg\[6\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE sample_en_reg)
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "LUT4")
+  (INSTANCE sample_sreg\[0\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I3 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I2 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I1 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT3")
+  (INSTANCE sample_sreg\[1\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I2 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I1 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT3")
+  (INSTANCE sample_sreg\[2\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I2 O (93.0:116.0:116.0) (93.0:116.0:116.0))
+      (IOPATH I1 O (121.0:150.0:150.0) (121.0:150.0:150.0))
+      (IOPATH I0 O (120.0:148.0:148.0) (120.0:148.0:148.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT3")
+  (INSTANCE sample_sreg\[3\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I2 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I1 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT3")
+  (INSTANCE sample_sreg\[4\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I2 O (93.0:116.0:116.0) (93.0:116.0:116.0))
+      (IOPATH I1 O (121.0:150.0:150.0) (121.0:150.0:150.0))
+      (IOPATH I0 O (120.0:148.0:148.0) (120.0:148.0:148.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT3")
+  (INSTANCE sample_sreg\[5\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I2 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I1 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT3")
+  (INSTANCE sample_sreg\[6\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I2 O (93.0:116.0:116.0) (93.0:116.0:116.0))
+      (IOPATH I1 O (121.0:150.0:150.0) (121.0:150.0:150.0))
+      (IOPATH I0 O (120.0:148.0:148.0) (120.0:148.0:148.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT5")
+  (INSTANCE sample_sreg\[7\]_i_1)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I4 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I3 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I2 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I1 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT3")
+  (INSTANCE sample_sreg\[7\]_i_2)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I2 O (93.0:116.0:116.0) (93.0:116.0:116.0))
+      (IOPATH I1 O (121.0:150.0:150.0) (121.0:150.0:150.0))
+      (IOPATH I0 O (120.0:148.0:148.0) (120.0:148.0:148.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE sample_sreg_reg\[0\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE sample_sreg_reg\[1\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE sample_sreg_reg\[2\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE sample_sreg_reg\[3\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE sample_sreg_reg\[4\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE sample_sreg_reg\[5\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE sample_sreg_reg\[6\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "FDCE")
+  (INSTANCE sample_sreg_reg\[7\])
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH (posedge CLR) Q (689.0:855.0:855.0))
+      (IOPATH C Q (292.0:362.0:362.0) (292.0:362.0:362.0))
+    )
+  )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (SETUPHOLD (negedge CE) (posedge C) (88.0:109.0:109.0) (-5.0:-5.0:-5.0))
+      (RECREM (negedge CLR) (posedge C) (279.0:347.0:347.0) (-232.0:-232.0:-232.0))
+      (SETUPHOLD (posedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+      (SETUPHOLD (negedge D) (posedge C) (-74.0:-60.0:-60.0) (262.0:262.0:262.0))
+    )
+)
+(CELL 
+  (CELLTYPE "OBUF")
+  (INSTANCE valid_o_OBUF_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (2477.2:2633.5:2633.5) (2477.2:2633.5:2633.5))
+    )
+  )
+)
+(CELL 
+    (CELLTYPE "neoTRNG")
+    (INSTANCE )
+    (DELAY
+      (ABSOLUTE
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O debias_sreg_reg\[0\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O debias_sreg_reg\[1\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O debias_state_reg/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O sample_cnt_reg\[0\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O sample_cnt_reg\[1\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O sample_cnt_reg\[2\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O sample_cnt_reg\[3\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O sample_cnt_reg\[4\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O sample_cnt_reg\[5\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O sample_cnt_reg\[6\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O sample_en_reg/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O sample_sreg_reg\[0\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O sample_sreg_reg\[1\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O sample_sreg_reg\[2\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O sample_sreg_reg\[3\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O sample_sreg_reg\[4\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O sample_sreg_reg\[5\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O sample_sreg_reg\[6\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O sample_sreg_reg\[7\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[0\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[1\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[2\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[3\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[4\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sync_reg\[0\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sync_reg\[1\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[0\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[1\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[2\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[3\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[4\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[5\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[6\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sync_reg\[0\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sync_reg\[1\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[0\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[1\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[2\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[3\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[4\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[5\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[6\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[7\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[8\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sync_reg\[0\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_BUFG_inst/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sync_reg\[1\]/C (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT clk_i_IBUF_inst/O clk_i_IBUF_BUFG_inst/I (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT debias_sreg_reg\[0\]/Q debias_sreg_reg\[1\]/D (618.3:707.0:707.0) (618.3:707.0:707.0))
+      (INTERCONNECT debias_sreg_reg\[0\]/Q sample_sreg\[7\]_i_1/I0 (903.7:977.0:977.0) (903.7:977.0:977.0))
+      (INTERCONNECT debias_sreg_reg\[0\]/Q sample_sreg\[0\]_i_1/I1 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT debias_sreg_reg\[1\]/Q sample_sreg\[7\]_i_1/I1 (770.7:837.0:837.0) (770.7:837.0:837.0))
+      (INTERCONNECT debias_state_reg/Q sample_sreg\[7\]_i_1/I2 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT debias_state_reg/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/debias_state_i_1/I1 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT enable_i_IBUF_inst/O sample_en_reg/D (909.7:985.7:985.7) (909.7:985.7:985.7))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]_i_1/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_1/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__0/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__0/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__0/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__0/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__0/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__0/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[5\]\.latch_reg\[5\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__0/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[6\]\.latch_reg\[6\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]_i_1/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]_i_1/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]_i_1/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]_i_1/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]_i_1/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]_i_1/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sync_reg\[0\]/D (479.4:535.0:535.0) (479.4:535.0:535.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_1/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]_i_1/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[0\]/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[1\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[0\]/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[1\]/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[2\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[1\]/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[2\]/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[3\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[2\]/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[3\]/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[4\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[3\]/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[4\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[0\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[4\]/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[4\]/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__0/I0 (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sync_reg\[0\]/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sync_reg\[1\]/D (618.3:707.0:707.0) (618.3:707.0:707.0))
+      (INTERCONNECT entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sync_reg\[1\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/debias_sreg\[0\]_i_1/I1 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/debias_sreg\[0\]_i_1/O debias_sreg_reg\[0\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]_i_1__0/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_1__0/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[5\]\.latch_reg\[5\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[6\]\.latch_reg\[6\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[7\]\.latch_reg\[7\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[8\]\.latch_reg\[8\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]_i_1__0/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]_i_1__0/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]_i_1__0/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]_i_1__0/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]_i_1__0/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]_i_1__0/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[5\]\.latch_reg\[5\]_i_1/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]_i_1__0/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[5\]\.latch_reg\[5\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[6\]\.latch_reg\[6\]_i_1/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[5\]\.latch_reg\[5\]_i_1/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[5\]\.latch_reg\[5\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[6\]\.latch_reg\[6\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sync_reg\[0\]/D (479.4:535.0:535.0) (479.4:535.0:535.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[6\]\.latch_reg\[6\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_1__0/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[6\]\.latch_reg\[6\]_i_1/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[6\]\.latch_reg\[6\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[0\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[1\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[0\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[1\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[2\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[1\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[2\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[3\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[2\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[3\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[4\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[3\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[4\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[5\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[4\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[5\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[6\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[5\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[5\]\.latch_reg\[5\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[6\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[0\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[6\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[6\]\.latch_reg\[6\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[6\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2__1/I0 (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sync_reg\[0\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sync_reg\[1\]/D (618.3:707.0:707.0) (618.3:707.0:707.0))
+      (INTERCONNECT entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sync_reg\[1\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/debias_sreg\[0\]_i_1/I0 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/debias_state_i_1/O debias_state_reg/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]_i_1__1/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_1__1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]_i_1__1/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]_i_1__1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]_i_1__1/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]_i_1__1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]_i_1__1/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]_i_1__1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[5\]\.latch_reg\[5\]_i_1__0/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]_i_1__1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[5\]\.latch_reg\[5\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[6\]\.latch_reg\[6\]_i_1__0/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[5\]\.latch_reg\[5\]_i_1__0/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[5\]\.latch_reg\[5\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[6\]\.latch_reg\[6\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[7\]\.latch_reg\[7\]_i_1/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[6\]\.latch_reg\[6\]_i_1__0/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[6\]\.latch_reg\[6\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[7\]\.latch_reg\[7\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[8\]\.latch_reg\[8\]_i_1/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[7\]\.latch_reg\[7\]_i_1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[7\]\.latch_reg\[7\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[8\]\.latch_reg\[8\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sync_reg\[0\]/D (479.4:535.0:535.0) (479.4:535.0:535.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[8\]\.latch_reg\[8\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_1__1/I0 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[8\]\.latch_reg\[8\]_i_1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[8\]\.latch_reg\[8\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O debias_sreg_reg\[0\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O debias_sreg_reg\[1\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O debias_state_reg/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O sample_cnt_reg\[0\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O sample_cnt_reg\[1\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O sample_cnt_reg\[2\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O sample_cnt_reg\[3\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O sample_cnt_reg\[4\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O sample_cnt_reg\[5\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O sample_cnt_reg\[6\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O sample_en_reg/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O sample_sreg_reg\[0\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O sample_sreg_reg\[1\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O sample_sreg_reg\[2\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O sample_sreg_reg\[3\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O sample_sreg_reg\[4\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O sample_sreg_reg\[5\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O sample_sreg_reg\[6\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O sample_sreg_reg\[7\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[0\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[1\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[2\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[3\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[4\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sync_reg\[0\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sync_reg\[1\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[0\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[1\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[2\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[3\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[4\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[5\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sreg_reg\[6\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sync_reg\[0\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[1\]\.neoTRNG_cell_inst/sync_reg\[1\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[0\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[1\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[2\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[3\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[4\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[5\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[6\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[7\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[8\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sync_reg\[0\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sync_reg\[1\]/CLR (816.2:874.0:874.0) (816.2:874.0:874.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[0\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[1\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[0\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[1\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[2\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[1\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[1\]\.latch_reg\[1\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[2\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[3\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[2\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[2\]\.latch_reg\[2\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[3\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[4\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[3\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[3\]\.latch_reg\[3\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[4\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[5\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[4\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[4\]\.latch_reg\[4\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[5\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[6\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[5\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[5\]\.latch_reg\[5\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[6\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[7\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[6\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[6\]\.latch_reg\[6\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[7\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[8\]/D (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[7\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[7\]\.latch_reg\[7\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[8\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/ring_osc_gen\[8\]\.latch_reg\[8\]/G (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sreg_reg\[8\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/debias_state_i_1/I0 (439.0:584.0:584.0) (439.0:584.0:584.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sync_reg\[0\]/Q entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sync_reg\[1\]/D (618.3:707.0:707.0) (618.3:707.0:707.0))
+      (INTERCONNECT entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sync_reg\[1\]/Q entropy_cell_gen\[1\]\.neoTRNG_cell_inst/debias_sreg\[0\]_i_1/I2 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT rstn_i_IBUF_inst/O entropy_cell_gen\[2\]\.neoTRNG_cell_inst/sample_en_i_1/I0 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT sample_cnt\[0\]_i_1/O sample_cnt_reg\[0\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT sample_cnt\[1\]_i_1/O sample_cnt_reg\[1\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT sample_cnt\[2\]_i_1/O sample_cnt_reg\[2\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT sample_cnt\[3\]_i_1/O sample_cnt_reg\[3\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT sample_cnt\[4\]_i_1/O sample_cnt_reg\[4\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT sample_cnt\[4\]_i_2/O sample_cnt\[4\]_i_1/I5 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT sample_cnt\[5\]_i_1/O sample_cnt_reg\[5\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT sample_cnt\[6\]_i_1/O sample_cnt_reg\[6\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT sample_cnt\[6\]_i_2/O sample_cnt\[5\]_i_1/I1 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT sample_cnt\[6\]_i_2/O sample_cnt\[6\]_i_1/I1 (426.5:449.0:449.0) (426.5:449.0:449.0))
+      (INTERCONNECT sample_cnt_reg\[0\]/Q sample_cnt\[0\]_i_1/I0 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT sample_cnt_reg\[0\]/Q sample_cnt\[1\]_i_1/I1 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT sample_cnt_reg\[0\]/Q sample_cnt\[2\]_i_1/I2 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT sample_cnt_reg\[0\]/Q sample_cnt\[3\]_i_1/I2 (770.7:837.0:837.0) (770.7:837.0:837.0))
+      (INTERCONNECT sample_cnt_reg\[0\]/Q sample_cnt\[6\]_i_2/I2 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT sample_cnt_reg\[0\]/Q sample_cnt\[4\]_i_1/I3 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT sample_cnt_reg\[1\]/Q sample_cnt\[1\]_i_1/I0 (770.7:837.0:837.0) (770.7:837.0:837.0))
+      (INTERCONNECT sample_cnt_reg\[1\]/Q sample_cnt\[2\]_i_1/I1 (770.7:837.0:837.0) (770.7:837.0:837.0))
+      (INTERCONNECT sample_cnt_reg\[1\]/Q sample_cnt\[4\]_i_1/I2 (770.7:837.0:837.0) (770.7:837.0:837.0))
+      (INTERCONNECT sample_cnt_reg\[1\]/Q sample_cnt\[3\]_i_1/I3 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT sample_cnt_reg\[1\]/Q sample_cnt\[6\]_i_2/I3 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_cnt_reg\[2\]/Q sample_cnt\[2\]_i_1/I0 (903.7:977.0:977.0) (903.7:977.0:977.0))
+      (INTERCONNECT sample_cnt_reg\[2\]/Q sample_cnt\[3\]_i_1/I1 (903.7:977.0:977.0) (903.7:977.0:977.0))
+      (INTERCONNECT sample_cnt_reg\[2\]/Q sample_cnt\[6\]_i_2/I1 (770.7:837.0:837.0) (770.7:837.0:837.0))
+      (INTERCONNECT sample_cnt_reg\[2\]/Q sample_cnt\[4\]_i_1/I4 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_cnt_reg\[3\]/Q sample_cnt\[3\]_i_1/I0 (1054.8:1136.0:1136.0) (1054.8:1136.0:1136.0))
+      (INTERCONNECT sample_cnt_reg\[3\]/Q sample_cnt\[4\]_i_1/I1 (903.7:977.0:977.0) (903.7:977.0:977.0))
+      (INTERCONNECT sample_cnt_reg\[3\]/Q sample_cnt\[6\]_i_2/I4 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT sample_cnt_reg\[4\]/Q sample_cnt\[4\]_i_1/I0 (1054.8:1136.0:1136.0) (1054.8:1136.0:1136.0))
+      (INTERCONNECT sample_cnt_reg\[4\]/Q sample_cnt\[6\]_i_2/I0 (903.7:977.0:977.0) (903.7:977.0:977.0))
+      (INTERCONNECT sample_cnt_reg\[5\]/Q sample_cnt\[5\]_i_1/I0 (770.7:837.0:837.0) (770.7:837.0:837.0))
+      (INTERCONNECT sample_cnt_reg\[5\]/Q sample_cnt\[6\]_i_1/I0 (770.7:837.0:837.0) (770.7:837.0:837.0))
+      (INTERCONNECT sample_cnt_reg\[6\]/Q valid_o_OBUF_inst/I (901.7:975.7:975.7) (901.7:975.7:975.7))
+      (INTERCONNECT sample_cnt_reg\[6\]/Q sample_cnt\[4\]_i_2/I0 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_cnt_reg\[6\]/Q sample_cnt\[0\]_i_1/I2 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT sample_cnt_reg\[6\]/Q sample_sreg\[1\]_i_1/I2 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT sample_cnt_reg\[6\]/Q sample_sreg\[2\]_i_1/I2 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT sample_cnt_reg\[6\]/Q sample_sreg\[3\]_i_1/I2 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT sample_cnt_reg\[6\]/Q sample_sreg\[4\]_i_1/I2 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT sample_cnt_reg\[6\]/Q sample_sreg\[5\]_i_1/I2 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT sample_cnt_reg\[6\]/Q sample_sreg\[6\]_i_1/I2 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT sample_cnt_reg\[6\]/Q sample_sreg\[7\]_i_2/I2 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT sample_cnt_reg\[6\]/Q sample_cnt\[1\]_i_1/I3 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT sample_cnt_reg\[6\]/Q sample_cnt\[5\]_i_1/I3 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_cnt_reg\[6\]/Q sample_cnt\[6\]_i_1/I3 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_cnt_reg\[6\]/Q sample_sreg\[0\]_i_1/I3 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT sample_cnt_reg\[6\]/Q sample_cnt\[2\]_i_1/I4 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT sample_cnt_reg\[6\]/Q sample_sreg\[7\]_i_1/I4 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT sample_cnt_reg\[6\]/Q sample_cnt\[3\]_i_1/I5 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT sample_en_reg/Q sample_cnt\[0\]_i_1/I1 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_en_reg/Q sample_cnt\[4\]_i_2/I1 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT sample_en_reg/Q sample_sreg\[1\]_i_1/I1 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_en_reg/Q sample_sreg\[2\]_i_1/I1 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_en_reg/Q sample_sreg\[3\]_i_1/I1 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_en_reg/Q sample_sreg\[4\]_i_1/I1 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_en_reg/Q sample_sreg\[5\]_i_1/I1 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_en_reg/Q sample_sreg\[6\]_i_1/I1 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_en_reg/Q sample_sreg\[7\]_i_2/I1 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_en_reg/Q sample_cnt\[1\]_i_1/I2 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_en_reg/Q sample_cnt\[5\]_i_1/I2 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT sample_en_reg/Q sample_cnt\[6\]_i_1/I2 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT sample_en_reg/Q sample_sreg\[0\]_i_1/I2 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_en_reg/Q sample_cnt\[2\]_i_1/I3 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_en_reg/Q sample_sreg\[7\]_i_1/I3 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_en_reg/Q sample_cnt\[3\]_i_1/I4 (584.5:641.0:641.0) (584.5:641.0:641.0))
+      (INTERCONNECT sample_en_reg/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/sreg_reg\[0\]/D (618.3:707.0:707.0) (618.3:707.0:707.0))
+      (INTERCONNECT sample_en_reg/Q entropy_cell_gen\[0\]\.neoTRNG_cell_inst/ring_osc_gen\[0\]\.latch_reg\[0\]_i_2/I0 (433.5:482.0:482.0) (433.5:482.0:482.0))
+      (INTERCONNECT sample_sreg\[0\]_i_1/O sample_sreg_reg\[0\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT sample_sreg\[1\]_i_1/O sample_sreg_reg\[1\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT sample_sreg\[2\]_i_1/O sample_sreg_reg\[2\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT sample_sreg\[3\]_i_1/O sample_sreg_reg\[3\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT sample_sreg\[4\]_i_1/O sample_sreg_reg\[4\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT sample_sreg\[5\]_i_1/O sample_sreg_reg\[5\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT sample_sreg\[6\]_i_1/O sample_sreg_reg\[6\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT sample_sreg\[7\]_i_1/O sample_cnt_reg\[0\]/CE (599.4:659.0:659.0) (599.4:659.0:659.0))
+      (INTERCONNECT sample_sreg\[7\]_i_1/O sample_cnt_reg\[1\]/CE (599.4:659.0:659.0) (599.4:659.0:659.0))
+      (INTERCONNECT sample_sreg\[7\]_i_1/O sample_cnt_reg\[2\]/CE (599.4:659.0:659.0) (599.4:659.0:659.0))
+      (INTERCONNECT sample_sreg\[7\]_i_1/O sample_cnt_reg\[3\]/CE (599.4:659.0:659.0) (599.4:659.0:659.0))
+      (INTERCONNECT sample_sreg\[7\]_i_1/O sample_cnt_reg\[4\]/CE (599.4:659.0:659.0) (599.4:659.0:659.0))
+      (INTERCONNECT sample_sreg\[7\]_i_1/O sample_cnt_reg\[5\]/CE (599.4:659.0:659.0) (599.4:659.0:659.0))
+      (INTERCONNECT sample_sreg\[7\]_i_1/O sample_cnt_reg\[6\]/CE (599.4:659.0:659.0) (599.4:659.0:659.0))
+      (INTERCONNECT sample_sreg\[7\]_i_1/O sample_sreg_reg\[0\]/CE (599.4:659.0:659.0) (599.4:659.0:659.0))
+      (INTERCONNECT sample_sreg\[7\]_i_1/O sample_sreg_reg\[1\]/CE (599.4:659.0:659.0) (599.4:659.0:659.0))
+      (INTERCONNECT sample_sreg\[7\]_i_1/O sample_sreg_reg\[2\]/CE (599.4:659.0:659.0) (599.4:659.0:659.0))
+      (INTERCONNECT sample_sreg\[7\]_i_1/O sample_sreg_reg\[3\]/CE (599.4:659.0:659.0) (599.4:659.0:659.0))
+      (INTERCONNECT sample_sreg\[7\]_i_1/O sample_sreg_reg\[4\]/CE (599.4:659.0:659.0) (599.4:659.0:659.0))
+      (INTERCONNECT sample_sreg\[7\]_i_1/O sample_sreg_reg\[5\]/CE (599.4:659.0:659.0) (599.4:659.0:659.0))
+      (INTERCONNECT sample_sreg\[7\]_i_1/O sample_sreg_reg\[6\]/CE (599.4:659.0:659.0) (599.4:659.0:659.0))
+      (INTERCONNECT sample_sreg\[7\]_i_1/O sample_sreg_reg\[7\]/CE (599.4:659.0:659.0) (599.4:659.0:659.0))
+      (INTERCONNECT sample_sreg\[7\]_i_2/O sample_sreg_reg\[7\]/D (88.0:109.0:109.0) (88.0:109.0:109.0))
+      (INTERCONNECT sample_sreg_reg\[0\]/Q data_o_OBUF\[0\]_inst/I (901.7:975.7:975.7) (901.7:975.7:975.7))
+      (INTERCONNECT sample_sreg_reg\[0\]/Q sample_sreg\[1\]_i_1/I0 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT sample_sreg_reg\[1\]/Q data_o_OBUF\[1\]_inst/I (901.7:975.7:975.7) (901.7:975.7:975.7))
+      (INTERCONNECT sample_sreg_reg\[1\]/Q sample_sreg\[2\]_i_1/I0 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT sample_sreg_reg\[2\]/Q data_o_OBUF\[2\]_inst/I (901.7:975.7:975.7) (901.7:975.7:975.7))
+      (INTERCONNECT sample_sreg_reg\[2\]/Q sample_sreg\[3\]_i_1/I0 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT sample_sreg_reg\[3\]/Q data_o_OBUF\[3\]_inst/I (901.7:975.7:975.7) (901.7:975.7:975.7))
+      (INTERCONNECT sample_sreg_reg\[3\]/Q sample_sreg\[4\]_i_1/I0 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT sample_sreg_reg\[4\]/Q data_o_OBUF\[4\]_inst/I (901.7:975.7:975.7) (901.7:975.7:975.7))
+      (INTERCONNECT sample_sreg_reg\[4\]/Q sample_sreg\[5\]_i_1/I0 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT sample_sreg_reg\[5\]/Q data_o_OBUF\[5\]_inst/I (901.7:975.7:975.7) (901.7:975.7:975.7))
+      (INTERCONNECT sample_sreg_reg\[5\]/Q sample_sreg\[6\]_i_1/I0 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT sample_sreg_reg\[6\]/Q data_o_OBUF\[6\]_inst/I (901.7:975.7:975.7) (901.7:975.7:975.7))
+      (INTERCONNECT sample_sreg_reg\[6\]/Q sample_sreg\[7\]_i_2/I0 (842.0:912.0:912.0) (842.0:912.0:912.0))
+      (INTERCONNECT sample_sreg_reg\[7\]/Q data_o_OBUF\[7\]_inst/I (901.7:975.7:975.7) (901.7:975.7:975.7))
+      (INTERCONNECT sample_sreg_reg\[7\]/Q sample_sreg\[0\]_i_1/I0 (770.7:837.0:837.0) (770.7:837.0:837.0))
+      )
+    )
+)
+)
