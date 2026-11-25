@@ -1,7 +1,7 @@
 -- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2022.2 (lin64) Build 3671981 Fri Oct 14 04:59:54 MDT 2022
--- Date        : Wed Nov 25 17:59:20 2026
+-- Date        : Wed Nov 25 20:05:31 2026
 -- Host        : Victor running 64-bit unknown
 -- Command     : write_vhdl -force -mode funcsim
 --               /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.gen/sources_1/bd/design_1/ip/design_1_top_0_0/design_1_top_0_0_sim_netlist.vhdl
@@ -19,11 +19,13 @@ entity design_1_top_0_0_dma_to_bram_bridge is
     enb : out STD_LOGIC;
     rstb : out STD_LOGIC;
     full_reg_0 : out STD_LOGIC;
+    enable_trng_0 : out STD_LOGIC;
     \dinb_reg[31]_0\ : out STD_LOGIC_VECTOR ( 31 downto 0 );
     \addrb_reg[12]_0\ : out STD_LOGIC_VECTOR ( 12 downto 0 );
     \web_reg[3]_0\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     clk : in STD_LOGIC;
     Q : in STD_LOGIC_VECTOR ( 0 to 0 );
+    enable_trng : in STD_LOGIC;
     reset_n : in STD_LOGIC;
     \dinb_reg[31]_1\ : in STD_LOGIC_VECTOR ( 7 downto 0 )
   );
@@ -112,12 +114,14 @@ architecture STRUCTURE of design_1_top_0_0_dma_to_bram_bridge is
   attribute ADDER_THRESHOLD of \address_counter_reg[4]_i_1\ : label is 11;
   attribute ADDER_THRESHOLD of \address_counter_reg[8]_i_1\ : label is 11;
   attribute SOFT_HLUTNM : string;
-  attribute SOFT_HLUTNM of \byte_counter[0]_i_1\ : label is "soft_lutpair2";
-  attribute SOFT_HLUTNM of \byte_counter[1]_i_1\ : label is "soft_lutpair2";
-  attribute SOFT_HLUTNM of \web[0]_i_1\ : label is "soft_lutpair0";
-  attribute SOFT_HLUTNM of \web[1]_i_1\ : label is "soft_lutpair0";
-  attribute SOFT_HLUTNM of \web[2]_i_1\ : label is "soft_lutpair1";
-  attribute SOFT_HLUTNM of \web[3]_i_1\ : label is "soft_lutpair1";
+  attribute SOFT_HLUTNM of \byte_counter[0]_i_1\ : label is "soft_lutpair3";
+  attribute SOFT_HLUTNM of \byte_counter[1]_i_1\ : label is "soft_lutpair3";
+  attribute SOFT_HLUTNM of enb_i_2 : label is "soft_lutpair0";
+  attribute SOFT_HLUTNM of sample_en_i_1 : label is "soft_lutpair0";
+  attribute SOFT_HLUTNM of \web[0]_i_1\ : label is "soft_lutpair1";
+  attribute SOFT_HLUTNM of \web[1]_i_1\ : label is "soft_lutpair1";
+  attribute SOFT_HLUTNM of \web[2]_i_1\ : label is "soft_lutpair2";
+  attribute SOFT_HLUTNM of \web[3]_i_1\ : label is "soft_lutpair2";
 begin
   full_reg_0 <= \^full_reg_0\;
   rstb <= \^rstb\;
@@ -1097,6 +1101,15 @@ full_reg: unisim.vcomponents.FDCE
       D => full_i_1_n_0,
       Q => \^full_reg_0\
     );
+sample_en_i_1: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"2"
+    )
+        port map (
+      I0 => enable_trng,
+      I1 => \^full_reg_0\,
+      O => enable_trng_0
+    );
 \web[0]_i_1\: unisim.vcomponents.LUT4
     generic map(
       INIT => X"1110"
@@ -1976,7 +1989,7 @@ entity design_1_top_0_0_neoTRNG is
   port (
     Q : out STD_LOGIC_VECTOR ( 0 to 0 );
     \sample_sreg_reg[7]_0\ : out STD_LOGIC_VECTOR ( 7 downto 0 );
-    enable_trng : in STD_LOGIC;
+    sample_en_reg_0 : in STD_LOGIC;
     clk : in STD_LOGIC;
     rstb : in STD_LOGIC
   );
@@ -2019,16 +2032,16 @@ architecture STRUCTURE of design_1_top_0_0_neoTRNG is
   signal \sample_sreg[7]_i_2_n_0\ : STD_LOGIC;
   signal \^sample_sreg_reg[7]_0\ : STD_LOGIC_VECTOR ( 7 downto 0 );
   attribute SOFT_HLUTNM : string;
-  attribute SOFT_HLUTNM of \sample_cnt[0]_i_1\ : label is "soft_lutpair7";
-  attribute SOFT_HLUTNM of \sample_cnt[1]_i_1\ : label is "soft_lutpair4";
-  attribute SOFT_HLUTNM of \sample_cnt[2]_i_1\ : label is "soft_lutpair4";
-  attribute SOFT_HLUTNM of \sample_sreg[0]_i_1\ : label is "soft_lutpair3";
-  attribute SOFT_HLUTNM of \sample_sreg[1]_i_1\ : label is "soft_lutpair3";
-  attribute SOFT_HLUTNM of \sample_sreg[3]_i_1\ : label is "soft_lutpair5";
-  attribute SOFT_HLUTNM of \sample_sreg[4]_i_1\ : label is "soft_lutpair5";
-  attribute SOFT_HLUTNM of \sample_sreg[5]_i_1\ : label is "soft_lutpair6";
-  attribute SOFT_HLUTNM of \sample_sreg[6]_i_1\ : label is "soft_lutpair6";
-  attribute SOFT_HLUTNM of \sample_sreg[7]_i_2\ : label is "soft_lutpair7";
+  attribute SOFT_HLUTNM of \sample_cnt[0]_i_1\ : label is "soft_lutpair8";
+  attribute SOFT_HLUTNM of \sample_cnt[1]_i_1\ : label is "soft_lutpair5";
+  attribute SOFT_HLUTNM of \sample_cnt[2]_i_1\ : label is "soft_lutpair5";
+  attribute SOFT_HLUTNM of \sample_sreg[0]_i_1\ : label is "soft_lutpair4";
+  attribute SOFT_HLUTNM of \sample_sreg[1]_i_1\ : label is "soft_lutpair4";
+  attribute SOFT_HLUTNM of \sample_sreg[3]_i_1\ : label is "soft_lutpair6";
+  attribute SOFT_HLUTNM of \sample_sreg[4]_i_1\ : label is "soft_lutpair6";
+  attribute SOFT_HLUTNM of \sample_sreg[5]_i_1\ : label is "soft_lutpair7";
+  attribute SOFT_HLUTNM of \sample_sreg[6]_i_1\ : label is "soft_lutpair7";
+  attribute SOFT_HLUTNM of \sample_sreg[7]_i_2\ : label is "soft_lutpair8";
 begin
   Q(0) <= \^q\(0);
   \sample_sreg_reg[7]_0\(7 downto 0) <= \^sample_sreg_reg[7]_0\(7 downto 0);
@@ -2199,7 +2212,7 @@ sample_en_reg: unisim.vcomponents.FDCE
       C => clk,
       CE => '1',
       CLR => rstb,
-      D => enable_trng,
+      D => sample_en_reg_0,
       Q => sample_en
     );
 \sample_sreg[0]_i_1\: unisim.vcomponents.LUT4
@@ -2418,6 +2431,7 @@ architecture STRUCTURE of design_1_top_0_0_top is
   signal bram_enb : STD_LOGIC;
   signal bram_web : STD_LOGIC_VECTOR ( 3 downto 0 );
   signal bridge_inst_n_1 : STD_LOGIC;
+  signal bridge_inst_n_3 : STD_LOGIC;
   signal neo_data_out : STD_LOGIC_VECTOR ( 7 to 7 );
   signal neo_valid : STD_LOGIC;
   signal sample_sreg : STD_LOGIC_VECTOR ( 6 downto 0 );
@@ -2453,6 +2467,8 @@ bridge_inst: entity work.design_1_top_0_0_dma_to_bram_bridge
       \dinb_reg[31]_0\(31 downto 0) => bram_dinb(31 downto 0),
       \dinb_reg[31]_1\(7) => neo_data_out(7),
       \dinb_reg[31]_1\(6 downto 0) => sample_sreg(6 downto 0),
+      enable_trng => enable_trng,
+      enable_trng_0 => bridge_inst_n_3,
       enb => bram_enb,
       full_reg_0 => bram_full,
       reset_n => reset_n,
@@ -2463,8 +2479,8 @@ neo_inst: entity work.design_1_top_0_0_neoTRNG
      port map (
       Q(0) => neo_valid,
       clk => clk,
-      enable_trng => enable_trng,
       rstb => bridge_inst_n_1,
+      sample_en_reg_0 => bridge_inst_n_3,
       \sample_sreg_reg[7]_0\(7) => neo_data_out(7),
       \sample_sreg_reg[7]_0\(6 downto 0) => sample_sreg(6 downto 0)
     );

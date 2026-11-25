@@ -1,7 +1,7 @@
 // Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2022.2 (lin64) Build 3671981 Fri Oct 14 04:59:54 MDT 2022
-// Date        : Wed Nov 25 17:59:20 2026
+// Date        : Wed Nov 25 20:05:31 2026
 // Host        : Victor running 64-bit unknown
 // Command     : write_verilog -force -mode funcsim
 //               /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.gen/sources_1/bd/design_1/ip/design_1_top_0_0/design_1_top_0_0_sim_netlist.v
@@ -111,21 +111,25 @@ module design_1_top_0_0_dma_to_bram_bridge
    (enb,
     rstb,
     full_reg_0,
+    enable_trng_0,
     \dinb_reg[31]_0 ,
     \addrb_reg[12]_0 ,
     \web_reg[3]_0 ,
     clk,
     Q,
+    enable_trng,
     reset_n,
     \dinb_reg[31]_1 );
   output enb;
   output rstb;
   output full_reg_0;
+  output enable_trng_0;
   output [31:0]\dinb_reg[31]_0 ;
   output [12:0]\addrb_reg[12]_0 ;
   output [3:0]\web_reg[3]_0 ;
   input clk;
   input [0:0]Q;
+  input enable_trng;
   input reset_n;
   input [7:0]\dinb_reg[31]_1 ;
 
@@ -189,6 +193,8 @@ module design_1_top_0_0_dma_to_bram_bridge
   wire \dinb[7]_i_1_n_0 ;
   wire [31:0]\dinb_reg[31]_0 ;
   wire [7:0]\dinb_reg[31]_1 ;
+  wire enable_trng;
+  wire enable_trng_0;
   wire enb;
   wire enb_i_1_n_0;
   wire enb_i_2_n_0;
@@ -597,14 +603,14 @@ module design_1_top_0_0_dma_to_bram_bridge
     bram_inst_i_1
        (.I0(reset_n),
         .O(rstb));
-  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  (* SOFT_HLUTNM = "soft_lutpair3" *) 
   LUT2 #(
     .INIT(4'h6)) 
     \byte_counter[0]_i_1 
        (.I0(byte_counter),
         .I1(\byte_counter_reg_n_0_[0] ),
         .O(\byte_counter[0]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  (* SOFT_HLUTNM = "soft_lutpair3" *) 
   LUT3 #(
     .INIT(8'h78)) 
     \byte_counter[1]_i_1 
@@ -865,6 +871,7 @@ module design_1_top_0_0_dma_to_bram_bridge
         .I3(Q),
         .I4(\FSM_onehot_state_reg_n_0_[0] ),
         .O(enb_i_1_n_0));
+  (* SOFT_HLUTNM = "soft_lutpair0" *) 
   LUT4 #(
     .INIT(16'h0C08)) 
     enb_i_2
@@ -927,6 +934,13 @@ module design_1_top_0_0_dma_to_bram_bridge
         .D(full_i_1_n_0),
         .Q(full_reg_0));
   (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    sample_en_i_1
+       (.I0(enable_trng),
+        .I1(full_reg_0),
+        .O(enable_trng_0));
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
   LUT4 #(
     .INIT(16'h1110)) 
     \web[0]_i_1 
@@ -935,7 +949,7 @@ module design_1_top_0_0_dma_to_bram_bridge
         .I2(byte_counter),
         .I3(\FSM_onehot_state_reg_n_0_[0] ),
         .O(\web[0]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
   LUT4 #(
     .INIT(16'h4440)) 
     \web[1]_i_1 
@@ -944,7 +958,7 @@ module design_1_top_0_0_dma_to_bram_bridge
         .I2(byte_counter),
         .I3(\FSM_onehot_state_reg_n_0_[0] ),
         .O(\web[1]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
   LUT4 #(
     .INIT(16'h4440)) 
     \web[2]_i_1 
@@ -953,7 +967,7 @@ module design_1_top_0_0_dma_to_bram_bridge
         .I2(byte_counter),
         .I3(\FSM_onehot_state_reg_n_0_[0] ),
         .O(\web[2]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
   LUT4 #(
     .INIT(16'h8880)) 
     \web[3]_i_1 
@@ -992,12 +1006,12 @@ endmodule
 module design_1_top_0_0_neoTRNG
    (Q,
     \sample_sreg_reg[7]_0 ,
-    enable_trng,
+    sample_en_reg_0,
     clk,
     rstb);
   output [0:0]Q;
   output [7:0]\sample_sreg_reg[7]_0 ;
-  input enable_trng;
+  input sample_en_reg_0;
   input clk;
   input rstb;
 
@@ -1010,7 +1024,6 @@ module design_1_top_0_0_neoTRNG
   wire debias_state;
   wire debias_state0;
   wire en_o;
-  wire enable_trng;
   wire \entropy_cell_gen[0].neoTRNG_cell_inst_n_1 ;
   wire \entropy_cell_gen[1].neoTRNG_cell_inst_n_0 ;
   wire \entropy_cell_gen[1].neoTRNG_cell_inst_n_1 ;
@@ -1027,6 +1040,7 @@ module design_1_top_0_0_neoTRNG
   wire \sample_cnt_reg_n_0_[2] ;
   wire \sample_cnt_reg_n_0_[3] ;
   wire sample_en;
+  wire sample_en_reg_0;
   wire sample_sreg;
   wire \sample_sreg[0]_i_1_n_0 ;
   wire \sample_sreg[1]_i_1_n_0 ;
@@ -1086,7 +1100,7 @@ module design_1_top_0_0_neoTRNG
         .I1(rnd_o),
         .I2(cell_rnd_2),
         .O(p_1_out__0));
-  (* SOFT_HLUTNM = "soft_lutpair7" *) 
+  (* SOFT_HLUTNM = "soft_lutpair8" *) 
   LUT3 #(
     .INIT(8'h04)) 
     \sample_cnt[0]_i_1 
@@ -1094,7 +1108,7 @@ module design_1_top_0_0_neoTRNG
         .I1(sample_en),
         .I2(Q),
         .O(\sample_cnt[0]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+  (* SOFT_HLUTNM = "soft_lutpair5" *) 
   LUT4 #(
     .INIT(16'h0060)) 
     \sample_cnt[1]_i_1 
@@ -1103,7 +1117,7 @@ module design_1_top_0_0_neoTRNG
         .I2(sample_en),
         .I3(Q),
         .O(\sample_cnt[1]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+  (* SOFT_HLUTNM = "soft_lutpair5" *) 
   LUT5 #(
     .INIT(32'h00006A00)) 
     \sample_cnt[2]_i_1 
@@ -1167,9 +1181,9 @@ module design_1_top_0_0_neoTRNG
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
-        .D(enable_trng),
+        .D(sample_en_reg_0),
         .Q(sample_en));
-  (* SOFT_HLUTNM = "soft_lutpair3" *) 
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
   LUT4 #(
     .INIT(16'h0060)) 
     \sample_sreg[0]_i_1 
@@ -1178,7 +1192,7 @@ module design_1_top_0_0_neoTRNG
         .I2(sample_en),
         .I3(Q),
         .O(\sample_sreg[0]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair3" *) 
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
   LUT5 #(
     .INIT(32'h00009600)) 
     \sample_sreg[1]_i_1 
@@ -1197,7 +1211,7 @@ module design_1_top_0_0_neoTRNG
         .I3(sample_en),
         .I4(Q),
         .O(\sample_sreg[2]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  (* SOFT_HLUTNM = "soft_lutpair6" *) 
   LUT3 #(
     .INIT(8'h08)) 
     \sample_sreg[3]_i_1 
@@ -1205,7 +1219,7 @@ module design_1_top_0_0_neoTRNG
         .I1(sample_en),
         .I2(Q),
         .O(\sample_sreg[3]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  (* SOFT_HLUTNM = "soft_lutpair6" *) 
   LUT3 #(
     .INIT(8'h08)) 
     \sample_sreg[4]_i_1 
@@ -1213,7 +1227,7 @@ module design_1_top_0_0_neoTRNG
         .I1(sample_en),
         .I2(Q),
         .O(\sample_sreg[4]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair6" *) 
+  (* SOFT_HLUTNM = "soft_lutpair7" *) 
   LUT3 #(
     .INIT(8'h08)) 
     \sample_sreg[5]_i_1 
@@ -1221,7 +1235,7 @@ module design_1_top_0_0_neoTRNG
         .I1(sample_en),
         .I2(Q),
         .O(\sample_sreg[5]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair6" *) 
+  (* SOFT_HLUTNM = "soft_lutpair7" *) 
   LUT3 #(
     .INIT(8'h08)) 
     \sample_sreg[6]_i_1 
@@ -1238,7 +1252,7 @@ module design_1_top_0_0_neoTRNG
         .I3(\debias_sreg_reg_n_0_[1] ),
         .I4(debias_state),
         .O(sample_sreg));
-  (* SOFT_HLUTNM = "soft_lutpair7" *) 
+  (* SOFT_HLUTNM = "soft_lutpair8" *) 
   LUT3 #(
     .INIT(8'h08)) 
     \sample_sreg[7]_i_2 
@@ -1937,6 +1951,7 @@ module design_1_top_0_0_top
   wire bram_full;
   wire [3:0]bram_web;
   wire bridge_inst_n_1;
+  wire bridge_inst_n_3;
   wire clk;
   wire [31:0]dina;
   wire [31:0]douta;
@@ -1975,6 +1990,8 @@ module design_1_top_0_0_top
         .clk(clk),
         .\dinb_reg[31]_0 (bram_dinb),
         .\dinb_reg[31]_1 ({neo_data_out,sample_sreg}),
+        .enable_trng(enable_trng),
+        .enable_trng_0(bridge_inst_n_3),
         .enb(bram_enb),
         .full_reg_0(bram_full),
         .reset_n(reset_n),
@@ -1983,8 +2000,8 @@ module design_1_top_0_0_top
   design_1_top_0_0_neoTRNG neo_inst
        (.Q(neo_valid),
         .clk(clk),
-        .enable_trng(enable_trng),
         .rstb(bridge_inst_n_1),
+        .sample_en_reg_0(bridge_inst_n_3),
         .\sample_sreg_reg[7]_0 ({neo_data_out,sample_sreg}));
 endmodule
 `ifndef GLBL

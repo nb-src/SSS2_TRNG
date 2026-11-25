@@ -1,10 +1,10 @@
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="nick" Host="Victor" Pid="350568" HostCore="12" HostMemory="15681612">
+    <Process Command="vivado" Owner="nick" Host="Victor" Pid="564183" HostCore="12" HostMemory="15681612">
     </Process>
 </ProcessHandle>
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="nick" Host="Victor" Pid="393861" HostCore="12" HostMemory="15681612">
+    <Process Command="vivado" Owner="nick" Host="Victor" Pid="606878" HostCore="12" HostMemory="15681612">
     </Process>
 </ProcessHandle>

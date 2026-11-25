@@ -265,8 +265,8 @@ const int NumRelocateId= 205;
 void relocate(char *dp)
 {
 	iki_relocate(dp, "xsim.dir/top_tb_behav/xsim.reloc",  (void **)funcTab, 205);
-	iki_vhdl_file_variable_register(dp + 107008);
-	iki_vhdl_file_variable_register(dp + 107064);
+	iki_vhdl_file_variable_register(dp + 106824);
+	iki_vhdl_file_variable_register(dp + 106880);
 
 
 	/*Populate the transaction function pointer field in the whole net structure */
@@ -283,9 +283,9 @@ void wrapper_func_0(char *dp)
 
 {
 
-	iki_vlog_schedule_transaction_signal_fast_vhdl_value_time_0(dp + 113800, dp + 110872, 0, 7, 0, 7, 8, 1);
+	iki_vlog_schedule_transaction_signal_fast_vhdl_value_time_0(dp + 113560, dp + 110688, 0, 7, 0, 7, 8, 1);
 
-	iki_vlog_schedule_transaction_signal_fast_vhdl_value_time_0(dp + 113744, dp + 110928, 0, 0, 0, 0, 1, 1);
+	iki_vlog_schedule_transaction_signal_fast_vhdl_value_time_0(dp + 113504, dp + 110744, 0, 0, 0, 0, 1, 1);
 
 }
 

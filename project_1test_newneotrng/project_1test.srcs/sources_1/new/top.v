@@ -39,7 +39,7 @@ module top #(
     ) neo_inst (
         .clk_i(clk),
         .rstn_i(reset_n),
-        .enable_i(enable_trng & ~full),    // Controlled by top module
+        .enable_i(enable_trng & ~bram_full),    // Controlled by top module
         .valid_o(neo_valid),
         .data_o(neo_data_out)
     );
