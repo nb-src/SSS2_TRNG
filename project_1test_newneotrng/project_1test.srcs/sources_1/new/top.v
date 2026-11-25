@@ -12,7 +12,8 @@ module top #(
     input wire [31:0] dina,
     output wire [31:0] douta,
     output wire rsta_busy,
-    output wire rstb_busy
+    output wire rstb_busy,
+    output wire bram_full
     
      
 );
@@ -38,7 +39,7 @@ module top #(
     ) neo_inst (
         .clk_i(clk),
         .rstn_i(reset_n),
-        .enable_i(enable_trng),    // Controlled by top module
+        .enable_i(enable_trng & ~full),    // Controlled by top module
         .valid_o(neo_valid),
         .data_o(neo_data_out)
     );
@@ -52,7 +53,8 @@ module top #(
         .dinb(bram_dinb),
         .addrb(bram_addrb),
         .enb(bram_enb),
-        .web(bram_web)
+        .web(bram_web),
+        .full(bram_full)
     );
 
     // Instantiate BRAM (blk_mem_gen_0)
