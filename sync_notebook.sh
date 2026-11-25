@@ -11,10 +11,10 @@ cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 # sync in requested direction
 case "${1:-}" in
     push)
-        rsync -vc "$NOTEBOOK" "$BOARD:$REMOTE_DIR/$NOTEBOOK"
+        rsync -vct "$NOTEBOOK" "$BOARD:$REMOTE_DIR/$NOTEBOOK"
         ;;
     pull)
-        rsync -vc "$BOARD:$REMOTE_DIR/$NOTEBOOK" "$NOTEBOOK"
+        rsync -vct "$BOARD:$REMOTE_DIR/$NOTEBOOK" "$NOTEBOOK"
         ;;
     *)
         echo "Usage: $0 {push|pull}"
