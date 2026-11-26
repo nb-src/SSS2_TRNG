@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0xE0F2678D7D8557B7",
+      "boundary_crc": "0x826FAB6359FDD017",
       "design_src": "SBD",
       "device": "xc7z020clg400-1",
       "name": "bd_afc3",
@@ -212,7 +212,7 @@
         "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
         "parameters": {
           "ADDR_WIDTH": {
-            "value": "13",
+            "value": "12",
             "value_src": "ip_prop"
           },
           "ARUSER_WIDTH": {
@@ -1337,7 +1337,7 @@
                 "value": "0b0000000000000000000000000000000000000000000000000000000000000000"
               },
               "SEG000_SIZE": {
-                "value": "13"
+                "value": "12"
               },
               "SEG000_SUPPORTS_READ": {
                 "value": "1"
@@ -2672,7 +2672,7 @@
         "inst_hier_path": "m00_sc2axi",
         "parameters": {
           "AXI_ADDR_WIDTH": {
-            "value": "13"
+            "value": "12"
           },
           "AXI_ID_WIDTH": {
             "value": "3"
@@ -3699,7 +3699,7 @@
             "inst_hier_path": "m00_exit_pipeline/m00_exit",
             "parameters": {
               "ADDR_WIDTH": {
-                "value": "13"
+                "value": "12"
               },
               "HAS_BURST": {
                 "value": "1"

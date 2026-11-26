@@ -106,7 +106,7 @@ module design_1_axi_smc_0 (
   output bit_as_bool S00_AXI_rlast,
   output bit_as_bool S00_AXI_rvalid,
   input bit_as_bool S00_AXI_rready,
-  output bit [12 : 0] M00_AXI_awaddr,
+  output bit [11 : 0] M00_AXI_awaddr,
   output bit [7 : 0] M00_AXI_awlen,
   output bit [2 : 0] M00_AXI_awsize,
   output bit [1 : 0] M00_AXI_awburst,
@@ -124,7 +124,7 @@ module design_1_axi_smc_0 (
   input bit [1 : 0] M00_AXI_bresp,
   input bit_as_bool M00_AXI_bvalid,
   output bit_as_bool M00_AXI_bready,
-  output bit [12 : 0] M00_AXI_araddr,
+  output bit [11 : 0] M00_AXI_araddr,
   output bit [7 : 0] M00_AXI_arlen,
   output bit [2 : 0] M00_AXI_arsize,
   output bit [1 : 0] M00_AXI_arburst,
@@ -226,7 +226,7 @@ module design_1_axi_smc_0 (aclk,aresetn,S00_AXI_awid,S00_AXI_awaddr,S00_AXI_awle
   output wire S00_AXI_rlast;
   output wire S00_AXI_rvalid;
   input bit S00_AXI_rready;
-  output wire [12 : 0] M00_AXI_awaddr;
+  output wire [11 : 0] M00_AXI_awaddr;
   output wire [7 : 0] M00_AXI_awlen;
   output wire [2 : 0] M00_AXI_awsize;
   output wire [1 : 0] M00_AXI_awburst;
@@ -244,7 +244,7 @@ module design_1_axi_smc_0 (aclk,aresetn,S00_AXI_awid,S00_AXI_awaddr,S00_AXI_awle
   input bit [1 : 0] M00_AXI_bresp;
   input bit M00_AXI_bvalid;
   output wire M00_AXI_bready;
-  output wire [12 : 0] M00_AXI_araddr;
+  output wire [11 : 0] M00_AXI_araddr;
   output wire [7 : 0] M00_AXI_arlen;
   output wire [2 : 0] M00_AXI_arsize;
   output wire [1 : 0] M00_AXI_arburst;

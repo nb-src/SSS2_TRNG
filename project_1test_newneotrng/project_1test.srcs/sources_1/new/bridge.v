@@ -11,7 +11,7 @@ module dma_to_bram_bridge (
 );
 
     // Parameters
-    localparam MEMORY_DEPTH = 8192;   // Depth of the memory
+    localparam MEMORY_DEPTH = 4096;   // Depth of the memory
     localparam ADDR_WIDTH = 13;       // Log2(MEMORY_DEPTH)
 
     // Address and byte position tracking

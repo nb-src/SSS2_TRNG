@@ -1,7 +1,7 @@
 // Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2022.2 (lin64) Build 3671981 Fri Oct 14 04:59:54 MDT 2022
-// Date        : Wed Nov 25 20:05:31 2026
+// Date        : Thu Nov 26 13:38:25 2026
 // Host        : Victor running 64-bit unknown
 // Command     : write_verilog -force -mode funcsim
 //               /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.gen/sources_1/bd/design_1/ip/design_1_top_0_0/design_1_top_0_0_sim_netlist.v
@@ -113,7 +113,7 @@ module design_1_top_0_0_dma_to_bram_bridge
     full_reg_0,
     enable_trng_0,
     \dinb_reg[31]_0 ,
-    \addrb_reg[12]_0 ,
+    \addrb_reg[11]_0 ,
     \web_reg[3]_0 ,
     clk,
     Q,
@@ -125,7 +125,7 @@ module design_1_top_0_0_dma_to_bram_bridge
   output full_reg_0;
   output enable_trng_0;
   output [31:0]\dinb_reg[31]_0 ;
-  output [12:0]\addrb_reg[12]_0 ;
+  output [11:0]\addrb_reg[11]_0 ;
   output [3:0]\web_reg[3]_0 ;
   input clk;
   input [0:0]Q;
@@ -138,49 +138,44 @@ module design_1_top_0_0_dma_to_bram_bridge
   wire \FSM_onehot_state_reg_n_0_[0] ;
   wire \FSM_onehot_state_reg_n_0_[1] ;
   wire [0:0]Q;
-  wire \addrb[12]_i_1_n_0 ;
-  wire [12:0]\addrb_reg[12]_0 ;
-  wire address_counter;
-  wire \address_counter[0]_i_3_n_0 ;
-  wire \address_counter[0]_i_4_n_0 ;
-  wire \address_counter[0]_i_5_n_0 ;
-  wire \address_counter[0]_i_6_n_0 ;
-  wire \address_counter[0]_i_7_n_0 ;
-  wire \address_counter[12]_i_2_n_0 ;
-  wire \address_counter[4]_i_2_n_0 ;
-  wire \address_counter[4]_i_3_n_0 ;
-  wire \address_counter[4]_i_4_n_0 ;
-  wire \address_counter[4]_i_5_n_0 ;
-  wire \address_counter[8]_i_2_n_0 ;
-  wire \address_counter[8]_i_3_n_0 ;
-  wire \address_counter[8]_i_4_n_0 ;
-  wire \address_counter[8]_i_5_n_0 ;
-  wire [12:0]address_counter_reg;
-  wire \address_counter_reg[0]_i_2_n_0 ;
-  wire \address_counter_reg[0]_i_2_n_1 ;
-  wire \address_counter_reg[0]_i_2_n_2 ;
-  wire \address_counter_reg[0]_i_2_n_3 ;
-  wire \address_counter_reg[0]_i_2_n_4 ;
-  wire \address_counter_reg[0]_i_2_n_5 ;
-  wire \address_counter_reg[0]_i_2_n_6 ;
-  wire \address_counter_reg[0]_i_2_n_7 ;
-  wire \address_counter_reg[12]_i_1_n_7 ;
-  wire \address_counter_reg[4]_i_1_n_0 ;
-  wire \address_counter_reg[4]_i_1_n_1 ;
-  wire \address_counter_reg[4]_i_1_n_2 ;
-  wire \address_counter_reg[4]_i_1_n_3 ;
-  wire \address_counter_reg[4]_i_1_n_4 ;
-  wire \address_counter_reg[4]_i_1_n_5 ;
-  wire \address_counter_reg[4]_i_1_n_6 ;
-  wire \address_counter_reg[4]_i_1_n_7 ;
-  wire \address_counter_reg[8]_i_1_n_0 ;
-  wire \address_counter_reg[8]_i_1_n_1 ;
-  wire \address_counter_reg[8]_i_1_n_2 ;
-  wire \address_counter_reg[8]_i_1_n_3 ;
-  wire \address_counter_reg[8]_i_1_n_4 ;
-  wire \address_counter_reg[8]_i_1_n_5 ;
-  wire \address_counter_reg[8]_i_1_n_6 ;
-  wire \address_counter_reg[8]_i_1_n_7 ;
+  wire \addrb[11]_i_1_n_0 ;
+  wire [11:0]\addrb_reg[11]_0 ;
+  wire [11:1]address_counter;
+  wire address_counter1_carry__0_n_0;
+  wire address_counter1_carry__0_n_1;
+  wire address_counter1_carry__0_n_2;
+  wire address_counter1_carry__0_n_3;
+  wire address_counter1_carry__0_n_4;
+  wire address_counter1_carry__0_n_5;
+  wire address_counter1_carry__0_n_6;
+  wire address_counter1_carry__0_n_7;
+  wire address_counter1_carry__1_n_2;
+  wire address_counter1_carry__1_n_3;
+  wire address_counter1_carry__1_n_5;
+  wire address_counter1_carry__1_n_6;
+  wire address_counter1_carry__1_n_7;
+  wire address_counter1_carry_n_0;
+  wire address_counter1_carry_n_1;
+  wire address_counter1_carry_n_2;
+  wire address_counter1_carry_n_3;
+  wire address_counter1_carry_n_4;
+  wire address_counter1_carry_n_5;
+  wire address_counter1_carry_n_6;
+  wire address_counter1_carry_n_7;
+  wire \address_counter[0]_i_1_n_0 ;
+  wire address_counter_0;
+  wire \address_counter_reg_n_0_[0] ;
+  wire \address_counter_reg_n_0_[10] ;
+  wire \address_counter_reg_n_0_[11] ;
+  wire \address_counter_reg_n_0_[1] ;
+  wire \address_counter_reg_n_0_[2] ;
+  wire \address_counter_reg_n_0_[3] ;
+  wire \address_counter_reg_n_0_[4] ;
+  wire \address_counter_reg_n_0_[5] ;
+  wire \address_counter_reg_n_0_[6] ;
+  wire \address_counter_reg_n_0_[7] ;
+  wire \address_counter_reg_n_0_[8] ;
+  wire \address_counter_reg_n_0_[9] ;
   wire byte_counter;
   wire \byte_counter[0]_i_1_n_0 ;
   wire \byte_counter[1]_i_1_n_0 ;
@@ -202,7 +197,6 @@ module design_1_top_0_0_dma_to_bram_bridge
   wire full_i_2_n_0;
   wire full_i_3_n_0;
   wire full_i_4_n_0;
-  wire full_i_5_n_0;
   wire full_reg_0;
   wire reset_n;
   wire rstb;
@@ -211,8 +205,8 @@ module design_1_top_0_0_dma_to_bram_bridge
   wire \web[2]_i_1_n_0 ;
   wire \web[3]_i_1_n_0 ;
   wire [3:0]\web_reg[3]_0 ;
-  wire [3:0]\NLW_address_counter_reg[12]_i_1_CO_UNCONNECTED ;
-  wire [3:1]\NLW_address_counter_reg[12]_i_1_O_UNCONNECTED ;
+  wire [3:2]NLW_address_counter1_carry__1_CO_UNCONNECTED;
+  wire [3:3]NLW_address_counter1_carry__1_O_UNCONNECTED;
 
   LUT5 #(
     .INIT(32'hA0AAE0EE)) 
@@ -261,356 +255,281 @@ module design_1_top_0_0_dma_to_bram_bridge
         .Q(byte_counter));
   LUT3 #(
     .INIT(8'h20)) 
-    \addrb[12]_i_1 
+    \addrb[11]_i_1 
        (.I0(\FSM_onehot_state_reg_n_0_[0] ),
         .I1(full_reg_0),
         .I2(Q),
-        .O(\addrb[12]_i_1_n_0 ));
+        .O(\addrb[11]_i_1_n_0 ));
   FDCE \addrb_reg[0] 
        (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
+        .CE(\addrb[11]_i_1_n_0 ),
         .CLR(rstb),
-        .D(address_counter_reg[0]),
-        .Q(\addrb_reg[12]_0 [0]));
+        .D(\address_counter_reg_n_0_[0] ),
+        .Q(\addrb_reg[11]_0 [0]));
   FDCE \addrb_reg[10] 
        (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
+        .CE(\addrb[11]_i_1_n_0 ),
         .CLR(rstb),
-        .D(address_counter_reg[10]),
-        .Q(\addrb_reg[12]_0 [10]));
+        .D(\address_counter_reg_n_0_[10] ),
+        .Q(\addrb_reg[11]_0 [10]));
   FDCE \addrb_reg[11] 
        (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
+        .CE(\addrb[11]_i_1_n_0 ),
         .CLR(rstb),
-        .D(address_counter_reg[11]),
-        .Q(\addrb_reg[12]_0 [11]));
-  FDCE \addrb_reg[12] 
-       (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
-        .CLR(rstb),
-        .D(address_counter_reg[12]),
-        .Q(\addrb_reg[12]_0 [12]));
+        .D(\address_counter_reg_n_0_[11] ),
+        .Q(\addrb_reg[11]_0 [11]));
   FDCE \addrb_reg[1] 
        (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
+        .CE(\addrb[11]_i_1_n_0 ),
         .CLR(rstb),
-        .D(address_counter_reg[1]),
-        .Q(\addrb_reg[12]_0 [1]));
+        .D(\address_counter_reg_n_0_[1] ),
+        .Q(\addrb_reg[11]_0 [1]));
   FDCE \addrb_reg[2] 
        (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
+        .CE(\addrb[11]_i_1_n_0 ),
         .CLR(rstb),
-        .D(address_counter_reg[2]),
-        .Q(\addrb_reg[12]_0 [2]));
+        .D(\address_counter_reg_n_0_[2] ),
+        .Q(\addrb_reg[11]_0 [2]));
   FDCE \addrb_reg[3] 
        (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
+        .CE(\addrb[11]_i_1_n_0 ),
         .CLR(rstb),
-        .D(address_counter_reg[3]),
-        .Q(\addrb_reg[12]_0 [3]));
+        .D(\address_counter_reg_n_0_[3] ),
+        .Q(\addrb_reg[11]_0 [3]));
   FDCE \addrb_reg[4] 
        (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
+        .CE(\addrb[11]_i_1_n_0 ),
         .CLR(rstb),
-        .D(address_counter_reg[4]),
-        .Q(\addrb_reg[12]_0 [4]));
+        .D(\address_counter_reg_n_0_[4] ),
+        .Q(\addrb_reg[11]_0 [4]));
   FDCE \addrb_reg[5] 
        (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
+        .CE(\addrb[11]_i_1_n_0 ),
         .CLR(rstb),
-        .D(address_counter_reg[5]),
-        .Q(\addrb_reg[12]_0 [5]));
+        .D(\address_counter_reg_n_0_[5] ),
+        .Q(\addrb_reg[11]_0 [5]));
   FDCE \addrb_reg[6] 
        (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
+        .CE(\addrb[11]_i_1_n_0 ),
         .CLR(rstb),
-        .D(address_counter_reg[6]),
-        .Q(\addrb_reg[12]_0 [6]));
+        .D(\address_counter_reg_n_0_[6] ),
+        .Q(\addrb_reg[11]_0 [6]));
   FDCE \addrb_reg[7] 
        (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
+        .CE(\addrb[11]_i_1_n_0 ),
         .CLR(rstb),
-        .D(address_counter_reg[7]),
-        .Q(\addrb_reg[12]_0 [7]));
+        .D(\address_counter_reg_n_0_[7] ),
+        .Q(\addrb_reg[11]_0 [7]));
   FDCE \addrb_reg[8] 
        (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
+        .CE(\addrb[11]_i_1_n_0 ),
         .CLR(rstb),
-        .D(address_counter_reg[8]),
-        .Q(\addrb_reg[12]_0 [8]));
+        .D(\address_counter_reg_n_0_[8] ),
+        .Q(\addrb_reg[11]_0 [8]));
   FDCE \addrb_reg[9] 
        (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
+        .CE(\addrb[11]_i_1_n_0 ),
         .CLR(rstb),
-        .D(address_counter_reg[9]),
-        .Q(\addrb_reg[12]_0 [9]));
+        .D(\address_counter_reg_n_0_[9] ),
+        .Q(\addrb_reg[11]_0 [9]));
+  (* ADDER_THRESHOLD = "35" *) 
+  CARRY4 address_counter1_carry
+       (.CI(1'b0),
+        .CO({address_counter1_carry_n_0,address_counter1_carry_n_1,address_counter1_carry_n_2,address_counter1_carry_n_3}),
+        .CYINIT(\address_counter_reg_n_0_[0] ),
+        .DI({1'b0,1'b0,1'b0,1'b0}),
+        .O({address_counter1_carry_n_4,address_counter1_carry_n_5,address_counter1_carry_n_6,address_counter1_carry_n_7}),
+        .S({\address_counter_reg_n_0_[4] ,\address_counter_reg_n_0_[3] ,\address_counter_reg_n_0_[2] ,\address_counter_reg_n_0_[1] }));
+  (* ADDER_THRESHOLD = "35" *) 
+  CARRY4 address_counter1_carry__0
+       (.CI(address_counter1_carry_n_0),
+        .CO({address_counter1_carry__0_n_0,address_counter1_carry__0_n_1,address_counter1_carry__0_n_2,address_counter1_carry__0_n_3}),
+        .CYINIT(1'b0),
+        .DI({1'b0,1'b0,1'b0,1'b0}),
+        .O({address_counter1_carry__0_n_4,address_counter1_carry__0_n_5,address_counter1_carry__0_n_6,address_counter1_carry__0_n_7}),
+        .S({\address_counter_reg_n_0_[8] ,\address_counter_reg_n_0_[7] ,\address_counter_reg_n_0_[6] ,\address_counter_reg_n_0_[5] }));
+  (* ADDER_THRESHOLD = "35" *) 
+  CARRY4 address_counter1_carry__1
+       (.CI(address_counter1_carry__0_n_0),
+        .CO({NLW_address_counter1_carry__1_CO_UNCONNECTED[3:2],address_counter1_carry__1_n_2,address_counter1_carry__1_n_3}),
+        .CYINIT(1'b0),
+        .DI({1'b0,1'b0,1'b0,1'b0}),
+        .O({NLW_address_counter1_carry__1_O_UNCONNECTED[3],address_counter1_carry__1_n_5,address_counter1_carry__1_n_6,address_counter1_carry__1_n_7}),
+        .S({1'b0,\address_counter_reg_n_0_[11] ,\address_counter_reg_n_0_[10] ,\address_counter_reg_n_0_[9] }));
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  LUT2 #(
+    .INIT(4'h1)) 
+    \address_counter[0]_i_1 
+       (.I0(\address_counter_reg_n_0_[0] ),
+        .I1(full_i_2_n_0),
+        .O(\address_counter[0]_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \address_counter[10]_i_1 
+       (.I0(address_counter1_carry__1_n_6),
+        .I1(full_i_2_n_0),
+        .O(address_counter[10]));
   LUT3 #(
     .INIT(8'h80)) 
-    \address_counter[0]_i_1 
+    \address_counter[11]_i_1 
        (.I0(byte_counter),
         .I1(\byte_counter_reg_n_0_[1] ),
         .I2(\byte_counter_reg_n_0_[0] ),
-        .O(address_counter));
-  LUT6 #(
-    .INIT(64'h2AAAAAAAAAAAAAAA)) 
-    \address_counter[0]_i_3 
-       (.I0(address_counter_reg[0]),
-        .I1(full_i_3_n_0),
-        .I2(address_counter_reg[4]),
-        .I3(address_counter_reg[5]),
-        .I4(address_counter_reg[6]),
-        .I5(full_i_5_n_0),
-        .O(\address_counter[0]_i_3_n_0 ));
-  LUT6 #(
-    .INIT(64'h2AAAAAAAAAAAAAAA)) 
-    \address_counter[0]_i_4 
-       (.I0(address_counter_reg[3]),
-        .I1(full_i_3_n_0),
-        .I2(address_counter_reg[4]),
-        .I3(address_counter_reg[5]),
-        .I4(address_counter_reg[6]),
-        .I5(full_i_5_n_0),
-        .O(\address_counter[0]_i_4_n_0 ));
-  LUT6 #(
-    .INIT(64'h2AAAAAAAAAAAAAAA)) 
-    \address_counter[0]_i_5 
-       (.I0(address_counter_reg[2]),
-        .I1(full_i_3_n_0),
-        .I2(address_counter_reg[4]),
-        .I3(address_counter_reg[5]),
-        .I4(address_counter_reg[6]),
-        .I5(full_i_5_n_0),
-        .O(\address_counter[0]_i_5_n_0 ));
-  LUT6 #(
-    .INIT(64'h2AAAAAAAAAAAAAAA)) 
-    \address_counter[0]_i_6 
-       (.I0(address_counter_reg[1]),
-        .I1(full_i_3_n_0),
-        .I2(address_counter_reg[4]),
-        .I3(address_counter_reg[5]),
-        .I4(address_counter_reg[6]),
-        .I5(full_i_5_n_0),
-        .O(\address_counter[0]_i_6_n_0 ));
-  LUT6 #(
-    .INIT(64'h1555555555555555)) 
-    \address_counter[0]_i_7 
-       (.I0(address_counter_reg[0]),
-        .I1(full_i_3_n_0),
-        .I2(address_counter_reg[4]),
-        .I3(address_counter_reg[5]),
-        .I4(address_counter_reg[6]),
-        .I5(full_i_5_n_0),
-        .O(\address_counter[0]_i_7_n_0 ));
-  LUT6 #(
-    .INIT(64'h2AAAAAAAAAAAAAAA)) 
-    \address_counter[12]_i_2 
-       (.I0(address_counter_reg[12]),
-        .I1(full_i_3_n_0),
-        .I2(address_counter_reg[4]),
-        .I3(address_counter_reg[5]),
-        .I4(address_counter_reg[6]),
-        .I5(full_i_5_n_0),
-        .O(\address_counter[12]_i_2_n_0 ));
-  LUT6 #(
-    .INIT(64'h2AAAAAAAAAAAAAAA)) 
-    \address_counter[4]_i_2 
-       (.I0(address_counter_reg[7]),
-        .I1(full_i_3_n_0),
-        .I2(address_counter_reg[4]),
-        .I3(address_counter_reg[5]),
-        .I4(address_counter_reg[6]),
-        .I5(full_i_5_n_0),
-        .O(\address_counter[4]_i_2_n_0 ));
-  LUT5 #(
-    .INIT(32'h7F00FF00)) 
-    \address_counter[4]_i_3 
-       (.I0(full_i_3_n_0),
-        .I1(address_counter_reg[4]),
-        .I2(address_counter_reg[5]),
-        .I3(address_counter_reg[6]),
-        .I4(full_i_5_n_0),
-        .O(\address_counter[4]_i_3_n_0 ));
-  LUT5 #(
-    .INIT(32'h70F0F0F0)) 
-    \address_counter[4]_i_4 
-       (.I0(full_i_3_n_0),
-        .I1(address_counter_reg[4]),
-        .I2(address_counter_reg[5]),
-        .I3(address_counter_reg[6]),
-        .I4(full_i_5_n_0),
-        .O(\address_counter[4]_i_4_n_0 ));
-  LUT5 #(
-    .INIT(32'h4CCCCCCC)) 
-    \address_counter[4]_i_5 
-       (.I0(full_i_3_n_0),
-        .I1(address_counter_reg[4]),
-        .I2(address_counter_reg[5]),
-        .I3(address_counter_reg[6]),
-        .I4(full_i_5_n_0),
-        .O(\address_counter[4]_i_5_n_0 ));
-  LUT6 #(
-    .INIT(64'h2AAAAAAAAAAAAAAA)) 
-    \address_counter[8]_i_2 
-       (.I0(address_counter_reg[11]),
-        .I1(full_i_3_n_0),
-        .I2(address_counter_reg[4]),
-        .I3(address_counter_reg[5]),
-        .I4(address_counter_reg[6]),
-        .I5(full_i_5_n_0),
-        .O(\address_counter[8]_i_2_n_0 ));
-  LUT6 #(
-    .INIT(64'h2AAAAAAAAAAAAAAA)) 
-    \address_counter[8]_i_3 
-       (.I0(address_counter_reg[10]),
-        .I1(full_i_3_n_0),
-        .I2(address_counter_reg[4]),
-        .I3(address_counter_reg[5]),
-        .I4(address_counter_reg[6]),
-        .I5(full_i_5_n_0),
-        .O(\address_counter[8]_i_3_n_0 ));
-  LUT6 #(
-    .INIT(64'h2AAAAAAAAAAAAAAA)) 
-    \address_counter[8]_i_4 
-       (.I0(address_counter_reg[9]),
-        .I1(full_i_3_n_0),
-        .I2(address_counter_reg[4]),
-        .I3(address_counter_reg[5]),
-        .I4(address_counter_reg[6]),
-        .I5(full_i_5_n_0),
-        .O(\address_counter[8]_i_4_n_0 ));
-  LUT6 #(
-    .INIT(64'h2AAAAAAAAAAAAAAA)) 
-    \address_counter[8]_i_5 
-       (.I0(address_counter_reg[8]),
-        .I1(full_i_3_n_0),
-        .I2(address_counter_reg[4]),
-        .I3(address_counter_reg[5]),
-        .I4(address_counter_reg[6]),
-        .I5(full_i_5_n_0),
-        .O(\address_counter[8]_i_5_n_0 ));
+        .O(address_counter_0));
+  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \address_counter[11]_i_2 
+       (.I0(address_counter1_carry__1_n_5),
+        .I1(full_i_2_n_0),
+        .O(address_counter[11]));
+  LUT2 #(
+    .INIT(4'h2)) 
+    \address_counter[1]_i_1 
+       (.I0(address_counter1_carry_n_7),
+        .I1(full_i_2_n_0),
+        .O(address_counter[1]));
+  (* SOFT_HLUTNM = "soft_lutpair9" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \address_counter[2]_i_1 
+       (.I0(address_counter1_carry_n_6),
+        .I1(full_i_2_n_0),
+        .O(address_counter[2]));
+  (* SOFT_HLUTNM = "soft_lutpair9" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \address_counter[3]_i_1 
+       (.I0(address_counter1_carry_n_5),
+        .I1(full_i_2_n_0),
+        .O(address_counter[3]));
+  (* SOFT_HLUTNM = "soft_lutpair8" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \address_counter[4]_i_1 
+       (.I0(address_counter1_carry_n_4),
+        .I1(full_i_2_n_0),
+        .O(address_counter[4]));
+  (* SOFT_HLUTNM = "soft_lutpair8" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \address_counter[5]_i_1 
+       (.I0(address_counter1_carry__0_n_7),
+        .I1(full_i_2_n_0),
+        .O(address_counter[5]));
+  (* SOFT_HLUTNM = "soft_lutpair6" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \address_counter[6]_i_1 
+       (.I0(address_counter1_carry__0_n_6),
+        .I1(full_i_2_n_0),
+        .O(address_counter[6]));
+  (* SOFT_HLUTNM = "soft_lutpair7" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \address_counter[7]_i_1 
+       (.I0(address_counter1_carry__0_n_5),
+        .I1(full_i_2_n_0),
+        .O(address_counter[7]));
+  (* SOFT_HLUTNM = "soft_lutpair7" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \address_counter[8]_i_1 
+       (.I0(address_counter1_carry__0_n_4),
+        .I1(full_i_2_n_0),
+        .O(address_counter[8]));
+  (* SOFT_HLUTNM = "soft_lutpair6" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \address_counter[9]_i_1 
+       (.I0(address_counter1_carry__1_n_7),
+        .I1(full_i_2_n_0),
+        .O(address_counter[9]));
   FDCE \address_counter_reg[0] 
        (.C(clk),
-        .CE(address_counter),
+        .CE(address_counter_0),
         .CLR(rstb),
-        .D(\address_counter_reg[0]_i_2_n_7 ),
-        .Q(address_counter_reg[0]));
-  (* ADDER_THRESHOLD = "11" *) 
-  CARRY4 \address_counter_reg[0]_i_2 
-       (.CI(1'b0),
-        .CO({\address_counter_reg[0]_i_2_n_0 ,\address_counter_reg[0]_i_2_n_1 ,\address_counter_reg[0]_i_2_n_2 ,\address_counter_reg[0]_i_2_n_3 }),
-        .CYINIT(1'b0),
-        .DI({1'b0,1'b0,1'b0,\address_counter[0]_i_3_n_0 }),
-        .O({\address_counter_reg[0]_i_2_n_4 ,\address_counter_reg[0]_i_2_n_5 ,\address_counter_reg[0]_i_2_n_6 ,\address_counter_reg[0]_i_2_n_7 }),
-        .S({\address_counter[0]_i_4_n_0 ,\address_counter[0]_i_5_n_0 ,\address_counter[0]_i_6_n_0 ,\address_counter[0]_i_7_n_0 }));
+        .D(\address_counter[0]_i_1_n_0 ),
+        .Q(\address_counter_reg_n_0_[0] ));
   FDCE \address_counter_reg[10] 
        (.C(clk),
-        .CE(address_counter),
+        .CE(address_counter_0),
         .CLR(rstb),
-        .D(\address_counter_reg[8]_i_1_n_5 ),
-        .Q(address_counter_reg[10]));
+        .D(address_counter[10]),
+        .Q(\address_counter_reg_n_0_[10] ));
   FDCE \address_counter_reg[11] 
        (.C(clk),
-        .CE(address_counter),
+        .CE(address_counter_0),
         .CLR(rstb),
-        .D(\address_counter_reg[8]_i_1_n_4 ),
-        .Q(address_counter_reg[11]));
-  FDCE \address_counter_reg[12] 
-       (.C(clk),
-        .CE(address_counter),
-        .CLR(rstb),
-        .D(\address_counter_reg[12]_i_1_n_7 ),
-        .Q(address_counter_reg[12]));
-  (* ADDER_THRESHOLD = "11" *) 
-  CARRY4 \address_counter_reg[12]_i_1 
-       (.CI(\address_counter_reg[8]_i_1_n_0 ),
-        .CO(\NLW_address_counter_reg[12]_i_1_CO_UNCONNECTED [3:0]),
-        .CYINIT(1'b0),
-        .DI({1'b0,1'b0,1'b0,1'b0}),
-        .O({\NLW_address_counter_reg[12]_i_1_O_UNCONNECTED [3:1],\address_counter_reg[12]_i_1_n_7 }),
-        .S({1'b0,1'b0,1'b0,\address_counter[12]_i_2_n_0 }));
+        .D(address_counter[11]),
+        .Q(\address_counter_reg_n_0_[11] ));
   FDCE \address_counter_reg[1] 
        (.C(clk),
-        .CE(address_counter),
+        .CE(address_counter_0),
         .CLR(rstb),
-        .D(\address_counter_reg[0]_i_2_n_6 ),
-        .Q(address_counter_reg[1]));
+        .D(address_counter[1]),
+        .Q(\address_counter_reg_n_0_[1] ));
   FDCE \address_counter_reg[2] 
        (.C(clk),
-        .CE(address_counter),
+        .CE(address_counter_0),
         .CLR(rstb),
-        .D(\address_counter_reg[0]_i_2_n_5 ),
-        .Q(address_counter_reg[2]));
+        .D(address_counter[2]),
+        .Q(\address_counter_reg_n_0_[2] ));
   FDCE \address_counter_reg[3] 
        (.C(clk),
-        .CE(address_counter),
+        .CE(address_counter_0),
         .CLR(rstb),
-        .D(\address_counter_reg[0]_i_2_n_4 ),
-        .Q(address_counter_reg[3]));
+        .D(address_counter[3]),
+        .Q(\address_counter_reg_n_0_[3] ));
   FDCE \address_counter_reg[4] 
        (.C(clk),
-        .CE(address_counter),
+        .CE(address_counter_0),
         .CLR(rstb),
-        .D(\address_counter_reg[4]_i_1_n_7 ),
-        .Q(address_counter_reg[4]));
-  (* ADDER_THRESHOLD = "11" *) 
-  CARRY4 \address_counter_reg[4]_i_1 
-       (.CI(\address_counter_reg[0]_i_2_n_0 ),
-        .CO({\address_counter_reg[4]_i_1_n_0 ,\address_counter_reg[4]_i_1_n_1 ,\address_counter_reg[4]_i_1_n_2 ,\address_counter_reg[4]_i_1_n_3 }),
-        .CYINIT(1'b0),
-        .DI({1'b0,1'b0,1'b0,1'b0}),
-        .O({\address_counter_reg[4]_i_1_n_4 ,\address_counter_reg[4]_i_1_n_5 ,\address_counter_reg[4]_i_1_n_6 ,\address_counter_reg[4]_i_1_n_7 }),
-        .S({\address_counter[4]_i_2_n_0 ,\address_counter[4]_i_3_n_0 ,\address_counter[4]_i_4_n_0 ,\address_counter[4]_i_5_n_0 }));
+        .D(address_counter[4]),
+        .Q(\address_counter_reg_n_0_[4] ));
   FDCE \address_counter_reg[5] 
        (.C(clk),
-        .CE(address_counter),
+        .CE(address_counter_0),
         .CLR(rstb),
-        .D(\address_counter_reg[4]_i_1_n_6 ),
-        .Q(address_counter_reg[5]));
+        .D(address_counter[5]),
+        .Q(\address_counter_reg_n_0_[5] ));
   FDCE \address_counter_reg[6] 
        (.C(clk),
-        .CE(address_counter),
+        .CE(address_counter_0),
         .CLR(rstb),
-        .D(\address_counter_reg[4]_i_1_n_5 ),
-        .Q(address_counter_reg[6]));
+        .D(address_counter[6]),
+        .Q(\address_counter_reg_n_0_[6] ));
   FDCE \address_counter_reg[7] 
        (.C(clk),
-        .CE(address_counter),
+        .CE(address_counter_0),
         .CLR(rstb),
-        .D(\address_counter_reg[4]_i_1_n_4 ),
-        .Q(address_counter_reg[7]));
+        .D(address_counter[7]),
+        .Q(\address_counter_reg_n_0_[7] ));
   FDCE \address_counter_reg[8] 
        (.C(clk),
-        .CE(address_counter),
+        .CE(address_counter_0),
         .CLR(rstb),
-        .D(\address_counter_reg[8]_i_1_n_7 ),
-        .Q(address_counter_reg[8]));
-  (* ADDER_THRESHOLD = "11" *) 
-  CARRY4 \address_counter_reg[8]_i_1 
-       (.CI(\address_counter_reg[4]_i_1_n_0 ),
-        .CO({\address_counter_reg[8]_i_1_n_0 ,\address_counter_reg[8]_i_1_n_1 ,\address_counter_reg[8]_i_1_n_2 ,\address_counter_reg[8]_i_1_n_3 }),
-        .CYINIT(1'b0),
-        .DI({1'b0,1'b0,1'b0,1'b0}),
-        .O({\address_counter_reg[8]_i_1_n_4 ,\address_counter_reg[8]_i_1_n_5 ,\address_counter_reg[8]_i_1_n_6 ,\address_counter_reg[8]_i_1_n_7 }),
-        .S({\address_counter[8]_i_2_n_0 ,\address_counter[8]_i_3_n_0 ,\address_counter[8]_i_4_n_0 ,\address_counter[8]_i_5_n_0 }));
+        .D(address_counter[8]),
+        .Q(\address_counter_reg_n_0_[8] ));
   FDCE \address_counter_reg[9] 
        (.C(clk),
-        .CE(address_counter),
+        .CE(address_counter_0),
         .CLR(rstb),
-        .D(\address_counter_reg[8]_i_1_n_6 ),
-        .Q(address_counter_reg[9]));
+        .D(address_counter[9]),
+        .Q(\address_counter_reg_n_0_[9] ));
   LUT1 #(
     .INIT(2'h1)) 
     bram_inst_i_1
        (.I0(reset_n),
         .O(rstb));
-  (* SOFT_HLUTNM = "soft_lutpair3" *) 
   LUT2 #(
     .INIT(4'h6)) 
     \byte_counter[0]_i_1 
        (.I0(byte_counter),
         .I1(\byte_counter_reg_n_0_[0] ),
         .O(\byte_counter[0]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair3" *) 
+  (* SOFT_HLUTNM = "soft_lutpair0" *) 
   LUT3 #(
     .INIT(8'h78)) 
     \byte_counter[1]_i_1 
@@ -871,7 +790,7 @@ module design_1_top_0_0_dma_to_bram_bridge
         .I3(Q),
         .I4(\FSM_onehot_state_reg_n_0_[0] ),
         .O(enb_i_1_n_0));
-  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
   LUT4 #(
     .INIT(16'h0C08)) 
     enb_i_2
@@ -886,61 +805,57 @@ module design_1_top_0_0_dma_to_bram_bridge
         .CLR(rstb),
         .D(enb_i_2_n_0),
         .Q(enb));
-  LUT6 #(
-    .INIT(64'hFFFFFFFF80000000)) 
+  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  LUT5 #(
+    .INIT(32'hFFFF8000)) 
     full_i_1
-       (.I0(full_i_2_n_0),
-        .I1(full_i_3_n_0),
-        .I2(full_i_4_n_0),
-        .I3(full_i_5_n_0),
-        .I4(byte_counter),
-        .I5(full_reg_0),
+       (.I0(\byte_counter_reg_n_0_[1] ),
+        .I1(\byte_counter_reg_n_0_[0] ),
+        .I2(full_i_2_n_0),
+        .I3(byte_counter),
+        .I4(full_reg_0),
         .O(full_i_1_n_0));
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT5 #(
+    .INIT(32'h80000000)) 
     full_i_2
-       (.I0(\byte_counter_reg_n_0_[0] ),
-        .I1(\byte_counter_reg_n_0_[1] ),
+       (.I0(full_i_3_n_0),
+        .I1(\address_counter_reg_n_0_[6] ),
+        .I2(\address_counter_reg_n_0_[5] ),
+        .I3(\address_counter_reg_n_0_[4] ),
+        .I4(full_i_4_n_0),
         .O(full_i_2_n_0));
+  LUT5 #(
+    .INIT(32'h80000000)) 
+    full_i_3
+       (.I0(\address_counter_reg_n_0_[11] ),
+        .I1(\address_counter_reg_n_0_[10] ),
+        .I2(\address_counter_reg_n_0_[9] ),
+        .I3(\address_counter_reg_n_0_[7] ),
+        .I4(\address_counter_reg_n_0_[8] ),
+        .O(full_i_3_n_0));
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
   LUT4 #(
     .INIT(16'h8000)) 
-    full_i_3
-       (.I0(address_counter_reg[1]),
-        .I1(address_counter_reg[0]),
-        .I2(address_counter_reg[3]),
-        .I3(address_counter_reg[2]),
-        .O(full_i_3_n_0));
-  LUT3 #(
-    .INIT(8'h80)) 
     full_i_4
-       (.I0(address_counter_reg[6]),
-        .I1(address_counter_reg[5]),
-        .I2(address_counter_reg[4]),
+       (.I0(\address_counter_reg_n_0_[1] ),
+        .I1(\address_counter_reg_n_0_[0] ),
+        .I2(\address_counter_reg_n_0_[3] ),
+        .I3(\address_counter_reg_n_0_[2] ),
         .O(full_i_4_n_0));
-  LUT6 #(
-    .INIT(64'h8000000000000000)) 
-    full_i_5
-       (.I0(address_counter_reg[10]),
-        .I1(address_counter_reg[12]),
-        .I2(address_counter_reg[11]),
-        .I3(address_counter_reg[9]),
-        .I4(address_counter_reg[7]),
-        .I5(address_counter_reg[8]),
-        .O(full_i_5_n_0));
   FDCE full_reg
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
         .D(full_i_1_n_0),
         .Q(full_reg_0));
-  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
   LUT2 #(
     .INIT(4'h2)) 
     sample_en_i_1
        (.I0(enable_trng),
         .I1(full_reg_0),
         .O(enable_trng_0));
-  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  (* SOFT_HLUTNM = "soft_lutpair3" *) 
   LUT4 #(
     .INIT(16'h1110)) 
     \web[0]_i_1 
@@ -949,7 +864,7 @@ module design_1_top_0_0_dma_to_bram_bridge
         .I2(byte_counter),
         .I3(\FSM_onehot_state_reg_n_0_[0] ),
         .O(\web[0]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  (* SOFT_HLUTNM = "soft_lutpair3" *) 
   LUT4 #(
     .INIT(16'h4440)) 
     \web[1]_i_1 
@@ -958,7 +873,7 @@ module design_1_top_0_0_dma_to_bram_bridge
         .I2(byte_counter),
         .I3(\FSM_onehot_state_reg_n_0_[0] ),
         .O(\web[1]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
   LUT4 #(
     .INIT(16'h4440)) 
     \web[2]_i_1 
@@ -967,7 +882,7 @@ module design_1_top_0_0_dma_to_bram_bridge
         .I2(byte_counter),
         .I3(\FSM_onehot_state_reg_n_0_[0] ),
         .O(\web[2]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
   LUT4 #(
     .INIT(16'h8880)) 
     \web[3]_i_1 
@@ -1100,7 +1015,7 @@ module design_1_top_0_0_neoTRNG
         .I1(rnd_o),
         .I2(cell_rnd_2),
         .O(p_1_out__0));
-  (* SOFT_HLUTNM = "soft_lutpair8" *) 
+  (* SOFT_HLUTNM = "soft_lutpair14" *) 
   LUT3 #(
     .INIT(8'h04)) 
     \sample_cnt[0]_i_1 
@@ -1108,7 +1023,7 @@ module design_1_top_0_0_neoTRNG
         .I1(sample_en),
         .I2(Q),
         .O(\sample_cnt[0]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  (* SOFT_HLUTNM = "soft_lutpair11" *) 
   LUT4 #(
     .INIT(16'h0060)) 
     \sample_cnt[1]_i_1 
@@ -1117,7 +1032,7 @@ module design_1_top_0_0_neoTRNG
         .I2(sample_en),
         .I3(Q),
         .O(\sample_cnt[1]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  (* SOFT_HLUTNM = "soft_lutpair11" *) 
   LUT5 #(
     .INIT(32'h00006A00)) 
     \sample_cnt[2]_i_1 
@@ -1183,7 +1098,7 @@ module design_1_top_0_0_neoTRNG
         .CLR(rstb),
         .D(sample_en_reg_0),
         .Q(sample_en));
-  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+  (* SOFT_HLUTNM = "soft_lutpair10" *) 
   LUT4 #(
     .INIT(16'h0060)) 
     \sample_sreg[0]_i_1 
@@ -1192,7 +1107,7 @@ module design_1_top_0_0_neoTRNG
         .I2(sample_en),
         .I3(Q),
         .O(\sample_sreg[0]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+  (* SOFT_HLUTNM = "soft_lutpair10" *) 
   LUT5 #(
     .INIT(32'h00009600)) 
     \sample_sreg[1]_i_1 
@@ -1211,7 +1126,7 @@ module design_1_top_0_0_neoTRNG
         .I3(sample_en),
         .I4(Q),
         .O(\sample_sreg[2]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair6" *) 
+  (* SOFT_HLUTNM = "soft_lutpair12" *) 
   LUT3 #(
     .INIT(8'h08)) 
     \sample_sreg[3]_i_1 
@@ -1219,7 +1134,7 @@ module design_1_top_0_0_neoTRNG
         .I1(sample_en),
         .I2(Q),
         .O(\sample_sreg[3]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair6" *) 
+  (* SOFT_HLUTNM = "soft_lutpair12" *) 
   LUT3 #(
     .INIT(8'h08)) 
     \sample_sreg[4]_i_1 
@@ -1227,7 +1142,7 @@ module design_1_top_0_0_neoTRNG
         .I1(sample_en),
         .I2(Q),
         .O(\sample_sreg[4]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair7" *) 
+  (* SOFT_HLUTNM = "soft_lutpair13" *) 
   LUT3 #(
     .INIT(8'h08)) 
     \sample_sreg[5]_i_1 
@@ -1235,7 +1150,7 @@ module design_1_top_0_0_neoTRNG
         .I1(sample_en),
         .I2(Q),
         .O(\sample_sreg[5]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair7" *) 
+  (* SOFT_HLUTNM = "soft_lutpair13" *) 
   LUT3 #(
     .INIT(8'h08)) 
     \sample_sreg[6]_i_1 
@@ -1252,7 +1167,7 @@ module design_1_top_0_0_neoTRNG
         .I3(\debias_sreg_reg_n_0_[1] ),
         .I4(debias_state),
         .O(sample_sreg));
-  (* SOFT_HLUTNM = "soft_lutpair8" *) 
+  (* SOFT_HLUTNM = "soft_lutpair14" *) 
   LUT3 #(
     .INIT(8'h08)) 
     \sample_sreg[7]_i_2 
@@ -1945,7 +1860,7 @@ module design_1_top_0_0_top
   output bram_full;
 
   wire [31:0]addra;
-  wire [12:0]bram_addrb;
+  wire [11:0]bram_addrb;
   wire [31:0]bram_dinb;
   wire bram_enb;
   wire bram_full;
@@ -1969,7 +1884,7 @@ module design_1_top_0_0_top
   (* x_core_info = "blk_mem_gen_v8_4_5,Vivado 2022.2" *) 
   design_1_top_0_0_blk_mem_gen_0 bram_inst
        (.addra(addra),
-        .addrb({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,bram_addrb}),
+        .addrb({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,bram_addrb}),
         .clka(clk),
         .clkb(clk),
         .dina(dina),
@@ -1986,7 +1901,7 @@ module design_1_top_0_0_top
         .web(bram_web));
   design_1_top_0_0_dma_to_bram_bridge bridge_inst
        (.Q(neo_valid),
-        .\addrb_reg[12]_0 (bram_addrb),
+        .\addrb_reg[11]_0 (bram_addrb),
         .clk(clk),
         .\dinb_reg[31]_0 (bram_dinb),
         .\dinb_reg[31]_1 ({neo_data_out,sample_sreg}),

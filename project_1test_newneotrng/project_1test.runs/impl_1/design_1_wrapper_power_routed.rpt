@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2022.2 (lin64) Build 3671981 Fri Oct 14 04:59:54 MDT 2022
-| Date             : Wed Nov 25 20:08:05 2026
+| Date             : Thu Nov 26 13:43:00 2026
 | Host             : Victor running 64-bit unknown
 | Command          : report_power -file design_1_wrapper_power_routed.rpt -pb design_1_wrapper_power_summary_routed.pb -rpx design_1_wrapper_power_routed.rpx
 | Design           : design_1_wrapper
@@ -33,7 +33,7 @@ Table of Contents
 | Total On-Chip Power (W)  | 1.447        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 1.311        |
+| Dynamic (W)              | 1.312        |
 | Device Static (W)        | 0.135        |
 | Effective TJA (C/W)      | 11.5         |
 | Max Ambient (C)          | 68.3         |
@@ -52,16 +52,16 @@ Table of Contents
 +--------------------------+-----------+----------+-----------+-----------------+
 | On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
 +--------------------------+-----------+----------+-----------+-----------------+
-| Clocks                   |     0.023 |        3 |       --- |             --- |
-| Slice Logic              |     0.014 |    12363 |       --- |             --- |
-|   LUT as Logic           |     0.012 |     4273 |     53200 |            8.03 |
+| Clocks                   |     0.022 |        3 |       --- |             --- |
+| Slice Logic              |     0.015 |    12354 |       --- |             --- |
+|   LUT as Logic           |     0.013 |     4255 |     53200 |            8.00 |
 |   LUT as Distributed RAM |    <0.001 |      410 |     17400 |            2.36 |
-|   Register               |    <0.001 |     5130 |    106400 |            4.82 |
+|   Register               |    <0.001 |     5129 |    106400 |            4.82 |
 |   LUT as Shift Register  |    <0.001 |      323 |     17400 |            1.86 |
-|   CARRY4                 |    <0.001 |       26 |     13300 |            0.20 |
-|   F7/F8 Muxes            |    <0.001 |        5 |     53200 |           <0.01 |
+|   CARRY4                 |    <0.001 |       25 |     13300 |            0.19 |
+|   F7/F8 Muxes            |    <0.001 |        4 |     53200 |           <0.01 |
 |   Others                 |     0.000 |      618 |       --- |             --- |
-| Signals                  |     0.016 |     7892 |       --- |             --- |
+| Signals                  |     0.017 |     7889 |       --- |             --- |
 | Block RAM                |     0.003 |        1 |       140 |            0.71 |
 | PS7                      |     1.256 |        1 |       --- |             --- |
 | Static Power             |     0.135 |          |           |                 |
@@ -151,12 +151,12 @@ Table of Contents
 +--------------------------+-----------+
 | Name                     | Power (W) |
 +--------------------------+-----------+
-| design_1_wrapper         |     1.311 |
-|   design_1_i             |     1.311 |
+| design_1_wrapper         |     1.312 |
+|   design_1_i             |     1.312 |
 |     axi_bram_ctrl_0      |     0.002 |
 |       U0                 |     0.002 |
-|     axi_smc              |     0.049 |
-|       inst               |     0.049 |
+|     axi_smc              |     0.050 |
+|       inst               |     0.050 |
 |     processing_system7_0 |     1.256 |
 |       inst               |     1.256 |
 |     top_0                |     0.003 |

@@ -1,7 +1,7 @@
 //Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2022.2 (lin64) Build 3671981 Fri Oct 14 04:59:54 MDT 2022
-//Date        : Wed Nov 25 20:04:40 2026
+//Date        : Thu Nov 26 13:37:32 2026
 //Host        : Victor running 64-bit unknown
 //Command     : generate_target design_1.bd
 //Design      : design_1
@@ -54,13 +54,13 @@ module design_1
   (* X_INTERFACE_INFO = "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO PS_PORB" *) inout FIXED_IO_ps_porb;
   (* X_INTERFACE_INFO = "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO PS_SRSTB" *) inout FIXED_IO_ps_srstb;
 
-  wire [12:0]axi_bram_ctrl_0_bram_addr_a;
+  wire [11:0]axi_bram_ctrl_0_bram_addr_a;
   wire axi_bram_ctrl_0_bram_en_a;
   wire [3:0]axi_bram_ctrl_0_bram_we_a;
   wire [31:0]axi_bram_ctrl_0_bram_wrdata_a;
   wire [0:0]axi_gpio_0_gpio2_io_o;
   wire [0:0]axi_gpio_0_gpio_io_o;
-  wire [12:0]axi_smc_M00_AXI_ARADDR;
+  wire [11:0]axi_smc_M00_AXI_ARADDR;
   wire [1:0]axi_smc_M00_AXI_ARBURST;
   wire [3:0]axi_smc_M00_AXI_ARCACHE;
   wire [7:0]axi_smc_M00_AXI_ARLEN;
@@ -69,7 +69,7 @@ module design_1
   wire axi_smc_M00_AXI_ARREADY;
   wire [2:0]axi_smc_M00_AXI_ARSIZE;
   wire axi_smc_M00_AXI_ARVALID;
-  wire [12:0]axi_smc_M00_AXI_AWADDR;
+  wire [11:0]axi_smc_M00_AXI_AWADDR;
   wire [1:0]axi_smc_M00_AXI_AWBURST;
   wire [3:0]axi_smc_M00_AXI_AWCACHE;
   wire [7:0]axi_smc_M00_AXI_AWLEN;
@@ -450,7 +450,7 @@ module design_1
         .peripheral_aresetn(rst_ps7_0_100M_peripheral_aresetn),
         .slowest_sync_clk(processing_system7_0_FCLK_CLK0));
   design_1_top_0_0 top_0
-       (.addra({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,axi_bram_ctrl_0_bram_addr_a}),
+       (.addra({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,axi_bram_ctrl_0_bram_addr_a}),
         .bram_full(top_0_bram_full),
         .clk(processing_system7_0_FCLK_CLK0),
         .dina(axi_bram_ctrl_0_bram_wrdata_a),

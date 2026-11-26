@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 04:59:54 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Thu Nov 26 13:37:50 2026
+# Process ID: 666884
+# Current directory: /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.runs/design_1_axi_smc_0_synth_1
+# Command line: vivado -log design_1_axi_smc_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_axi_smc_0.tcl
+# Log file: /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.runs/design_1_axi_smc_0_synth_1/design_1_axi_smc_0.vds
+# Journal file: /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.runs/design_1_axi_smc_0_synth_1/vivado.jou
+# Running On: Victor, OS: Linux, CPU Frequency: 3268.179 MHz, CPU Physical cores: 12, Host memory: 16057 MB
+#-----------------------------------------------------------
+source design_1_axi_smc_0.tcl -notrace
