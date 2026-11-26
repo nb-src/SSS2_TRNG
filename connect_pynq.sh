@@ -42,8 +42,24 @@ added_ip=false
 # remove only ip address added by us
 cleanup() {
     if [[ "$added_ip" == true ]]; then
-        sudo ip addr del "$LAPTOP_IP" dev "$iface"
-        echo "Removed temporary IP configuration from $iface."
+        # check interface still exist
+        if [[ ! -e "/sys/class/net/$iface" ]]; then
+            echo "Interface disconnected. No cleanup needed."
+            return 0
+        fi
+
+        # check temp ip still exists
+        if ! ip -o -4 addr show dev "$iface" | awk '{print $4}' | grep -Fxq "$LAPTOP_IP"; then
+            echo "Temporary IP already removed."
+            return 0
+        fi
+
+        # remove tmp ip
+        if sudo ip addr del "$LAPTOP_IP" dev "$iface"; then
+            echo "Removed temporary IP configuration from $iface."
+        else
+            echo "Could not remove temporary IP configuration." >&2
+        fi
     fi
 }
 
