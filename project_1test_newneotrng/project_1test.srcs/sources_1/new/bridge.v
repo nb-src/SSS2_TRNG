@@ -6,11 +6,12 @@ module dma_to_bram_bridge (
     output reg [31:0] dinb,       // Data input for BRAM
     output reg [31:0] addrb,      // Address for BRAM
     output reg enb,               // Enable signal for BRAM
+    output reg full,              // BRAM full
     output reg [3:0] web         // BRAM reset busy signal
 );
 
     // Parameters
-    localparam MEMORY_DEPTH = 8192;   // Depth of the memory
+    localparam MEMORY_DEPTH = 4096;   // Depth of the memory
     localparam ADDR_WIDTH = 13;       // Log2(MEMORY_DEPTH)
 
     // Address and byte position tracking
@@ -19,6 +20,8 @@ module dma_to_bram_bridge (
 
     // State machine states
     reg [1:0] state;
+    
+    wire write = valid_in && !full;
 
     localparam IDLE  = 2'b00,
                WRITE = 2'b01,
@@ -34,10 +37,11 @@ module dma_to_bram_bridge (
             web <= 4'b0000;
             address_counter <= 0;
             byte_counter <= 0;
+            full <= 1'b0;
         end else begin
             case (state)
                 IDLE: begin
-                    if (valid_in) begin
+                    if (write) begin
                         // Write the first byte of data
                         dinb[byte_counter*8 +: 8] <= data_in; // Insert data at the correct byte position
                         addrb <= {19'b0, address_counter};   // Set memory address
@@ -58,14 +62,19 @@ module dma_to_bram_bridge (
                     if (byte_counter == 3) begin
                         // If all 4 bytes are written, increment the address
                         byte_counter <= 0;
-                        address_counter <= (address_counter + 1) % MEMORY_DEPTH;
+                        if (address_counter == MEMORY_DEPTH - 1) begin 
+                            full <= 1;
+                            address_counter <= 0;
+                        end else begin
+                            address_counter <= (address_counter + 1) % MEMORY_DEPTH;
+                        end
                     end else begin
                         // Move to the next byte
                         byte_counter <= byte_counter + 1;
                     end
 
                     // Wait for the next valid input data
-                    if (valid_in) begin
+                    if (write) begin
                         dinb[byte_counter*8 +: 8] <= data_in; // Insert data at the next byte position
                         enb <= 1'b1;                        // Enable BRAM
                         web <= 4'b0001 << byte_counter;     // Enable write for the next byte

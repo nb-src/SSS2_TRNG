@@ -1,7 +1,7 @@
 -- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2022.2 (lin64) Build 3671981 Fri Oct 14 04:59:54 MDT 2022
--- Date        : Tue Nov 24 19:52:55 2026
+-- Date        : Thu Nov 26 13:38:25 2026
 -- Host        : Victor running 64-bit unknown
 -- Command     : write_vhdl -force -mode funcsim
 --               /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.gen/sources_1/bd/design_1/ip/design_1_top_0_0/design_1_top_0_0_sim_netlist.vhdl
@@ -18,11 +18,14 @@ entity design_1_top_0_0_dma_to_bram_bridge is
   port (
     enb : out STD_LOGIC;
     rstb : out STD_LOGIC;
+    full_reg_0 : out STD_LOGIC;
+    enable_trng_0 : out STD_LOGIC;
     \dinb_reg[31]_0\ : out STD_LOGIC_VECTOR ( 31 downto 0 );
-    \addrb_reg[12]_0\ : out STD_LOGIC_VECTOR ( 12 downto 0 );
+    \addrb_reg[11]_0\ : out STD_LOGIC_VECTOR ( 11 downto 0 );
     \web_reg[3]_0\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     clk : in STD_LOGIC;
     Q : in STD_LOGIC_VECTOR ( 0 to 0 );
+    enable_trng : in STD_LOGIC;
     reset_n : in STD_LOGIC;
     \dinb_reg[31]_1\ : in STD_LOGIC_VECTOR ( 7 downto 0 )
   );
@@ -35,35 +38,43 @@ architecture STRUCTURE of design_1_top_0_0_dma_to_bram_bridge is
   signal \FSM_onehot_state[1]_i_1_n_0\ : STD_LOGIC;
   signal \FSM_onehot_state_reg_n_0_[0]\ : STD_LOGIC;
   signal \FSM_onehot_state_reg_n_0_[1]\ : STD_LOGIC;
-  signal \addrb[12]_i_1_n_0\ : STD_LOGIC;
-  signal address_counter : STD_LOGIC;
-  signal \address_counter[0]_i_3_n_0\ : STD_LOGIC;
-  signal address_counter_reg : STD_LOGIC_VECTOR ( 12 downto 0 );
-  signal \address_counter_reg[0]_i_2_n_0\ : STD_LOGIC;
-  signal \address_counter_reg[0]_i_2_n_1\ : STD_LOGIC;
-  signal \address_counter_reg[0]_i_2_n_2\ : STD_LOGIC;
-  signal \address_counter_reg[0]_i_2_n_3\ : STD_LOGIC;
-  signal \address_counter_reg[0]_i_2_n_4\ : STD_LOGIC;
-  signal \address_counter_reg[0]_i_2_n_5\ : STD_LOGIC;
-  signal \address_counter_reg[0]_i_2_n_6\ : STD_LOGIC;
-  signal \address_counter_reg[0]_i_2_n_7\ : STD_LOGIC;
-  signal \address_counter_reg[12]_i_1_n_7\ : STD_LOGIC;
-  signal \address_counter_reg[4]_i_1_n_0\ : STD_LOGIC;
-  signal \address_counter_reg[4]_i_1_n_1\ : STD_LOGIC;
-  signal \address_counter_reg[4]_i_1_n_2\ : STD_LOGIC;
-  signal \address_counter_reg[4]_i_1_n_3\ : STD_LOGIC;
-  signal \address_counter_reg[4]_i_1_n_4\ : STD_LOGIC;
-  signal \address_counter_reg[4]_i_1_n_5\ : STD_LOGIC;
-  signal \address_counter_reg[4]_i_1_n_6\ : STD_LOGIC;
-  signal \address_counter_reg[4]_i_1_n_7\ : STD_LOGIC;
-  signal \address_counter_reg[8]_i_1_n_0\ : STD_LOGIC;
-  signal \address_counter_reg[8]_i_1_n_1\ : STD_LOGIC;
-  signal \address_counter_reg[8]_i_1_n_2\ : STD_LOGIC;
-  signal \address_counter_reg[8]_i_1_n_3\ : STD_LOGIC;
-  signal \address_counter_reg[8]_i_1_n_4\ : STD_LOGIC;
-  signal \address_counter_reg[8]_i_1_n_5\ : STD_LOGIC;
-  signal \address_counter_reg[8]_i_1_n_6\ : STD_LOGIC;
-  signal \address_counter_reg[8]_i_1_n_7\ : STD_LOGIC;
+  signal \addrb[11]_i_1_n_0\ : STD_LOGIC;
+  signal address_counter : STD_LOGIC_VECTOR ( 11 downto 1 );
+  signal \address_counter1_carry__0_n_0\ : STD_LOGIC;
+  signal \address_counter1_carry__0_n_1\ : STD_LOGIC;
+  signal \address_counter1_carry__0_n_2\ : STD_LOGIC;
+  signal \address_counter1_carry__0_n_3\ : STD_LOGIC;
+  signal \address_counter1_carry__0_n_4\ : STD_LOGIC;
+  signal \address_counter1_carry__0_n_5\ : STD_LOGIC;
+  signal \address_counter1_carry__0_n_6\ : STD_LOGIC;
+  signal \address_counter1_carry__0_n_7\ : STD_LOGIC;
+  signal \address_counter1_carry__1_n_2\ : STD_LOGIC;
+  signal \address_counter1_carry__1_n_3\ : STD_LOGIC;
+  signal \address_counter1_carry__1_n_5\ : STD_LOGIC;
+  signal \address_counter1_carry__1_n_6\ : STD_LOGIC;
+  signal \address_counter1_carry__1_n_7\ : STD_LOGIC;
+  signal address_counter1_carry_n_0 : STD_LOGIC;
+  signal address_counter1_carry_n_1 : STD_LOGIC;
+  signal address_counter1_carry_n_2 : STD_LOGIC;
+  signal address_counter1_carry_n_3 : STD_LOGIC;
+  signal address_counter1_carry_n_4 : STD_LOGIC;
+  signal address_counter1_carry_n_5 : STD_LOGIC;
+  signal address_counter1_carry_n_6 : STD_LOGIC;
+  signal address_counter1_carry_n_7 : STD_LOGIC;
+  signal \address_counter[0]_i_1_n_0\ : STD_LOGIC;
+  signal address_counter_0 : STD_LOGIC;
+  signal \address_counter_reg_n_0_[0]\ : STD_LOGIC;
+  signal \address_counter_reg_n_0_[10]\ : STD_LOGIC;
+  signal \address_counter_reg_n_0_[11]\ : STD_LOGIC;
+  signal \address_counter_reg_n_0_[1]\ : STD_LOGIC;
+  signal \address_counter_reg_n_0_[2]\ : STD_LOGIC;
+  signal \address_counter_reg_n_0_[3]\ : STD_LOGIC;
+  signal \address_counter_reg_n_0_[4]\ : STD_LOGIC;
+  signal \address_counter_reg_n_0_[5]\ : STD_LOGIC;
+  signal \address_counter_reg_n_0_[6]\ : STD_LOGIC;
+  signal \address_counter_reg_n_0_[7]\ : STD_LOGIC;
+  signal \address_counter_reg_n_0_[8]\ : STD_LOGIC;
+  signal \address_counter_reg_n_0_[9]\ : STD_LOGIC;
   signal byte_counter : STD_LOGIC;
   signal \byte_counter[0]_i_1_n_0\ : STD_LOGIC;
   signal \byte_counter[1]_i_1_n_0\ : STD_LOGIC;
@@ -75,51 +86,72 @@ architecture STRUCTURE of design_1_top_0_0_dma_to_bram_bridge is
   signal \dinb[7]_i_1_n_0\ : STD_LOGIC;
   signal enb_i_1_n_0 : STD_LOGIC;
   signal enb_i_2_n_0 : STD_LOGIC;
+  signal full_i_1_n_0 : STD_LOGIC;
+  signal full_i_2_n_0 : STD_LOGIC;
+  signal full_i_3_n_0 : STD_LOGIC;
+  signal full_i_4_n_0 : STD_LOGIC;
+  signal \^full_reg_0\ : STD_LOGIC;
   signal \^rstb\ : STD_LOGIC;
   signal \web[0]_i_1_n_0\ : STD_LOGIC;
   signal \web[1]_i_1_n_0\ : STD_LOGIC;
   signal \web[2]_i_1_n_0\ : STD_LOGIC;
   signal \web[3]_i_1_n_0\ : STD_LOGIC;
-  signal \NLW_address_counter_reg[12]_i_1_CO_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 0 );
-  signal \NLW_address_counter_reg[12]_i_1_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 1 );
-  attribute SOFT_HLUTNM : string;
-  attribute SOFT_HLUTNM of \FSM_onehot_state[1]_i_1\ : label is "soft_lutpair0";
+  signal \NLW_address_counter1_carry__1_CO_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 2 );
+  signal \NLW_address_counter1_carry__1_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 to 3 );
   attribute FSM_ENCODED_STATES : string;
   attribute FSM_ENCODED_STATES of \FSM_onehot_state_reg[0]\ : label is "NEXT_BYTE:100,IDLE:001,WRITE:010";
   attribute FSM_ENCODED_STATES of \FSM_onehot_state_reg[1]\ : label is "NEXT_BYTE:100,IDLE:001,WRITE:010";
   attribute FSM_ENCODED_STATES of \FSM_onehot_state_reg[2]\ : label is "NEXT_BYTE:100,IDLE:001,WRITE:010";
   attribute ADDER_THRESHOLD : integer;
-  attribute ADDER_THRESHOLD of \address_counter_reg[0]_i_2\ : label is 11;
-  attribute ADDER_THRESHOLD of \address_counter_reg[12]_i_1\ : label is 11;
-  attribute ADDER_THRESHOLD of \address_counter_reg[4]_i_1\ : label is 11;
-  attribute ADDER_THRESHOLD of \address_counter_reg[8]_i_1\ : label is 11;
-  attribute SOFT_HLUTNM of \byte_counter[0]_i_1\ : label is "soft_lutpair0";
-  attribute SOFT_HLUTNM of \web[0]_i_1\ : label is "soft_lutpair2";
-  attribute SOFT_HLUTNM of \web[1]_i_1\ : label is "soft_lutpair2";
-  attribute SOFT_HLUTNM of \web[2]_i_1\ : label is "soft_lutpair1";
-  attribute SOFT_HLUTNM of \web[3]_i_1\ : label is "soft_lutpair1";
+  attribute ADDER_THRESHOLD of address_counter1_carry : label is 35;
+  attribute ADDER_THRESHOLD of \address_counter1_carry__0\ : label is 35;
+  attribute ADDER_THRESHOLD of \address_counter1_carry__1\ : label is 35;
+  attribute SOFT_HLUTNM : string;
+  attribute SOFT_HLUTNM of \address_counter[0]_i_1\ : label is "soft_lutpair1";
+  attribute SOFT_HLUTNM of \address_counter[10]_i_1\ : label is "soft_lutpair5";
+  attribute SOFT_HLUTNM of \address_counter[11]_i_2\ : label is "soft_lutpair5";
+  attribute SOFT_HLUTNM of \address_counter[2]_i_1\ : label is "soft_lutpair9";
+  attribute SOFT_HLUTNM of \address_counter[3]_i_1\ : label is "soft_lutpair9";
+  attribute SOFT_HLUTNM of \address_counter[4]_i_1\ : label is "soft_lutpair8";
+  attribute SOFT_HLUTNM of \address_counter[5]_i_1\ : label is "soft_lutpair8";
+  attribute SOFT_HLUTNM of \address_counter[6]_i_1\ : label is "soft_lutpair6";
+  attribute SOFT_HLUTNM of \address_counter[7]_i_1\ : label is "soft_lutpair7";
+  attribute SOFT_HLUTNM of \address_counter[8]_i_1\ : label is "soft_lutpair7";
+  attribute SOFT_HLUTNM of \address_counter[9]_i_1\ : label is "soft_lutpair6";
+  attribute SOFT_HLUTNM of \byte_counter[1]_i_1\ : label is "soft_lutpair0";
+  attribute SOFT_HLUTNM of enb_i_2 : label is "soft_lutpair2";
+  attribute SOFT_HLUTNM of full_i_1 : label is "soft_lutpair0";
+  attribute SOFT_HLUTNM of full_i_4 : label is "soft_lutpair1";
+  attribute SOFT_HLUTNM of sample_en_i_1 : label is "soft_lutpair2";
+  attribute SOFT_HLUTNM of \web[0]_i_1\ : label is "soft_lutpair3";
+  attribute SOFT_HLUTNM of \web[1]_i_1\ : label is "soft_lutpair3";
+  attribute SOFT_HLUTNM of \web[2]_i_1\ : label is "soft_lutpair4";
+  attribute SOFT_HLUTNM of \web[3]_i_1\ : label is "soft_lutpair4";
 begin
+  full_reg_0 <= \^full_reg_0\;
   rstb <= \^rstb\;
-\FSM_onehot_state[0]_i_1\: unisim.vcomponents.LUT4
+\FSM_onehot_state[0]_i_1\: unisim.vcomponents.LUT5
     generic map(
-      INIT => X"0A0E"
+      INIT => X"A0AAE0EE"
     )
         port map (
       I0 => byte_counter,
       I1 => \FSM_onehot_state_reg_n_0_[0]\,
-      I2 => Q(0),
-      I3 => \FSM_onehot_state_reg_n_0_[1]\,
+      I2 => \^full_reg_0\,
+      I3 => Q(0),
+      I4 => \FSM_onehot_state_reg_n_0_[1]\,
       O => \FSM_onehot_state[0]_i_1_n_0\
     );
-\FSM_onehot_state[1]_i_1\: unisim.vcomponents.LUT4
+\FSM_onehot_state[1]_i_1\: unisim.vcomponents.LUT5
     generic map(
-      INIT => X"ECE8"
+      INIT => X"CECC8E88"
     )
         port map (
       I0 => byte_counter,
       I1 => \FSM_onehot_state_reg_n_0_[0]\,
-      I2 => Q(0),
-      I3 => \FSM_onehot_state_reg_n_0_[1]\,
+      I2 => \^full_reg_0\,
+      I3 => Q(0),
+      I4 => \FSM_onehot_state_reg_n_0_[1]\,
       O => \FSM_onehot_state[1]_i_1_n_0\
     );
 \FSM_onehot_state_reg[0]\: unisim.vcomponents.FDPE
@@ -155,120 +187,184 @@ begin
       D => \FSM_onehot_state_reg_n_0_[1]\,
       Q => byte_counter
     );
-\addrb[12]_i_1\: unisim.vcomponents.LUT2
+\addrb[11]_i_1\: unisim.vcomponents.LUT3
     generic map(
-      INIT => X"8"
+      INIT => X"20"
     )
         port map (
       I0 => \FSM_onehot_state_reg_n_0_[0]\,
-      I1 => Q(0),
-      O => \addrb[12]_i_1_n_0\
+      I1 => \^full_reg_0\,
+      I2 => Q(0),
+      O => \addrb[11]_i_1_n_0\
     );
 \addrb_reg[0]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => \addrb[12]_i_1_n_0\,
+      CE => \addrb[11]_i_1_n_0\,
       CLR => \^rstb\,
-      D => address_counter_reg(0),
-      Q => \addrb_reg[12]_0\(0)
+      D => \address_counter_reg_n_0_[0]\,
+      Q => \addrb_reg[11]_0\(0)
     );
 \addrb_reg[10]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => \addrb[12]_i_1_n_0\,
+      CE => \addrb[11]_i_1_n_0\,
       CLR => \^rstb\,
-      D => address_counter_reg(10),
-      Q => \addrb_reg[12]_0\(10)
+      D => \address_counter_reg_n_0_[10]\,
+      Q => \addrb_reg[11]_0\(10)
     );
 \addrb_reg[11]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => \addrb[12]_i_1_n_0\,
+      CE => \addrb[11]_i_1_n_0\,
       CLR => \^rstb\,
-      D => address_counter_reg(11),
-      Q => \addrb_reg[12]_0\(11)
-    );
-\addrb_reg[12]\: unisim.vcomponents.FDCE
-     port map (
-      C => clk,
-      CE => \addrb[12]_i_1_n_0\,
-      CLR => \^rstb\,
-      D => address_counter_reg(12),
-      Q => \addrb_reg[12]_0\(12)
+      D => \address_counter_reg_n_0_[11]\,
+      Q => \addrb_reg[11]_0\(11)
     );
 \addrb_reg[1]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => \addrb[12]_i_1_n_0\,
+      CE => \addrb[11]_i_1_n_0\,
       CLR => \^rstb\,
-      D => address_counter_reg(1),
-      Q => \addrb_reg[12]_0\(1)
+      D => \address_counter_reg_n_0_[1]\,
+      Q => \addrb_reg[11]_0\(1)
     );
 \addrb_reg[2]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => \addrb[12]_i_1_n_0\,
+      CE => \addrb[11]_i_1_n_0\,
       CLR => \^rstb\,
-      D => address_counter_reg(2),
-      Q => \addrb_reg[12]_0\(2)
+      D => \address_counter_reg_n_0_[2]\,
+      Q => \addrb_reg[11]_0\(2)
     );
 \addrb_reg[3]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => \addrb[12]_i_1_n_0\,
+      CE => \addrb[11]_i_1_n_0\,
       CLR => \^rstb\,
-      D => address_counter_reg(3),
-      Q => \addrb_reg[12]_0\(3)
+      D => \address_counter_reg_n_0_[3]\,
+      Q => \addrb_reg[11]_0\(3)
     );
 \addrb_reg[4]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => \addrb[12]_i_1_n_0\,
+      CE => \addrb[11]_i_1_n_0\,
       CLR => \^rstb\,
-      D => address_counter_reg(4),
-      Q => \addrb_reg[12]_0\(4)
+      D => \address_counter_reg_n_0_[4]\,
+      Q => \addrb_reg[11]_0\(4)
     );
 \addrb_reg[5]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => \addrb[12]_i_1_n_0\,
+      CE => \addrb[11]_i_1_n_0\,
       CLR => \^rstb\,
-      D => address_counter_reg(5),
-      Q => \addrb_reg[12]_0\(5)
+      D => \address_counter_reg_n_0_[5]\,
+      Q => \addrb_reg[11]_0\(5)
     );
 \addrb_reg[6]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => \addrb[12]_i_1_n_0\,
+      CE => \addrb[11]_i_1_n_0\,
       CLR => \^rstb\,
-      D => address_counter_reg(6),
-      Q => \addrb_reg[12]_0\(6)
+      D => \address_counter_reg_n_0_[6]\,
+      Q => \addrb_reg[11]_0\(6)
     );
 \addrb_reg[7]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => \addrb[12]_i_1_n_0\,
+      CE => \addrb[11]_i_1_n_0\,
       CLR => \^rstb\,
-      D => address_counter_reg(7),
-      Q => \addrb_reg[12]_0\(7)
+      D => \address_counter_reg_n_0_[7]\,
+      Q => \addrb_reg[11]_0\(7)
     );
 \addrb_reg[8]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => \addrb[12]_i_1_n_0\,
+      CE => \addrb[11]_i_1_n_0\,
       CLR => \^rstb\,
-      D => address_counter_reg(8),
-      Q => \addrb_reg[12]_0\(8)
+      D => \address_counter_reg_n_0_[8]\,
+      Q => \addrb_reg[11]_0\(8)
     );
 \addrb_reg[9]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => \addrb[12]_i_1_n_0\,
+      CE => \addrb[11]_i_1_n_0\,
       CLR => \^rstb\,
-      D => address_counter_reg(9),
-      Q => \addrb_reg[12]_0\(9)
+      D => \address_counter_reg_n_0_[9]\,
+      Q => \addrb_reg[11]_0\(9)
     );
-\address_counter[0]_i_1\: unisim.vcomponents.LUT3
+address_counter1_carry: unisim.vcomponents.CARRY4
+     port map (
+      CI => '0',
+      CO(3) => address_counter1_carry_n_0,
+      CO(2) => address_counter1_carry_n_1,
+      CO(1) => address_counter1_carry_n_2,
+      CO(0) => address_counter1_carry_n_3,
+      CYINIT => \address_counter_reg_n_0_[0]\,
+      DI(3 downto 0) => B"0000",
+      O(3) => address_counter1_carry_n_4,
+      O(2) => address_counter1_carry_n_5,
+      O(1) => address_counter1_carry_n_6,
+      O(0) => address_counter1_carry_n_7,
+      S(3) => \address_counter_reg_n_0_[4]\,
+      S(2) => \address_counter_reg_n_0_[3]\,
+      S(1) => \address_counter_reg_n_0_[2]\,
+      S(0) => \address_counter_reg_n_0_[1]\
+    );
+\address_counter1_carry__0\: unisim.vcomponents.CARRY4
+     port map (
+      CI => address_counter1_carry_n_0,
+      CO(3) => \address_counter1_carry__0_n_0\,
+      CO(2) => \address_counter1_carry__0_n_1\,
+      CO(1) => \address_counter1_carry__0_n_2\,
+      CO(0) => \address_counter1_carry__0_n_3\,
+      CYINIT => '0',
+      DI(3 downto 0) => B"0000",
+      O(3) => \address_counter1_carry__0_n_4\,
+      O(2) => \address_counter1_carry__0_n_5\,
+      O(1) => \address_counter1_carry__0_n_6\,
+      O(0) => \address_counter1_carry__0_n_7\,
+      S(3) => \address_counter_reg_n_0_[8]\,
+      S(2) => \address_counter_reg_n_0_[7]\,
+      S(1) => \address_counter_reg_n_0_[6]\,
+      S(0) => \address_counter_reg_n_0_[5]\
+    );
+\address_counter1_carry__1\: unisim.vcomponents.CARRY4
+     port map (
+      CI => \address_counter1_carry__0_n_0\,
+      CO(3 downto 2) => \NLW_address_counter1_carry__1_CO_UNCONNECTED\(3 downto 2),
+      CO(1) => \address_counter1_carry__1_n_2\,
+      CO(0) => \address_counter1_carry__1_n_3\,
+      CYINIT => '0',
+      DI(3 downto 0) => B"0000",
+      O(3) => \NLW_address_counter1_carry__1_O_UNCONNECTED\(3),
+      O(2) => \address_counter1_carry__1_n_5\,
+      O(1) => \address_counter1_carry__1_n_6\,
+      O(0) => \address_counter1_carry__1_n_7\,
+      S(3) => '0',
+      S(2) => \address_counter_reg_n_0_[11]\,
+      S(1) => \address_counter_reg_n_0_[10]\,
+      S(0) => \address_counter_reg_n_0_[9]\
+    );
+\address_counter[0]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => \address_counter_reg_n_0_[0]\,
+      I1 => full_i_2_n_0,
+      O => \address_counter[0]_i_1_n_0\
+    );
+\address_counter[10]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"2"
+    )
+        port map (
+      I0 => \address_counter1_carry__1_n_6\,
+      I1 => full_i_2_n_0,
+      O => address_counter(10)
+    );
+\address_counter[11]_i_1\: unisim.vcomponents.LUT3
     generic map(
       INIT => X"80"
     )
@@ -276,176 +372,193 @@ begin
       I0 => byte_counter,
       I1 => \byte_counter_reg_n_0_[1]\,
       I2 => \byte_counter_reg_n_0_[0]\,
-      O => address_counter
+      O => address_counter_0
     );
-\address_counter[0]_i_3\: unisim.vcomponents.LUT1
+\address_counter[11]_i_2\: unisim.vcomponents.LUT2
     generic map(
-      INIT => X"1"
+      INIT => X"2"
     )
         port map (
-      I0 => address_counter_reg(0),
-      O => \address_counter[0]_i_3_n_0\
+      I0 => \address_counter1_carry__1_n_5\,
+      I1 => full_i_2_n_0,
+      O => address_counter(11)
+    );
+\address_counter[1]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"2"
+    )
+        port map (
+      I0 => address_counter1_carry_n_7,
+      I1 => full_i_2_n_0,
+      O => address_counter(1)
+    );
+\address_counter[2]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"2"
+    )
+        port map (
+      I0 => address_counter1_carry_n_6,
+      I1 => full_i_2_n_0,
+      O => address_counter(2)
+    );
+\address_counter[3]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"2"
+    )
+        port map (
+      I0 => address_counter1_carry_n_5,
+      I1 => full_i_2_n_0,
+      O => address_counter(3)
+    );
+\address_counter[4]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"2"
+    )
+        port map (
+      I0 => address_counter1_carry_n_4,
+      I1 => full_i_2_n_0,
+      O => address_counter(4)
+    );
+\address_counter[5]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"2"
+    )
+        port map (
+      I0 => \address_counter1_carry__0_n_7\,
+      I1 => full_i_2_n_0,
+      O => address_counter(5)
+    );
+\address_counter[6]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"2"
+    )
+        port map (
+      I0 => \address_counter1_carry__0_n_6\,
+      I1 => full_i_2_n_0,
+      O => address_counter(6)
+    );
+\address_counter[7]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"2"
+    )
+        port map (
+      I0 => \address_counter1_carry__0_n_5\,
+      I1 => full_i_2_n_0,
+      O => address_counter(7)
+    );
+\address_counter[8]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"2"
+    )
+        port map (
+      I0 => \address_counter1_carry__0_n_4\,
+      I1 => full_i_2_n_0,
+      O => address_counter(8)
+    );
+\address_counter[9]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"2"
+    )
+        port map (
+      I0 => \address_counter1_carry__1_n_7\,
+      I1 => full_i_2_n_0,
+      O => address_counter(9)
     );
 \address_counter_reg[0]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => address_counter,
+      CE => address_counter_0,
       CLR => \^rstb\,
-      D => \address_counter_reg[0]_i_2_n_7\,
-      Q => address_counter_reg(0)
-    );
-\address_counter_reg[0]_i_2\: unisim.vcomponents.CARRY4
-     port map (
-      CI => '0',
-      CO(3) => \address_counter_reg[0]_i_2_n_0\,
-      CO(2) => \address_counter_reg[0]_i_2_n_1\,
-      CO(1) => \address_counter_reg[0]_i_2_n_2\,
-      CO(0) => \address_counter_reg[0]_i_2_n_3\,
-      CYINIT => '0',
-      DI(3 downto 0) => B"0001",
-      O(3) => \address_counter_reg[0]_i_2_n_4\,
-      O(2) => \address_counter_reg[0]_i_2_n_5\,
-      O(1) => \address_counter_reg[0]_i_2_n_6\,
-      O(0) => \address_counter_reg[0]_i_2_n_7\,
-      S(3 downto 1) => address_counter_reg(3 downto 1),
-      S(0) => \address_counter[0]_i_3_n_0\
+      D => \address_counter[0]_i_1_n_0\,
+      Q => \address_counter_reg_n_0_[0]\
     );
 \address_counter_reg[10]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => address_counter,
+      CE => address_counter_0,
       CLR => \^rstb\,
-      D => \address_counter_reg[8]_i_1_n_5\,
-      Q => address_counter_reg(10)
+      D => address_counter(10),
+      Q => \address_counter_reg_n_0_[10]\
     );
 \address_counter_reg[11]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => address_counter,
+      CE => address_counter_0,
       CLR => \^rstb\,
-      D => \address_counter_reg[8]_i_1_n_4\,
-      Q => address_counter_reg(11)
-    );
-\address_counter_reg[12]\: unisim.vcomponents.FDCE
-     port map (
-      C => clk,
-      CE => address_counter,
-      CLR => \^rstb\,
-      D => \address_counter_reg[12]_i_1_n_7\,
-      Q => address_counter_reg(12)
-    );
-\address_counter_reg[12]_i_1\: unisim.vcomponents.CARRY4
-     port map (
-      CI => \address_counter_reg[8]_i_1_n_0\,
-      CO(3 downto 0) => \NLW_address_counter_reg[12]_i_1_CO_UNCONNECTED\(3 downto 0),
-      CYINIT => '0',
-      DI(3 downto 0) => B"0000",
-      O(3 downto 1) => \NLW_address_counter_reg[12]_i_1_O_UNCONNECTED\(3 downto 1),
-      O(0) => \address_counter_reg[12]_i_1_n_7\,
-      S(3 downto 1) => B"000",
-      S(0) => address_counter_reg(12)
+      D => address_counter(11),
+      Q => \address_counter_reg_n_0_[11]\
     );
 \address_counter_reg[1]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => address_counter,
+      CE => address_counter_0,
       CLR => \^rstb\,
-      D => \address_counter_reg[0]_i_2_n_6\,
-      Q => address_counter_reg(1)
+      D => address_counter(1),
+      Q => \address_counter_reg_n_0_[1]\
     );
 \address_counter_reg[2]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => address_counter,
+      CE => address_counter_0,
       CLR => \^rstb\,
-      D => \address_counter_reg[0]_i_2_n_5\,
-      Q => address_counter_reg(2)
+      D => address_counter(2),
+      Q => \address_counter_reg_n_0_[2]\
     );
 \address_counter_reg[3]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => address_counter,
+      CE => address_counter_0,
       CLR => \^rstb\,
-      D => \address_counter_reg[0]_i_2_n_4\,
-      Q => address_counter_reg(3)
+      D => address_counter(3),
+      Q => \address_counter_reg_n_0_[3]\
     );
 \address_counter_reg[4]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => address_counter,
+      CE => address_counter_0,
       CLR => \^rstb\,
-      D => \address_counter_reg[4]_i_1_n_7\,
-      Q => address_counter_reg(4)
-    );
-\address_counter_reg[4]_i_1\: unisim.vcomponents.CARRY4
-     port map (
-      CI => \address_counter_reg[0]_i_2_n_0\,
-      CO(3) => \address_counter_reg[4]_i_1_n_0\,
-      CO(2) => \address_counter_reg[4]_i_1_n_1\,
-      CO(1) => \address_counter_reg[4]_i_1_n_2\,
-      CO(0) => \address_counter_reg[4]_i_1_n_3\,
-      CYINIT => '0',
-      DI(3 downto 0) => B"0000",
-      O(3) => \address_counter_reg[4]_i_1_n_4\,
-      O(2) => \address_counter_reg[4]_i_1_n_5\,
-      O(1) => \address_counter_reg[4]_i_1_n_6\,
-      O(0) => \address_counter_reg[4]_i_1_n_7\,
-      S(3 downto 0) => address_counter_reg(7 downto 4)
+      D => address_counter(4),
+      Q => \address_counter_reg_n_0_[4]\
     );
 \address_counter_reg[5]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => address_counter,
+      CE => address_counter_0,
       CLR => \^rstb\,
-      D => \address_counter_reg[4]_i_1_n_6\,
-      Q => address_counter_reg(5)
+      D => address_counter(5),
+      Q => \address_counter_reg_n_0_[5]\
     );
 \address_counter_reg[6]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => address_counter,
+      CE => address_counter_0,
       CLR => \^rstb\,
-      D => \address_counter_reg[4]_i_1_n_5\,
-      Q => address_counter_reg(6)
+      D => address_counter(6),
+      Q => \address_counter_reg_n_0_[6]\
     );
 \address_counter_reg[7]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => address_counter,
+      CE => address_counter_0,
       CLR => \^rstb\,
-      D => \address_counter_reg[4]_i_1_n_4\,
-      Q => address_counter_reg(7)
+      D => address_counter(7),
+      Q => \address_counter_reg_n_0_[7]\
     );
 \address_counter_reg[8]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => address_counter,
+      CE => address_counter_0,
       CLR => \^rstb\,
-      D => \address_counter_reg[8]_i_1_n_7\,
-      Q => address_counter_reg(8)
-    );
-\address_counter_reg[8]_i_1\: unisim.vcomponents.CARRY4
-     port map (
-      CI => \address_counter_reg[4]_i_1_n_0\,
-      CO(3) => \address_counter_reg[8]_i_1_n_0\,
-      CO(2) => \address_counter_reg[8]_i_1_n_1\,
-      CO(1) => \address_counter_reg[8]_i_1_n_2\,
-      CO(0) => \address_counter_reg[8]_i_1_n_3\,
-      CYINIT => '0',
-      DI(3 downto 0) => B"0000",
-      O(3) => \address_counter_reg[8]_i_1_n_4\,
-      O(2) => \address_counter_reg[8]_i_1_n_5\,
-      O(1) => \address_counter_reg[8]_i_1_n_6\,
-      O(0) => \address_counter_reg[8]_i_1_n_7\,
-      S(3 downto 0) => address_counter_reg(11 downto 8)
+      D => address_counter(8),
+      Q => \address_counter_reg_n_0_[8]\
     );
 \address_counter_reg[9]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => address_counter,
+      CE => address_counter_0,
       CLR => \^rstb\,
-      D => \address_counter_reg[8]_i_1_n_6\,
-      Q => address_counter_reg(9)
+      D => address_counter(9),
+      Q => \address_counter_reg_n_0_[9]\
     );
 bram_inst_i_1: unisim.vcomponents.LUT1
     generic map(
@@ -490,52 +603,56 @@ bram_inst_i_1: unisim.vcomponents.LUT1
       D => \byte_counter[1]_i_1_n_0\,
       Q => \byte_counter_reg_n_0_[1]\
     );
-\dinb[15]_i_1\: unisim.vcomponents.LUT5
+\dinb[15]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"20202000"
+      INIT => X"0020002000200000"
     )
         port map (
       I0 => \byte_counter_reg_n_0_[0]\,
       I1 => \byte_counter_reg_n_0_[1]\,
       I2 => Q(0),
-      I3 => byte_counter,
-      I4 => \FSM_onehot_state_reg_n_0_[0]\,
+      I3 => \^full_reg_0\,
+      I4 => byte_counter,
+      I5 => \FSM_onehot_state_reg_n_0_[0]\,
       O => \dinb[15]_i_1_n_0\
     );
-\dinb[23]_i_1\: unisim.vcomponents.LUT5
+\dinb[23]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"20202000"
+      INIT => X"0020002000200000"
     )
         port map (
       I0 => \byte_counter_reg_n_0_[1]\,
       I1 => \byte_counter_reg_n_0_[0]\,
       I2 => Q(0),
-      I3 => byte_counter,
-      I4 => \FSM_onehot_state_reg_n_0_[0]\,
+      I3 => \^full_reg_0\,
+      I4 => byte_counter,
+      I5 => \FSM_onehot_state_reg_n_0_[0]\,
       O => \dinb[23]_i_1_n_0\
     );
-\dinb[31]_i_1\: unisim.vcomponents.LUT5
+\dinb[31]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"80808000"
+      INIT => X"0080008000800000"
     )
         port map (
       I0 => \byte_counter_reg_n_0_[1]\,
       I1 => \byte_counter_reg_n_0_[0]\,
       I2 => Q(0),
-      I3 => byte_counter,
-      I4 => \FSM_onehot_state_reg_n_0_[0]\,
+      I3 => \^full_reg_0\,
+      I4 => byte_counter,
+      I5 => \FSM_onehot_state_reg_n_0_[0]\,
       O => \dinb[31]_i_1_n_0\
     );
-\dinb[7]_i_1\: unisim.vcomponents.LUT5
+\dinb[7]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"10101000"
+      INIT => X"0010001000100000"
     )
         port map (
       I0 => \byte_counter_reg_n_0_[0]\,
       I1 => \byte_counter_reg_n_0_[1]\,
       I2 => Q(0),
-      I3 => byte_counter,
-      I4 => \FSM_onehot_state_reg_n_0_[0]\,
+      I3 => \^full_reg_0\,
+      I4 => byte_counter,
+      I5 => \FSM_onehot_state_reg_n_0_[0]\,
       O => \dinb[7]_i_1_n_0\
     );
 \dinb_reg[0]\: unisim.vcomponents.FDCE
@@ -794,25 +911,27 @@ bram_inst_i_1: unisim.vcomponents.LUT1
       D => \dinb_reg[31]_1\(1),
       Q => \dinb_reg[31]_0\(9)
     );
-enb_i_1: unisim.vcomponents.LUT4
+enb_i_1: unisim.vcomponents.LUT5
     generic map(
-      INIT => X"FFA8"
+      INIT => X"AFAAAEAA"
     )
         port map (
-      I0 => Q(0),
+      I0 => \FSM_onehot_state_reg_n_0_[1]\,
       I1 => byte_counter,
-      I2 => \FSM_onehot_state_reg_n_0_[0]\,
-      I3 => \FSM_onehot_state_reg_n_0_[1]\,
+      I2 => \^full_reg_0\,
+      I3 => Q(0),
+      I4 => \FSM_onehot_state_reg_n_0_[0]\,
       O => enb_i_1_n_0
     );
-enb_i_2: unisim.vcomponents.LUT3
+enb_i_2: unisim.vcomponents.LUT4
     generic map(
-      INIT => X"A8"
+      INIT => X"0C08"
     )
         port map (
-      I0 => Q(0),
-      I1 => byte_counter,
-      I2 => \FSM_onehot_state_reg_n_0_[0]\,
+      I0 => \FSM_onehot_state_reg_n_0_[0]\,
+      I1 => Q(0),
+      I2 => \^full_reg_0\,
+      I3 => byte_counter,
       O => enb_i_2_n_0
     );
 enb_reg: unisim.vcomponents.FDCE
@@ -822,6 +941,70 @@ enb_reg: unisim.vcomponents.FDCE
       CLR => \^rstb\,
       D => enb_i_2_n_0,
       Q => enb
+    );
+full_i_1: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"FFFF8000"
+    )
+        port map (
+      I0 => \byte_counter_reg_n_0_[1]\,
+      I1 => \byte_counter_reg_n_0_[0]\,
+      I2 => full_i_2_n_0,
+      I3 => byte_counter,
+      I4 => \^full_reg_0\,
+      O => full_i_1_n_0
+    );
+full_i_2: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"80000000"
+    )
+        port map (
+      I0 => full_i_3_n_0,
+      I1 => \address_counter_reg_n_0_[6]\,
+      I2 => \address_counter_reg_n_0_[5]\,
+      I3 => \address_counter_reg_n_0_[4]\,
+      I4 => full_i_4_n_0,
+      O => full_i_2_n_0
+    );
+full_i_3: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"80000000"
+    )
+        port map (
+      I0 => \address_counter_reg_n_0_[11]\,
+      I1 => \address_counter_reg_n_0_[10]\,
+      I2 => \address_counter_reg_n_0_[9]\,
+      I3 => \address_counter_reg_n_0_[7]\,
+      I4 => \address_counter_reg_n_0_[8]\,
+      O => full_i_3_n_0
+    );
+full_i_4: unisim.vcomponents.LUT4
+    generic map(
+      INIT => X"8000"
+    )
+        port map (
+      I0 => \address_counter_reg_n_0_[1]\,
+      I1 => \address_counter_reg_n_0_[0]\,
+      I2 => \address_counter_reg_n_0_[3]\,
+      I3 => \address_counter_reg_n_0_[2]\,
+      O => full_i_4_n_0
+    );
+full_reg: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => \^rstb\,
+      D => full_i_1_n_0,
+      Q => \^full_reg_0\
+    );
+sample_en_i_1: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"2"
+    )
+        port map (
+      I0 => enable_trng,
+      I1 => \^full_reg_0\,
+      O => enable_trng_0
     );
 \web[0]_i_1\: unisim.vcomponents.LUT4
     generic map(
@@ -1702,7 +1885,7 @@ entity design_1_top_0_0_neoTRNG is
   port (
     Q : out STD_LOGIC_VECTOR ( 0 to 0 );
     \sample_sreg_reg[7]_0\ : out STD_LOGIC_VECTOR ( 7 downto 0 );
-    enable_trng : in STD_LOGIC;
+    sample_en_reg_0 : in STD_LOGIC;
     clk : in STD_LOGIC;
     rstb : in STD_LOGIC
   );
@@ -1745,16 +1928,16 @@ architecture STRUCTURE of design_1_top_0_0_neoTRNG is
   signal \sample_sreg[7]_i_2_n_0\ : STD_LOGIC;
   signal \^sample_sreg_reg[7]_0\ : STD_LOGIC_VECTOR ( 7 downto 0 );
   attribute SOFT_HLUTNM : string;
-  attribute SOFT_HLUTNM of \sample_cnt[0]_i_1\ : label is "soft_lutpair5";
-  attribute SOFT_HLUTNM of \sample_cnt[1]_i_1\ : label is "soft_lutpair3";
-  attribute SOFT_HLUTNM of \sample_cnt[2]_i_1\ : label is "soft_lutpair3";
-  attribute SOFT_HLUTNM of \sample_sreg[0]_i_1\ : label is "soft_lutpair4";
-  attribute SOFT_HLUTNM of \sample_sreg[1]_i_1\ : label is "soft_lutpair4";
-  attribute SOFT_HLUTNM of \sample_sreg[3]_i_1\ : label is "soft_lutpair5";
-  attribute SOFT_HLUTNM of \sample_sreg[4]_i_1\ : label is "soft_lutpair6";
-  attribute SOFT_HLUTNM of \sample_sreg[5]_i_1\ : label is "soft_lutpair6";
-  attribute SOFT_HLUTNM of \sample_sreg[6]_i_1\ : label is "soft_lutpair7";
-  attribute SOFT_HLUTNM of \sample_sreg[7]_i_2\ : label is "soft_lutpair7";
+  attribute SOFT_HLUTNM of \sample_cnt[0]_i_1\ : label is "soft_lutpair14";
+  attribute SOFT_HLUTNM of \sample_cnt[1]_i_1\ : label is "soft_lutpair11";
+  attribute SOFT_HLUTNM of \sample_cnt[2]_i_1\ : label is "soft_lutpair11";
+  attribute SOFT_HLUTNM of \sample_sreg[0]_i_1\ : label is "soft_lutpair10";
+  attribute SOFT_HLUTNM of \sample_sreg[1]_i_1\ : label is "soft_lutpair10";
+  attribute SOFT_HLUTNM of \sample_sreg[3]_i_1\ : label is "soft_lutpair12";
+  attribute SOFT_HLUTNM of \sample_sreg[4]_i_1\ : label is "soft_lutpair12";
+  attribute SOFT_HLUTNM of \sample_sreg[5]_i_1\ : label is "soft_lutpair13";
+  attribute SOFT_HLUTNM of \sample_sreg[6]_i_1\ : label is "soft_lutpair13";
+  attribute SOFT_HLUTNM of \sample_sreg[7]_i_2\ : label is "soft_lutpair14";
 begin
   Q(0) <= \^q\(0);
   \sample_sreg_reg[7]_0\(7 downto 0) <= \^sample_sreg_reg[7]_0\(7 downto 0);
@@ -1925,7 +2108,7 @@ sample_en_reg: unisim.vcomponents.FDCE
       C => clk,
       CE => '1',
       CLR => rstb,
-      D => enable_trng,
+      D => sample_en_reg_0,
       Q => sample_en
     );
 \sample_sreg[0]_i_1\: unisim.vcomponents.LUT4
@@ -2105,7 +2288,8 @@ entity design_1_top_0_0_top is
     dina : in STD_LOGIC_VECTOR ( 31 downto 0 );
     douta : out STD_LOGIC_VECTOR ( 31 downto 0 );
     rsta_busy : out STD_LOGIC;
-    rstb_busy : out STD_LOGIC
+    rstb_busy : out STD_LOGIC;
+    bram_full : out STD_LOGIC
   );
   attribute NUM_CELLS : integer;
   attribute NUM_CELLS of design_1_top_0_0_top : entity is 3;
@@ -2138,11 +2322,12 @@ architecture STRUCTURE of design_1_top_0_0_top is
     rstb_busy : out STD_LOGIC
   );
   end component design_1_top_0_0_blk_mem_gen_0;
-  signal bram_addrb : STD_LOGIC_VECTOR ( 12 downto 0 );
+  signal bram_addrb : STD_LOGIC_VECTOR ( 11 downto 0 );
   signal bram_dinb : STD_LOGIC_VECTOR ( 31 downto 0 );
   signal bram_enb : STD_LOGIC;
   signal bram_web : STD_LOGIC_VECTOR ( 3 downto 0 );
   signal bridge_inst_n_1 : STD_LOGIC;
+  signal bridge_inst_n_3 : STD_LOGIC;
   signal neo_data_out : STD_LOGIC_VECTOR ( 7 to 7 );
   signal neo_valid : STD_LOGIC;
   signal sample_sreg : STD_LOGIC_VECTOR ( 6 downto 0 );
@@ -2153,8 +2338,8 @@ begin
 bram_inst: component design_1_top_0_0_blk_mem_gen_0
      port map (
       addra(31 downto 0) => addra(31 downto 0),
-      addrb(31 downto 13) => B"0000000000000000000",
-      addrb(12 downto 0) => bram_addrb(12 downto 0),
+      addrb(31 downto 12) => B"00000000000000000000",
+      addrb(11 downto 0) => bram_addrb(11 downto 0),
       clka => clk,
       clkb => clk,
       dina(31 downto 0) => dina(31 downto 0),
@@ -2173,12 +2358,15 @@ bram_inst: component design_1_top_0_0_blk_mem_gen_0
 bridge_inst: entity work.design_1_top_0_0_dma_to_bram_bridge
      port map (
       Q(0) => neo_valid,
-      \addrb_reg[12]_0\(12 downto 0) => bram_addrb(12 downto 0),
+      \addrb_reg[11]_0\(11 downto 0) => bram_addrb(11 downto 0),
       clk => clk,
       \dinb_reg[31]_0\(31 downto 0) => bram_dinb(31 downto 0),
       \dinb_reg[31]_1\(7) => neo_data_out(7),
       \dinb_reg[31]_1\(6 downto 0) => sample_sreg(6 downto 0),
+      enable_trng => enable_trng,
+      enable_trng_0 => bridge_inst_n_3,
       enb => bram_enb,
+      full_reg_0 => bram_full,
       reset_n => reset_n,
       rstb => bridge_inst_n_1,
       \web_reg[3]_0\(3 downto 0) => bram_web(3 downto 0)
@@ -2187,8 +2375,8 @@ neo_inst: entity work.design_1_top_0_0_neoTRNG
      port map (
       Q(0) => neo_valid,
       clk => clk,
-      enable_trng => enable_trng,
       rstb => bridge_inst_n_1,
+      sample_en_reg_0 => bridge_inst_n_3,
       \sample_sreg_reg[7]_0\(7) => neo_data_out(7),
       \sample_sreg_reg[7]_0\(6 downto 0) => sample_sreg(6 downto 0)
     );
@@ -2208,7 +2396,8 @@ entity design_1_top_0_0 is
     dina : in STD_LOGIC_VECTOR ( 31 downto 0 );
     douta : out STD_LOGIC_VECTOR ( 31 downto 0 );
     rsta_busy : out STD_LOGIC;
-    rstb_busy : out STD_LOGIC
+    rstb_busy : out STD_LOGIC;
+    bram_full : out STD_LOGIC
   );
   attribute NotValidForBitStream : boolean;
   attribute NotValidForBitStream of design_1_top_0_0 : entity is true;
@@ -2239,6 +2428,7 @@ begin
 inst: entity work.design_1_top_0_0_top
      port map (
       addra(31 downto 0) => addra(31 downto 0),
+      bram_full => bram_full,
       clk => clk,
       dina(31 downto 0) => dina(31 downto 0),
       douta(31 downto 0) => douta(31 downto 0),

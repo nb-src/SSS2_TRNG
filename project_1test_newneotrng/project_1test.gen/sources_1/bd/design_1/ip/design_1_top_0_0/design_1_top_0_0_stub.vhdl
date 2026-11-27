@@ -1,7 +1,7 @@
 -- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2022.2 (lin64) Build 3671981 Fri Oct 14 04:59:54 MDT 2022
--- Date        : Tue Nov 24 19:52:55 2026
+-- Date        : Thu Nov 26 13:38:25 2026
 -- Host        : Victor running 64-bit unknown
 -- Command     : write_vhdl -force -mode synth_stub
 --               /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.gen/sources_1/bd/design_1/ip/design_1_top_0_0/design_1_top_0_0_stub.vhdl
@@ -23,7 +23,8 @@ entity design_1_top_0_0 is
     dina : in STD_LOGIC_VECTOR ( 31 downto 0 );
     douta : out STD_LOGIC_VECTOR ( 31 downto 0 );
     rsta_busy : out STD_LOGIC;
-    rstb_busy : out STD_LOGIC
+    rstb_busy : out STD_LOGIC;
+    bram_full : out STD_LOGIC
   );
 
 end design_1_top_0_0;
@@ -32,7 +33,7 @@ architecture stub of design_1_top_0_0 is
 attribute syn_black_box : boolean;
 attribute black_box_pad_pin : string;
 attribute syn_black_box of stub : architecture is true;
-attribute black_box_pad_pin of stub : architecture is "clk,reset_n,enable_trng,ena,wea[3:0],addra[31:0],dina[31:0],douta[31:0],rsta_busy,rstb_busy";
+attribute black_box_pad_pin of stub : architecture is "clk,reset_n,enable_trng,ena,wea[3:0],addra[31:0],dina[31:0],douta[31:0],rsta_busy,rstb_busy,bram_full";
 attribute X_CORE_INFO : string;
 attribute X_CORE_INFO of stub : architecture is "top,Vivado 2022.2";
 begin
