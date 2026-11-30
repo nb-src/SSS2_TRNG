@@ -11,8 +11,8 @@ module dma_to_bram_bridge (
 );
 
     // Parameters
-    localparam MEMORY_DEPTH = 4096;   // Depth of the memory
-    localparam ADDR_WIDTH = 13;       // Log2(MEMORY_DEPTH)
+    localparam MEMORY_DEPTH = 1024;   // Depth of the memory
+    localparam ADDR_WIDTH = 10;       // Log2(MEMORY_DEPTH)
 
     // Address and byte position tracking
     reg [ADDR_WIDTH-1:0] address_counter;
@@ -44,7 +44,7 @@ module dma_to_bram_bridge (
                     if (write) begin
                         // Write the first byte of data
                         dinb[byte_counter*8 +: 8] <= data_in; // Insert data at the correct byte position
-                        addrb <= {19'b0, address_counter};   // Set memory address
+                        addrb <= {19'b0, address_counter, 2'b0};   // Set memory address, shift left twice, as theres 4 bytes in a word
                         enb <= 1'b1;                        // Enable BRAM
                         web <= 4'b0001 << byte_counter;     // Enable write for the current byte
                         state <= WRITE;
@@ -66,7 +66,7 @@ module dma_to_bram_bridge (
                             full <= 1;
                             address_counter <= 0;
                         end else begin
-                            address_counter <= (address_counter + 1) % MEMORY_DEPTH;
+                            address_counter <= address_counter + 1;
                         end
                     end else begin
                         // Move to the next byte
