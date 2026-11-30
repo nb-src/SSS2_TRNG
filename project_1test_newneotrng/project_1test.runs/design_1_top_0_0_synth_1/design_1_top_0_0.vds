@@ -2,13 +2,13 @@
 # Vivado v2022.2 (64-bit)
 # SW Build 3671981 on Fri Oct 14 04:59:54 MDT 2022
 # IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
-# Start of session at: Mon Nov 30 19:43:46 2026
-# Process ID: 1573610
+# Start of session at: Mon Nov 30 23:35:13 2026
+# Process ID: 1654978
 # Current directory: /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.runs/design_1_top_0_0_synth_1
 # Command line: vivado -log design_1_top_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_top_0_0.tcl
 # Log file: /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.runs/design_1_top_0_0_synth_1/design_1_top_0_0.vds
 # Journal file: /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.runs/design_1_top_0_0_synth_1/vivado.jou
-# Running On: Victor, OS: Linux, CPU Frequency: 4167.046 MHz, CPU Physical cores: 12, Host memory: 16057 MB
+# Running On: Victor, OS: Linux, CPU Frequency: 4141.054 MHz, CPU Physical cores: 12, Host memory: 16057 MB
 #-----------------------------------------------------------
 source design_1_top_0_0.tcl -notrace
 INFO: [IP_Flow 19-234] Refreshing IP repositories
@@ -21,12 +21,12 @@ INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020
 INFO: [Device 21-403] Loading part xc7z020clg400-1
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 1573671
+INFO: [Synth 8-7075] Helper process launched with PID 1655019
 INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [/opt/vivado/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1958.996 ; gain = 370.770 ; free physical = 263 ; free virtual = 32491
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1500.485; parent = 1262.062; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 2916.473; parent = 1961.969; children = 954.504
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1959.457 ; gain = 371.770 ; free physical = 330 ; free virtual = 34020
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1514.501; parent = 1272.630; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 2935.711; parent = 1962.430; children = 973.281
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'design_1_top_0_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.gen/sources_1/bd/design_1/ip/design_1_top_0_0/synth/design_1_top_0_0.v:53]
 INFO: [Synth 8-6157] synthesizing module 'top' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.srcs/sources_1/new/top.v:1]
@@ -50,30 +50,30 @@ INFO: [Synth 8-256] done synthesizing module 'neoTRNG' (0#1) [/home/nick/uni/SSS
 INFO: [Synth 8-6157] synthesizing module 'dma_to_bram_bridge' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.srcs/sources_1/new/bridge.v:1]
 INFO: [Synth 8-155] case statement is not full and has no default [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.srcs/sources_1/new/bridge.v:42]
 INFO: [Synth 8-6155] done synthesizing module 'dma_to_bram_bridge' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.srcs/sources_1/new/bridge.v:1]
-INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.runs/design_1_top_0_0_synth_1/.Xil/Vivado-1573610-Victor/realtime/blk_mem_gen_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.runs/design_1_top_0_0_synth_1/.Xil/Vivado-1573610-Victor/realtime/blk_mem_gen_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.runs/design_1_top_0_0_synth_1/.Xil/Vivado-1654978-Victor/realtime/blk_mem_gen_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.runs/design_1_top_0_0_synth_1/.Xil/Vivado-1654978-Victor/realtime/blk_mem_gen_0_stub.v:5]
 WARNING: [Synth 8-689] width (16) of port connection 'doutb' does not match port width (32) of module 'blk_mem_gen_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.srcs/sources_1/new/top.v:75]
 INFO: [Synth 8-6155] done synthesizing module 'top' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.srcs/sources_1/new/top.v:1]
 INFO: [Synth 8-6155] done synthesizing module 'design_1_top_0_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.gen/sources_1/bd/design_1/ip/design_1_top_0_0/synth/design_1_top_0_0.v:53]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2031.934 ; gain = 443.707 ; free physical = 388 ; free virtual = 32600
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1500.485; parent = 1262.062; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 2986.441; parent = 2031.938; children = 954.504
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2032.395 ; gain = 444.707 ; free physical = 264 ; free virtual = 34006
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1514.501; parent = 1272.630; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3005.680; parent = 2032.398; children = 973.281
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2046.777 ; gain = 458.551 ; free physical = 380 ; free virtual = 32592
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1500.485; parent = 1262.062; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3001.285; parent = 2046.781; children = 954.504
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2047.238 ; gain = 459.551 ; free physical = 262 ; free virtual = 34005
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1514.501; parent = 1272.630; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3020.523; parent = 2047.242; children = 973.281
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2046.777 ; gain = 458.551 ; free physical = 380 ; free virtual = 32592
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1500.485; parent = 1262.062; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3001.285; parent = 2046.781; children = 954.504
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2047.238 ; gain = 459.551 ; free physical = 262 ; free virtual = 34005
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1514.501; parent = 1272.630; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3020.523; parent = 2047.242; children = 973.281
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2046.777 ; gain = 0.000 ; free physical = 376 ; free virtual = 32589
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2047.238 ; gain = 0.000 ; free physical = 262 ; free virtual = 34005
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
@@ -86,26 +86,26 @@ Parsing XDC File [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_
 Finished Parsing XDC File [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.runs/design_1_top_0_0_synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2198.527 ; gain = 0.000 ; free physical = 292 ; free virtual = 32520
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2198.988 ; gain = 0.000 ; free physical = 205 ; free virtual = 33956
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2198.527 ; gain = 0.000 ; free physical = 291 ; free virtual = 32519
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2198.988 ; gain = 0.000 ; free physical = 205 ; free virtual = 33957
 INFO: [Designutils 20-5008] Incremental synthesis strategy off
 INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [/opt/vivado/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2198.527 ; gain = 610.301 ; free physical = 382 ; free virtual = 32596
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1500.485; parent = 1262.062; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3121.020; parent = 2166.516; children = 954.504
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2198.988 ; gain = 611.301 ; free physical = 237 ; free virtual = 34039
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1514.501; parent = 1272.630; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3140.258; parent = 2166.977; children = 973.281
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7z020clg400-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2198.527 ; gain = 610.301 ; free physical = 382 ; free virtual = 32596
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1500.485; parent = 1262.062; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3121.020; parent = 2166.516; children = 954.504
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2198.988 ; gain = 611.301 ; free physical = 237 ; free virtual = 34039
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1514.501; parent = 1272.630; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3140.258; parent = 2166.977; children = 973.281
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
@@ -113,9 +113,9 @@ Start Applying 'set_property' XDC Constraints
 Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.runs/design_1_top_0_0_synth_1/dont_touch.xdc, line 12).
 Applied set_property KEEP_HIERARCHY = SOFT for inst/bram_inst. (constraint file  auto generated constraint).
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2198.527 ; gain = 610.301 ; free physical = 382 ; free virtual = 32596
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1500.485; parent = 1262.062; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3121.020; parent = 2166.516; children = 954.504
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2198.988 ; gain = 611.301 ; free physical = 236 ; free virtual = 34038
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1514.501; parent = 1272.630; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3140.258; parent = 2166.977; children = 973.281
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'dma_to_bram_bridge'
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[0].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.srcs/sources_1/new/neo.vhd:282]
@@ -148,9 +148,9 @@ WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[8].latch_reg' 
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'dma_to_bram_bridge'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 2198.527 ; gain = 610.301 ; free physical = 377 ; free virtual = 32592
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1500.485; parent = 1262.062; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3121.020; parent = 2166.516; children = 954.504
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2198.988 ; gain = 611.301 ; free physical = 238 ; free virtual = 34048
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1514.501; parent = 1272.630; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3140.258; parent = 2166.977; children = 973.281
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -202,33 +202,33 @@ Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 2198.527 ; gain = 610.301 ; free physical = 365 ; free virtual = 32583
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1500.485; parent = 1262.062; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3121.020; parent = 2166.516; children = 954.504
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 2198.988 ; gain = 611.301 ; free physical = 255 ; free virtual = 34086
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1514.501; parent = 1272.630; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3140.258; parent = 2166.977; children = 973.281
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 2198.527 ; gain = 610.301 ; free physical = 209 ; free virtual = 32430
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1587.642; parent = 1355.057; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3121.020; parent = 2166.516; children = 954.504
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 2198.988 ; gain = 611.301 ; free physical = 156 ; free virtual = 34021
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1612.231; parent = 1370.423; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3140.258; parent = 2166.977; children = 973.281
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 2198.527 ; gain = 610.301 ; free physical = 189 ; free virtual = 32410
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1588.942; parent = 1356.363; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3121.020; parent = 2166.516; children = 954.504
+Finished Timing Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 2198.988 ; gain = 611.301 ; free physical = 220 ; free virtual = 34062
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1613.548; parent = 1371.739; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3140.258; parent = 2166.977; children = 973.281
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 2198.527 ; gain = 610.301 ; free physical = 181 ; free virtual = 32402
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1588.942; parent = 1356.363; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3121.020; parent = 2166.516; children = 954.504
+Finished Technology Mapping : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 2198.988 ; gain = 611.301 ; free physical = 196 ; free virtual = 34038
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1614.294; parent = 1372.485; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3140.258; parent = 2166.977; children = 973.281
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -246,49 +246,49 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 2198.527 ; gain = 610.301 ; free physical = 186 ; free virtual = 32407
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1588.942; parent = 1356.363; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3121.020; parent = 2166.516; children = 954.504
+Finished IO Insertion : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2198.988 ; gain = 611.301 ; free physical = 176 ; free virtual = 34032
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1614.481; parent = 1372.673; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3140.258; parent = 2166.977; children = 973.281
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 2198.527 ; gain = 610.301 ; free physical = 186 ; free virtual = 32407
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1588.942; parent = 1356.363; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3121.020; parent = 2166.516; children = 954.504
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 2198.988 ; gain = 611.301 ; free physical = 176 ; free virtual = 34032
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1614.485; parent = 1372.677; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3140.258; parent = 2166.977; children = 973.281
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 2198.527 ; gain = 610.301 ; free physical = 186 ; free virtual = 32407
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1588.942; parent = 1356.363; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3121.020; parent = 2166.516; children = 954.504
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 2198.988 ; gain = 611.301 ; free physical = 176 ; free virtual = 34032
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1614.501; parent = 1372.692; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3140.258; parent = 2166.977; children = 973.281
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 2198.527 ; gain = 610.301 ; free physical = 186 ; free virtual = 32407
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1588.942; parent = 1356.363; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3121.020; parent = 2166.516; children = 954.504
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 2198.988 ; gain = 611.301 ; free physical = 176 ; free virtual = 34032
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1614.579; parent = 1372.771; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3140.258; parent = 2166.977; children = 973.281
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 2198.527 ; gain = 610.301 ; free physical = 186 ; free virtual = 32407
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1588.942; parent = 1356.363; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3121.020; parent = 2166.516; children = 954.504
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 2198.988 ; gain = 611.301 ; free physical = 176 ; free virtual = 34032
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1614.579; parent = 1372.771; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3140.258; parent = 2166.977; children = 973.281
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 2198.527 ; gain = 610.301 ; free physical = 186 ; free virtual = 32407
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1588.942; parent = 1356.363; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3121.020; parent = 2166.516; children = 954.504
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 2198.988 ; gain = 611.301 ; free physical = 177 ; free virtual = 34033
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1614.591; parent = 1372.782; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3140.258; parent = 2166.977; children = 973.281
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -317,20 +317,20 @@ Report Cell Usage:
 |10    |LDC         |    21|
 +------+------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 2198.527 ; gain = 610.301 ; free physical = 186 ; free virtual = 32407
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1588.942; parent = 1356.363; children = 238.423
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3121.020; parent = 2166.516; children = 954.504
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 2198.988 ; gain = 611.301 ; free physical = 178 ; free virtual = 34033
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1614.610; parent = 1372.802; children = 241.871
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3140.258; parent = 2166.977; children = 973.281
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 22 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 2198.527 ; gain = 458.551 ; free physical = 241 ; free virtual = 32462
-Synthesis Optimization Complete : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 2198.527 ; gain = 610.301 ; free physical = 241 ; free virtual = 32462
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 2198.988 ; gain = 459.551 ; free physical = 229 ; free virtual = 34085
+Synthesis Optimization Complete : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 2198.988 ; gain = 611.301 ; free physical = 238 ; free virtual = 34094
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2198.527 ; gain = 0.000 ; free physical = 355 ; free virtual = 32579
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2198.988 ; gain = 0.000 ; free physical = 348 ; free virtual = 34204
 INFO: [Netlist 29-17] Analyzing 21 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2198.527 ; gain = 0.000 ; free physical = 289 ; free virtual = 32514
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2198.988 ; gain = 0.000 ; free physical = 286 ; free virtual = 34142
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 21 instances were transformed.
   LDC => LDCE: 21 instances
@@ -339,8 +339,8 @@ Synth Design complete, checksum: 1ffa6dc
 INFO: [Common 17-83] Releasing license: Synthesis
 42 Infos, 23 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 2198.527 ; gain = 894.652 ; free physical = 491 ; free virtual = 32716
+synth_design: Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 2198.988 ; gain = 938.926 ; free physical = 433 ; free virtual = 34289
 INFO: [Coretcl 2-1174] Renamed 7 cell refs.
 INFO: [Common 17-1381] The checkpoint '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.runs/design_1_top_0_0_synth_1/design_1_top_0_0.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file design_1_top_0_0_utilization_synth.rpt -pb design_1_top_0_0_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Mon Nov 30 19:44:14 2026...
+INFO: [Common 17-206] Exiting Vivado at Mon Nov 30 23:35:40 2026...

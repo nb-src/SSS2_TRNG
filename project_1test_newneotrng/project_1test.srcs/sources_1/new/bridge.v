@@ -44,7 +44,7 @@ module dma_to_bram_bridge (
                     if (write) begin
                         // Write the first byte of data
                         dinb[byte_counter*8 +: 8] <= data_in; // Insert data at the correct byte position
-                        addrb <= {19'b0, address_counter, 2'b0};   // Set memory address, shift left twice, as theres 4 bytes in a word
+                        addrb <= {20'b0, address_counter, 2'b0};   // Set memory address, shift left twice, as theres 4 bytes in a word
                         enb <= 1'b1;                        // Enable BRAM
                         web <= 4'b0001 << byte_counter;     // Enable write for the current byte
                         state <= WRITE;
