@@ -64,7 +64,8 @@ module design_1_top_0_0 (
   dina,
   douta,
   rsta_busy,
-  rstb_busy
+  rstb_busy,
+  bram_full
 );
 
 (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN design_1_processing_system7_0_0_FCLK_CLK0, INSERT_VIP 0" *)
@@ -81,11 +82,13 @@ input wire [31 : 0] dina;
 output wire [31 : 0] douta;
 output wire rsta_busy;
 output wire rstb_busy;
+output wire bram_full;
 
   top #(
-    .NUM_CELLS(3),
-    .NUM_INV_START(5),
-    .SIM_MODE(1'B0)
+    .NUM_CELLS(1),
+    .NUM_INV_START(11),
+    .SIM_MODE(1'B0),
+    .NUM_RAW_BITS(16)
   ) inst (
     .clk(clk),
     .reset_n(reset_n),
@@ -96,6 +99,7 @@ output wire rstb_busy;
     .dina(dina),
     .douta(douta),
     .rsta_busy(rsta_busy),
-    .rstb_busy(rstb_busy)
+    .rstb_busy(rstb_busy),
+    .bram_full(bram_full)
   );
 endmodule

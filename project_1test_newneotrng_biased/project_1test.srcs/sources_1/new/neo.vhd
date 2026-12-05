@@ -297,3 +297,4 @@ begin
   rnd_o <= sync(1);
 
 end neoTRNG_cell_rtl;
+

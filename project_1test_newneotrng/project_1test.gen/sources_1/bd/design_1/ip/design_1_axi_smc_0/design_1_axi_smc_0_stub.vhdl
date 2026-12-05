@@ -1,7 +1,7 @@
 -- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2022.2 (lin64) Build 3671981 Fri Oct 14 04:59:54 MDT 2022
--- Date        : Thu Nov 26 13:40:26 2026
+-- Date        : Sat Dec  5 10:21:49 2026
 -- Host        : Victor running 64-bit unknown
 -- Command     : write_vhdl -force -mode synth_stub -rename_top design_1_axi_smc_0 -prefix
 --               design_1_axi_smc_0_ design_1_axi_smc_0_stub.vhdl

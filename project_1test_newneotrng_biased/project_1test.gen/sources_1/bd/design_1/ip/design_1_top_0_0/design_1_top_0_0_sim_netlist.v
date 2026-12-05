@@ -1,7 +1,7 @@
 // Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2022.2 (lin64) Build 3671981 Fri Oct 14 04:59:54 MDT 2022
-// Date        : Tue Nov 24 22:35:16 2026
+// Date        : Sat Dec  5 12:11:30 2026
 // Host        : Victor running 64-bit unknown
 // Command     : write_verilog -force -mode funcsim
 //               /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/ip/design_1_top_0_0/design_1_top_0_0_sim_netlist.v
@@ -25,7 +25,8 @@ module design_1_top_0_0
     dina,
     douta,
     rsta_busy,
-    rstb_busy);
+    rstb_busy,
+    bram_full);
   (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN design_1_processing_system7_0_0_FCLK_CLK0, INSERT_VIP 0" *) input clk;
   (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 reset_n RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME reset_n, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input reset_n;
   input enable_trng;
@@ -36,8 +37,10 @@ module design_1_top_0_0
   output [31:0]douta;
   output rsta_busy;
   output rstb_busy;
+  output bram_full;
 
   wire [31:0]addra;
+  wire bram_full;
   wire clk;
   wire [31:0]dina;
   wire [31:0]douta;
@@ -48,11 +51,13 @@ module design_1_top_0_0
   wire rstb_busy;
   wire [3:0]wea;
 
-  (* NUM_CELLS = "3" *) 
-  (* NUM_INV_START = "5" *) 
+  (* NUM_CELLS = "1" *) 
+  (* NUM_INV_START = "11" *) 
+  (* NUM_RAW_BITS = "16" *) 
   (* SIM_MODE = "1'b0" *) 
   design_1_top_0_0_top inst
        (.addra(addra),
+        .bram_full(bram_full),
         .clk(clk),
         .dina(dina),
         .douta(douta),
@@ -106,20 +111,26 @@ endmodule
 module design_1_top_0_0_dma_to_bram_bridge
    (enb,
     rstb,
+    full_reg_0,
+    enable_trng_0,
     \dinb_reg[31]_0 ,
-    \addrb_reg[12]_0 ,
+    \addrb_reg[11]_0 ,
     \web_reg[3]_0 ,
     clk,
     Q,
+    enable_trng,
     reset_n,
     \dinb_reg[31]_1 );
   output enb;
   output rstb;
+  output full_reg_0;
+  output enable_trng_0;
   output [31:0]\dinb_reg[31]_0 ;
-  output [12:0]\addrb_reg[12]_0 ;
+  output [9:0]\addrb_reg[11]_0 ;
   output [3:0]\web_reg[3]_0 ;
   input clk;
   input [0:0]Q;
+  input enable_trng;
   input reset_n;
   input [7:0]\dinb_reg[31]_1 ;
 
@@ -128,36 +139,12 @@ module design_1_top_0_0_dma_to_bram_bridge
   wire \FSM_onehot_state_reg_n_0_[0] ;
   wire \FSM_onehot_state_reg_n_0_[1] ;
   wire [0:0]Q;
-  wire \addrb[12]_i_1_n_0 ;
-  wire [12:0]\addrb_reg[12]_0 ;
+  wire \addrb[11]_i_1_n_0 ;
+  wire [9:0]\addrb_reg[11]_0 ;
   wire address_counter;
-  wire \address_counter[0]_i_3_n_0 ;
-  wire [12:0]address_counter_reg;
-  wire \address_counter_reg[0]_i_2_n_0 ;
-  wire \address_counter_reg[0]_i_2_n_1 ;
-  wire \address_counter_reg[0]_i_2_n_2 ;
-  wire \address_counter_reg[0]_i_2_n_3 ;
-  wire \address_counter_reg[0]_i_2_n_4 ;
-  wire \address_counter_reg[0]_i_2_n_5 ;
-  wire \address_counter_reg[0]_i_2_n_6 ;
-  wire \address_counter_reg[0]_i_2_n_7 ;
-  wire \address_counter_reg[12]_i_1_n_7 ;
-  wire \address_counter_reg[4]_i_1_n_0 ;
-  wire \address_counter_reg[4]_i_1_n_1 ;
-  wire \address_counter_reg[4]_i_1_n_2 ;
-  wire \address_counter_reg[4]_i_1_n_3 ;
-  wire \address_counter_reg[4]_i_1_n_4 ;
-  wire \address_counter_reg[4]_i_1_n_5 ;
-  wire \address_counter_reg[4]_i_1_n_6 ;
-  wire \address_counter_reg[4]_i_1_n_7 ;
-  wire \address_counter_reg[8]_i_1_n_0 ;
-  wire \address_counter_reg[8]_i_1_n_1 ;
-  wire \address_counter_reg[8]_i_1_n_2 ;
-  wire \address_counter_reg[8]_i_1_n_3 ;
-  wire \address_counter_reg[8]_i_1_n_4 ;
-  wire \address_counter_reg[8]_i_1_n_5 ;
-  wire \address_counter_reg[8]_i_1_n_6 ;
-  wire \address_counter_reg[8]_i_1_n_7 ;
+  wire \address_counter[1]_i_1_n_0 ;
+  wire \address_counter[7]_i_2_n_0 ;
+  wire [9:0]address_counter_reg;
   wire byte_counter;
   wire \byte_counter[0]_i_1_n_0 ;
   wire \byte_counter[1]_i_1_n_0 ;
@@ -170,9 +157,16 @@ module design_1_top_0_0_dma_to_bram_bridge
   wire \dinb[7]_i_1_n_0 ;
   wire [31:0]\dinb_reg[31]_0 ;
   wire [7:0]\dinb_reg[31]_1 ;
+  wire enable_trng;
+  wire enable_trng_0;
   wire enb;
   wire enb_i_1_n_0;
   wire enb_i_2_n_0;
+  wire full_i_1_n_0;
+  wire full_i_2_n_0;
+  wire full_i_3_n_0;
+  wire full_reg_0;
+  wire [9:0]p_0_in;
   wire reset_n;
   wire rstb;
   wire \web[0]_i_1_n_0 ;
@@ -180,25 +174,24 @@ module design_1_top_0_0_dma_to_bram_bridge
   wire \web[2]_i_1_n_0 ;
   wire \web[3]_i_1_n_0 ;
   wire [3:0]\web_reg[3]_0 ;
-  wire [3:0]\NLW_address_counter_reg[12]_i_1_CO_UNCONNECTED ;
-  wire [3:1]\NLW_address_counter_reg[12]_i_1_O_UNCONNECTED ;
 
-  LUT4 #(
-    .INIT(16'h0A0E)) 
+  LUT5 #(
+    .INIT(32'hB0BBA0AA)) 
     \FSM_onehot_state[0]_i_1 
        (.I0(byte_counter),
-        .I1(\FSM_onehot_state_reg_n_0_[0] ),
-        .I2(Q),
-        .I3(\FSM_onehot_state_reg_n_0_[1] ),
+        .I1(\FSM_onehot_state_reg_n_0_[1] ),
+        .I2(full_reg_0),
+        .I3(Q),
+        .I4(\FSM_onehot_state_reg_n_0_[0] ),
         .O(\FSM_onehot_state[0]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair2" *) 
-  LUT4 #(
-    .INIT(16'hECE8)) 
+  LUT5 #(
+    .INIT(32'hEFEE0A00)) 
     \FSM_onehot_state[1]_i_1 
        (.I0(byte_counter),
-        .I1(\FSM_onehot_state_reg_n_0_[0] ),
-        .I2(Q),
-        .I3(\FSM_onehot_state_reg_n_0_[1] ),
+        .I1(\FSM_onehot_state_reg_n_0_[1] ),
+        .I2(full_reg_0),
+        .I3(Q),
+        .I4(\FSM_onehot_state_reg_n_0_[0] ),
         .O(\FSM_onehot_state[1]_i_1_n_0 ));
   (* FSM_ENCODED_STATES = "NEXT_BYTE:100,IDLE:001,WRITE:010" *) 
   FDPE #(
@@ -227,224 +220,249 @@ module design_1_top_0_0_dma_to_bram_bridge
         .CLR(rstb),
         .D(\FSM_onehot_state_reg_n_0_[1] ),
         .Q(byte_counter));
-  LUT2 #(
-    .INIT(4'h8)) 
-    \addrb[12]_i_1 
+  LUT3 #(
+    .INIT(8'h08)) 
+    \addrb[11]_i_1 
        (.I0(\FSM_onehot_state_reg_n_0_[0] ),
         .I1(Q),
-        .O(\addrb[12]_i_1_n_0 ));
-  FDCE \addrb_reg[0] 
-       (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
-        .CLR(rstb),
-        .D(address_counter_reg[0]),
-        .Q(\addrb_reg[12]_0 [0]));
+        .I2(full_reg_0),
+        .O(\addrb[11]_i_1_n_0 ));
   FDCE \addrb_reg[10] 
        (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
-        .CLR(rstb),
-        .D(address_counter_reg[10]),
-        .Q(\addrb_reg[12]_0 [10]));
-  FDCE \addrb_reg[11] 
-       (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
-        .CLR(rstb),
-        .D(address_counter_reg[11]),
-        .Q(\addrb_reg[12]_0 [11]));
-  FDCE \addrb_reg[12] 
-       (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
-        .CLR(rstb),
-        .D(address_counter_reg[12]),
-        .Q(\addrb_reg[12]_0 [12]));
-  FDCE \addrb_reg[1] 
-       (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
-        .CLR(rstb),
-        .D(address_counter_reg[1]),
-        .Q(\addrb_reg[12]_0 [1]));
-  FDCE \addrb_reg[2] 
-       (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
-        .CLR(rstb),
-        .D(address_counter_reg[2]),
-        .Q(\addrb_reg[12]_0 [2]));
-  FDCE \addrb_reg[3] 
-       (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
-        .CLR(rstb),
-        .D(address_counter_reg[3]),
-        .Q(\addrb_reg[12]_0 [3]));
-  FDCE \addrb_reg[4] 
-       (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
-        .CLR(rstb),
-        .D(address_counter_reg[4]),
-        .Q(\addrb_reg[12]_0 [4]));
-  FDCE \addrb_reg[5] 
-       (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
-        .CLR(rstb),
-        .D(address_counter_reg[5]),
-        .Q(\addrb_reg[12]_0 [5]));
-  FDCE \addrb_reg[6] 
-       (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
-        .CLR(rstb),
-        .D(address_counter_reg[6]),
-        .Q(\addrb_reg[12]_0 [6]));
-  FDCE \addrb_reg[7] 
-       (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
-        .CLR(rstb),
-        .D(address_counter_reg[7]),
-        .Q(\addrb_reg[12]_0 [7]));
-  FDCE \addrb_reg[8] 
-       (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
+        .CE(\addrb[11]_i_1_n_0 ),
         .CLR(rstb),
         .D(address_counter_reg[8]),
-        .Q(\addrb_reg[12]_0 [8]));
-  FDCE \addrb_reg[9] 
+        .Q(\addrb_reg[11]_0 [8]));
+  FDCE \addrb_reg[11] 
        (.C(clk),
-        .CE(\addrb[12]_i_1_n_0 ),
+        .CE(\addrb[11]_i_1_n_0 ),
         .CLR(rstb),
         .D(address_counter_reg[9]),
-        .Q(\addrb_reg[12]_0 [9]));
-  LUT3 #(
-    .INIT(8'h80)) 
-    \address_counter[0]_i_1 
-       (.I0(byte_counter),
-        .I1(\byte_counter_reg_n_0_[1] ),
-        .I2(\byte_counter_reg_n_0_[0] ),
-        .O(address_counter));
+        .Q(\addrb_reg[11]_0 [9]));
+  FDCE \addrb_reg[2] 
+       (.C(clk),
+        .CE(\addrb[11]_i_1_n_0 ),
+        .CLR(rstb),
+        .D(address_counter_reg[0]),
+        .Q(\addrb_reg[11]_0 [0]));
+  FDCE \addrb_reg[3] 
+       (.C(clk),
+        .CE(\addrb[11]_i_1_n_0 ),
+        .CLR(rstb),
+        .D(address_counter_reg[1]),
+        .Q(\addrb_reg[11]_0 [1]));
+  FDCE \addrb_reg[4] 
+       (.C(clk),
+        .CE(\addrb[11]_i_1_n_0 ),
+        .CLR(rstb),
+        .D(address_counter_reg[2]),
+        .Q(\addrb_reg[11]_0 [2]));
+  FDCE \addrb_reg[5] 
+       (.C(clk),
+        .CE(\addrb[11]_i_1_n_0 ),
+        .CLR(rstb),
+        .D(address_counter_reg[3]),
+        .Q(\addrb_reg[11]_0 [3]));
+  FDCE \addrb_reg[6] 
+       (.C(clk),
+        .CE(\addrb[11]_i_1_n_0 ),
+        .CLR(rstb),
+        .D(address_counter_reg[4]),
+        .Q(\addrb_reg[11]_0 [4]));
+  FDCE \addrb_reg[7] 
+       (.C(clk),
+        .CE(\addrb[11]_i_1_n_0 ),
+        .CLR(rstb),
+        .D(address_counter_reg[5]),
+        .Q(\addrb_reg[11]_0 [5]));
+  FDCE \addrb_reg[8] 
+       (.C(clk),
+        .CE(\addrb[11]_i_1_n_0 ),
+        .CLR(rstb),
+        .D(address_counter_reg[6]),
+        .Q(\addrb_reg[11]_0 [6]));
+  FDCE \addrb_reg[9] 
+       (.C(clk),
+        .CE(\addrb[11]_i_1_n_0 ),
+        .CLR(rstb),
+        .D(address_counter_reg[7]),
+        .Q(\addrb_reg[11]_0 [7]));
+  (* SOFT_HLUTNM = "soft_lutpair7" *) 
   LUT1 #(
     .INIT(2'h1)) 
-    \address_counter[0]_i_3 
+    \address_counter[0]_i_1 
        (.I0(address_counter_reg[0]),
-        .O(\address_counter[0]_i_3_n_0 ));
+        .O(p_0_in[0]));
+  (* SOFT_HLUTNM = "soft_lutpair7" *) 
+  LUT2 #(
+    .INIT(4'h6)) 
+    \address_counter[1]_i_1 
+       (.I0(address_counter_reg[0]),
+        .I1(address_counter_reg[1]),
+        .O(\address_counter[1]_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  LUT3 #(
+    .INIT(8'h78)) 
+    \address_counter[2]_i_1 
+       (.I0(address_counter_reg[1]),
+        .I1(address_counter_reg[0]),
+        .I2(address_counter_reg[2]),
+        .O(p_0_in[2]));
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  LUT4 #(
+    .INIT(16'h7F80)) 
+    \address_counter[3]_i_1 
+       (.I0(address_counter_reg[2]),
+        .I1(address_counter_reg[0]),
+        .I2(address_counter_reg[1]),
+        .I3(address_counter_reg[3]),
+        .O(p_0_in[3]));
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  LUT5 #(
+    .INIT(32'h7FFF8000)) 
+    \address_counter[4]_i_1 
+       (.I0(address_counter_reg[3]),
+        .I1(address_counter_reg[1]),
+        .I2(address_counter_reg[0]),
+        .I3(address_counter_reg[2]),
+        .I4(address_counter_reg[4]),
+        .O(p_0_in[4]));
+  LUT6 #(
+    .INIT(64'h7FFFFFFF80000000)) 
+    \address_counter[5]_i_1 
+       (.I0(address_counter_reg[4]),
+        .I1(address_counter_reg[2]),
+        .I2(address_counter_reg[0]),
+        .I3(address_counter_reg[1]),
+        .I4(address_counter_reg[3]),
+        .I5(address_counter_reg[5]),
+        .O(p_0_in[5]));
+  LUT5 #(
+    .INIT(32'hF7FF0800)) 
+    \address_counter[6]_i_1 
+       (.I0(address_counter_reg[5]),
+        .I1(address_counter_reg[3]),
+        .I2(\address_counter[7]_i_2_n_0 ),
+        .I3(address_counter_reg[4]),
+        .I4(address_counter_reg[6]),
+        .O(p_0_in[6]));
+  LUT6 #(
+    .INIT(64'hF7FFFFFF08000000)) 
+    \address_counter[7]_i_1 
+       (.I0(address_counter_reg[6]),
+        .I1(address_counter_reg[4]),
+        .I2(\address_counter[7]_i_2_n_0 ),
+        .I3(address_counter_reg[3]),
+        .I4(address_counter_reg[5]),
+        .I5(address_counter_reg[7]),
+        .O(p_0_in[7]));
+  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  LUT3 #(
+    .INIT(8'h7F)) 
+    \address_counter[7]_i_2 
+       (.I0(address_counter_reg[1]),
+        .I1(address_counter_reg[0]),
+        .I2(address_counter_reg[2]),
+        .O(\address_counter[7]_i_2_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  LUT4 #(
+    .INIT(16'hDF20)) 
+    \address_counter[8]_i_1 
+       (.I0(address_counter_reg[7]),
+        .I1(full_i_2_n_0),
+        .I2(address_counter_reg[6]),
+        .I3(address_counter_reg[8]),
+        .O(p_0_in[8]));
+  LUT3 #(
+    .INIT(8'h80)) 
+    \address_counter[9]_i_1 
+       (.I0(\byte_counter_reg_n_0_[1] ),
+        .I1(\byte_counter_reg_n_0_[0] ),
+        .I2(byte_counter),
+        .O(address_counter));
+  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  LUT5 #(
+    .INIT(32'hF7FF0800)) 
+    \address_counter[9]_i_2 
+       (.I0(address_counter_reg[8]),
+        .I1(address_counter_reg[6]),
+        .I2(full_i_2_n_0),
+        .I3(address_counter_reg[7]),
+        .I4(address_counter_reg[9]),
+        .O(p_0_in[9]));
   FDCE \address_counter_reg[0] 
        (.C(clk),
         .CE(address_counter),
         .CLR(rstb),
-        .D(\address_counter_reg[0]_i_2_n_7 ),
+        .D(p_0_in[0]),
         .Q(address_counter_reg[0]));
-  (* ADDER_THRESHOLD = "11" *) 
-  CARRY4 \address_counter_reg[0]_i_2 
-       (.CI(1'b0),
-        .CO({\address_counter_reg[0]_i_2_n_0 ,\address_counter_reg[0]_i_2_n_1 ,\address_counter_reg[0]_i_2_n_2 ,\address_counter_reg[0]_i_2_n_3 }),
-        .CYINIT(1'b0),
-        .DI({1'b0,1'b0,1'b0,1'b1}),
-        .O({\address_counter_reg[0]_i_2_n_4 ,\address_counter_reg[0]_i_2_n_5 ,\address_counter_reg[0]_i_2_n_6 ,\address_counter_reg[0]_i_2_n_7 }),
-        .S({address_counter_reg[3:1],\address_counter[0]_i_3_n_0 }));
-  FDCE \address_counter_reg[10] 
-       (.C(clk),
-        .CE(address_counter),
-        .CLR(rstb),
-        .D(\address_counter_reg[8]_i_1_n_5 ),
-        .Q(address_counter_reg[10]));
-  FDCE \address_counter_reg[11] 
-       (.C(clk),
-        .CE(address_counter),
-        .CLR(rstb),
-        .D(\address_counter_reg[8]_i_1_n_4 ),
-        .Q(address_counter_reg[11]));
-  FDCE \address_counter_reg[12] 
-       (.C(clk),
-        .CE(address_counter),
-        .CLR(rstb),
-        .D(\address_counter_reg[12]_i_1_n_7 ),
-        .Q(address_counter_reg[12]));
-  (* ADDER_THRESHOLD = "11" *) 
-  CARRY4 \address_counter_reg[12]_i_1 
-       (.CI(\address_counter_reg[8]_i_1_n_0 ),
-        .CO(\NLW_address_counter_reg[12]_i_1_CO_UNCONNECTED [3:0]),
-        .CYINIT(1'b0),
-        .DI({1'b0,1'b0,1'b0,1'b0}),
-        .O({\NLW_address_counter_reg[12]_i_1_O_UNCONNECTED [3:1],\address_counter_reg[12]_i_1_n_7 }),
-        .S({1'b0,1'b0,1'b0,address_counter_reg[12]}));
   FDCE \address_counter_reg[1] 
        (.C(clk),
         .CE(address_counter),
         .CLR(rstb),
-        .D(\address_counter_reg[0]_i_2_n_6 ),
+        .D(\address_counter[1]_i_1_n_0 ),
         .Q(address_counter_reg[1]));
   FDCE \address_counter_reg[2] 
        (.C(clk),
         .CE(address_counter),
         .CLR(rstb),
-        .D(\address_counter_reg[0]_i_2_n_5 ),
+        .D(p_0_in[2]),
         .Q(address_counter_reg[2]));
   FDCE \address_counter_reg[3] 
        (.C(clk),
         .CE(address_counter),
         .CLR(rstb),
-        .D(\address_counter_reg[0]_i_2_n_4 ),
+        .D(p_0_in[3]),
         .Q(address_counter_reg[3]));
   FDCE \address_counter_reg[4] 
        (.C(clk),
         .CE(address_counter),
         .CLR(rstb),
-        .D(\address_counter_reg[4]_i_1_n_7 ),
+        .D(p_0_in[4]),
         .Q(address_counter_reg[4]));
-  (* ADDER_THRESHOLD = "11" *) 
-  CARRY4 \address_counter_reg[4]_i_1 
-       (.CI(\address_counter_reg[0]_i_2_n_0 ),
-        .CO({\address_counter_reg[4]_i_1_n_0 ,\address_counter_reg[4]_i_1_n_1 ,\address_counter_reg[4]_i_1_n_2 ,\address_counter_reg[4]_i_1_n_3 }),
-        .CYINIT(1'b0),
-        .DI({1'b0,1'b0,1'b0,1'b0}),
-        .O({\address_counter_reg[4]_i_1_n_4 ,\address_counter_reg[4]_i_1_n_5 ,\address_counter_reg[4]_i_1_n_6 ,\address_counter_reg[4]_i_1_n_7 }),
-        .S(address_counter_reg[7:4]));
   FDCE \address_counter_reg[5] 
        (.C(clk),
         .CE(address_counter),
         .CLR(rstb),
-        .D(\address_counter_reg[4]_i_1_n_6 ),
+        .D(p_0_in[5]),
         .Q(address_counter_reg[5]));
   FDCE \address_counter_reg[6] 
        (.C(clk),
         .CE(address_counter),
         .CLR(rstb),
-        .D(\address_counter_reg[4]_i_1_n_5 ),
+        .D(p_0_in[6]),
         .Q(address_counter_reg[6]));
   FDCE \address_counter_reg[7] 
        (.C(clk),
         .CE(address_counter),
         .CLR(rstb),
-        .D(\address_counter_reg[4]_i_1_n_4 ),
+        .D(p_0_in[7]),
         .Q(address_counter_reg[7]));
   FDCE \address_counter_reg[8] 
        (.C(clk),
         .CE(address_counter),
         .CLR(rstb),
-        .D(\address_counter_reg[8]_i_1_n_7 ),
+        .D(p_0_in[8]),
         .Q(address_counter_reg[8]));
-  (* ADDER_THRESHOLD = "11" *) 
-  CARRY4 \address_counter_reg[8]_i_1 
-       (.CI(\address_counter_reg[4]_i_1_n_0 ),
-        .CO({\address_counter_reg[8]_i_1_n_0 ,\address_counter_reg[8]_i_1_n_1 ,\address_counter_reg[8]_i_1_n_2 ,\address_counter_reg[8]_i_1_n_3 }),
-        .CYINIT(1'b0),
-        .DI({1'b0,1'b0,1'b0,1'b0}),
-        .O({\address_counter_reg[8]_i_1_n_4 ,\address_counter_reg[8]_i_1_n_5 ,\address_counter_reg[8]_i_1_n_6 ,\address_counter_reg[8]_i_1_n_7 }),
-        .S(address_counter_reg[11:8]));
   FDCE \address_counter_reg[9] 
        (.C(clk),
         .CE(address_counter),
         .CLR(rstb),
-        .D(\address_counter_reg[8]_i_1_n_6 ),
+        .D(p_0_in[9]),
         .Q(address_counter_reg[9]));
   LUT1 #(
     .INIT(2'h1)) 
     bram_inst_i_1
        (.I0(reset_n),
         .O(rstb));
-  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  (* SOFT_HLUTNM = "soft_lutpair6" *) 
   LUT2 #(
     .INIT(4'h6)) 
     \byte_counter[0]_i_1 
        (.I0(byte_counter),
         .I1(\byte_counter_reg_n_0_[0] ),
         .O(\byte_counter[0]_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair6" *) 
   LUT3 #(
     .INIT(8'h78)) 
     \byte_counter[1]_i_1 
@@ -464,41 +482,45 @@ module design_1_top_0_0_dma_to_bram_bridge
         .CLR(rstb),
         .D(\byte_counter[1]_i_1_n_0 ),
         .Q(\byte_counter_reg_n_0_[1] ));
-  LUT5 #(
-    .INIT(32'h20202000)) 
+  LUT6 #(
+    .INIT(64'h0000444000000000)) 
     \dinb[15]_i_1 
-       (.I0(\byte_counter_reg_n_0_[0] ),
-        .I1(\byte_counter_reg_n_0_[1] ),
-        .I2(Q),
+       (.I0(full_reg_0),
+        .I1(Q),
+        .I2(\FSM_onehot_state_reg_n_0_[0] ),
         .I3(byte_counter),
-        .I4(\FSM_onehot_state_reg_n_0_[0] ),
+        .I4(\byte_counter_reg_n_0_[1] ),
+        .I5(\byte_counter_reg_n_0_[0] ),
         .O(\dinb[15]_i_1_n_0 ));
-  LUT5 #(
-    .INIT(32'h20202000)) 
+  LUT6 #(
+    .INIT(64'h0000444000000000)) 
     \dinb[23]_i_1 
-       (.I0(\byte_counter_reg_n_0_[1] ),
-        .I1(\byte_counter_reg_n_0_[0] ),
-        .I2(Q),
+       (.I0(full_reg_0),
+        .I1(Q),
+        .I2(\FSM_onehot_state_reg_n_0_[0] ),
         .I3(byte_counter),
-        .I4(\FSM_onehot_state_reg_n_0_[0] ),
+        .I4(\byte_counter_reg_n_0_[0] ),
+        .I5(\byte_counter_reg_n_0_[1] ),
         .O(\dinb[23]_i_1_n_0 ));
-  LUT5 #(
-    .INIT(32'h80808000)) 
+  LUT6 #(
+    .INIT(64'h4440000000000000)) 
     \dinb[31]_i_1 
-       (.I0(\byte_counter_reg_n_0_[1] ),
-        .I1(\byte_counter_reg_n_0_[0] ),
-        .I2(Q),
+       (.I0(full_reg_0),
+        .I1(Q),
+        .I2(\FSM_onehot_state_reg_n_0_[0] ),
         .I3(byte_counter),
-        .I4(\FSM_onehot_state_reg_n_0_[0] ),
+        .I4(\byte_counter_reg_n_0_[1] ),
+        .I5(\byte_counter_reg_n_0_[0] ),
         .O(\dinb[31]_i_1_n_0 ));
-  LUT5 #(
-    .INIT(32'h10101000)) 
+  LUT6 #(
+    .INIT(64'h0000000000004440)) 
     \dinb[7]_i_1 
-       (.I0(\byte_counter_reg_n_0_[0] ),
-        .I1(\byte_counter_reg_n_0_[1] ),
-        .I2(Q),
+       (.I0(full_reg_0),
+        .I1(Q),
+        .I2(\FSM_onehot_state_reg_n_0_[0] ),
         .I3(byte_counter),
-        .I4(\FSM_onehot_state_reg_n_0_[0] ),
+        .I4(\byte_counter_reg_n_0_[1] ),
+        .I5(\byte_counter_reg_n_0_[0] ),
         .O(\dinb[7]_i_1_n_0 ));
   FDCE \dinb_reg[0] 
        (.C(clk),
@@ -692,20 +714,23 @@ module design_1_top_0_0_dma_to_bram_bridge
         .CLR(rstb),
         .D(\dinb_reg[31]_1 [1]),
         .Q(\dinb_reg[31]_0 [9]));
-  LUT4 #(
-    .INIT(16'hFFA8)) 
+  LUT5 #(
+    .INIT(32'hFFFF4440)) 
     enb_i_1
-       (.I0(Q),
-        .I1(byte_counter),
+       (.I0(full_reg_0),
+        .I1(Q),
         .I2(\FSM_onehot_state_reg_n_0_[0] ),
-        .I3(\FSM_onehot_state_reg_n_0_[1] ),
+        .I3(byte_counter),
+        .I4(\FSM_onehot_state_reg_n_0_[1] ),
         .O(enb_i_1_n_0));
-  LUT3 #(
-    .INIT(8'hA8)) 
+  (* SOFT_HLUTNM = "soft_lutpair3" *) 
+  LUT4 #(
+    .INIT(16'h00E0)) 
     enb_i_2
-       (.I0(Q),
-        .I1(byte_counter),
-        .I2(\FSM_onehot_state_reg_n_0_[0] ),
+       (.I0(byte_counter),
+        .I1(\FSM_onehot_state_reg_n_0_[0] ),
+        .I2(Q),
+        .I3(full_reg_0),
         .O(enb_i_2_n_0));
   FDCE enb_reg
        (.C(clk),
@@ -713,16 +738,58 @@ module design_1_top_0_0_dma_to_bram_bridge
         .CLR(rstb),
         .D(enb_i_2_n_0),
         .Q(enb));
-  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  LUT6 #(
+    .INIT(64'hFFFFFFFF20000000)) 
+    full_i_1
+       (.I0(address_counter_reg[7]),
+        .I1(full_i_2_n_0),
+        .I2(address_counter_reg[6]),
+        .I3(address_counter_reg[8]),
+        .I4(full_i_3_n_0),
+        .I5(full_reg_0),
+        .O(full_i_1_n_0));
+  LUT6 #(
+    .INIT(64'h7FFFFFFFFFFFFFFF)) 
+    full_i_2
+       (.I0(address_counter_reg[4]),
+        .I1(address_counter_reg[2]),
+        .I2(address_counter_reg[0]),
+        .I3(address_counter_reg[1]),
+        .I4(address_counter_reg[3]),
+        .I5(address_counter_reg[5]),
+        .O(full_i_2_n_0));
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  LUT4 #(
+    .INIT(16'h8000)) 
+    full_i_3
+       (.I0(address_counter_reg[9]),
+        .I1(byte_counter),
+        .I2(\byte_counter_reg_n_0_[1] ),
+        .I3(\byte_counter_reg_n_0_[0] ),
+        .O(full_i_3_n_0));
+  FDCE full_reg
+       (.C(clk),
+        .CE(1'b1),
+        .CLR(rstb),
+        .D(full_i_1_n_0),
+        .Q(full_reg_0));
+  (* SOFT_HLUTNM = "soft_lutpair3" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    sample_en_i_1
+       (.I0(enable_trng),
+        .I1(full_reg_0),
+        .O(enable_trng_0));
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
   LUT4 #(
     .INIT(16'h1110)) 
     \web[0]_i_1 
-       (.I0(\byte_counter_reg_n_0_[0] ),
-        .I1(\byte_counter_reg_n_0_[1] ),
+       (.I0(\byte_counter_reg_n_0_[1] ),
+        .I1(\byte_counter_reg_n_0_[0] ),
         .I2(byte_counter),
         .I3(\FSM_onehot_state_reg_n_0_[0] ),
         .O(\web[0]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
   LUT4 #(
     .INIT(16'h4440)) 
     \web[1]_i_1 
@@ -731,7 +798,6 @@ module design_1_top_0_0_dma_to_bram_bridge
         .I2(byte_counter),
         .I3(\FSM_onehot_state_reg_n_0_[0] ),
         .O(\web[1]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair0" *) 
   LUT4 #(
     .INIT(16'h4440)) 
     \web[2]_i_1 
@@ -740,12 +806,12 @@ module design_1_top_0_0_dma_to_bram_bridge
         .I2(byte_counter),
         .I3(\FSM_onehot_state_reg_n_0_[0] ),
         .O(\web[2]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
   LUT4 #(
     .INIT(16'h8880)) 
     \web[3]_i_1 
-       (.I0(\byte_counter_reg_n_0_[0] ),
-        .I1(\byte_counter_reg_n_0_[1] ),
+       (.I0(\byte_counter_reg_n_0_[1] ),
+        .I1(\byte_counter_reg_n_0_[0] ),
         .I2(byte_counter),
         .I3(\FSM_onehot_state_reg_n_0_[0] ),
         .O(\web[3]_i_1_n_0 ));
@@ -778,302 +844,253 @@ endmodule
 (* ORIG_REF_NAME = "neoTRNG" *) 
 module design_1_top_0_0_neoTRNG
    (Q,
-    \sample_cnt_reg[4]_0 ,
-    enable_trng,
+    \sample_sreg_reg[7]_0 ,
+    sample_en_reg_0,
     clk,
     rstb);
-  output [7:0]Q;
-  output [0:0]\sample_cnt_reg[4]_0 ;
-  input enable_trng;
+  output [0:0]Q;
+  output [7:0]\sample_sreg_reg[7]_0 ;
+  input sample_en_reg_0;
   input clk;
   input rstb;
 
-  wire [7:0]Q;
-  wire cell_rnd_2;
+  wire [0:0]Q;
   wire clk;
-  wire en_o;
-  wire enable_trng;
+  wire \entropy_cell_gen[0].neoTRNG_cell_inst_n_0 ;
   wire \entropy_cell_gen[0].neoTRNG_cell_inst_n_1 ;
-  wire \entropy_cell_gen[0].neoTRNG_cell_inst_n_3 ;
-  wire \entropy_cell_gen[1].neoTRNG_cell_inst_n_0 ;
-  wire \entropy_cell_gen[1].neoTRNG_cell_inst_n_1 ;
-  wire \entropy_cell_gen[2].neoTRNG_cell_inst_n_0 ;
-  wire \entropy_cell_gen[2].neoTRNG_cell_inst_n_1 ;
-  wire rnd_o;
-  wire rnd_o0_in;
+  wire \entropy_cell_gen[0].neoTRNG_cell_inst_n_2 ;
+  wire [4:0]p_0_in;
   wire rstb;
-  wire \sample_cnt[0]_i_1_n_0 ;
-  wire \sample_cnt[1]_i_1_n_0 ;
-  wire \sample_cnt[2]_i_1_n_0 ;
-  wire \sample_cnt[3]_i_1_n_0 ;
-  wire \sample_cnt[4]_i_1_n_0 ;
-  wire [0:0]\sample_cnt_reg[4]_0 ;
   wire \sample_cnt_reg_n_0_[0] ;
   wire \sample_cnt_reg_n_0_[1] ;
   wire \sample_cnt_reg_n_0_[2] ;
   wire \sample_cnt_reg_n_0_[3] ;
   wire sample_en;
-  wire \sample_sreg[2]_i_2_n_0 ;
+  wire sample_en_reg_0;
   wire \sample_sreg[3]_i_1_n_0 ;
   wire \sample_sreg[4]_i_1_n_0 ;
   wire \sample_sreg[5]_i_1_n_0 ;
   wire \sample_sreg[6]_i_1_n_0 ;
   wire \sample_sreg[7]_i_1_n_0 ;
+  wire [7:0]\sample_sreg_reg[7]_0 ;
 
   design_1_top_0_0_neoTRNG_cell \entropy_cell_gen[0].neoTRNG_cell_inst 
-       (.D(\entropy_cell_gen[0].neoTRNG_cell_inst_n_1 ),
-        .Q(en_o),
+       (.D({\entropy_cell_gen[0].neoTRNG_cell_inst_n_0 ,\entropy_cell_gen[0].neoTRNG_cell_inst_n_1 ,\entropy_cell_gen[0].neoTRNG_cell_inst_n_2 }),
+        .Q(Q),
         .clk(clk),
         .rstb(rstb),
         .sample_en(sample_en),
-        .\sample_sreg_reg[0] (Q[7]),
-        .\sample_sreg_reg[0]_0 (rnd_o0_in),
-        .\sample_sreg_reg[0]_1 (cell_rnd_2),
-        .\sample_sreg_reg[0]_2 (\sample_cnt_reg[4]_0 ),
-        .\sreg_reg[4]_0 (\entropy_cell_gen[0].neoTRNG_cell_inst_n_3 ),
-        .\sync_reg[1]_0 (rnd_o));
-  design_1_top_0_0_neoTRNG_cell__parameterized1 \entropy_cell_gen[1].neoTRNG_cell_inst 
-       (.D(en_o),
-        .Q(\entropy_cell_gen[1].neoTRNG_cell_inst_n_0 ),
-        .clk(clk),
-        .rstb(rstb),
-        .\sreg_reg[6]_0 (\entropy_cell_gen[1].neoTRNG_cell_inst_n_1 ),
-        .\sync_reg[0]_0 (\entropy_cell_gen[0].neoTRNG_cell_inst_n_3 ),
-        .\sync_reg[1]_0 (rnd_o0_in));
-  design_1_top_0_0_neoTRNG_cell__parameterized3 \entropy_cell_gen[2].neoTRNG_cell_inst 
-       (.D({\entropy_cell_gen[2].neoTRNG_cell_inst_n_0 ,\entropy_cell_gen[2].neoTRNG_cell_inst_n_1 }),
-        .Q({Q[7],Q[1:0]}),
-        .clk(clk),
-        .rstb(rstb),
-        .\sample_sreg_reg[1] (rnd_o0_in),
-        .\sample_sreg_reg[1]_0 (rnd_o),
-        .\sample_sreg_reg[1]_1 (\sample_sreg[2]_i_2_n_0 ),
-        .\sreg_reg[0]_0 (\entropy_cell_gen[1].neoTRNG_cell_inst_n_0 ),
-        .\sync_reg[0]_0 (\entropy_cell_gen[1].neoTRNG_cell_inst_n_1 ),
-        .\sync_reg[1]_0 (cell_rnd_2));
+        .\sample_sreg_reg[2] ({\sample_sreg_reg[7]_0 [7],\sample_sreg_reg[7]_0 [1:0]}));
+  (* SOFT_HLUTNM = "soft_lutpair12" *) 
   LUT3 #(
     .INIT(8'h04)) 
     \sample_cnt[0]_i_1 
-       (.I0(\sample_cnt_reg_n_0_[0] ),
+       (.I0(Q),
         .I1(sample_en),
-        .I2(\sample_cnt_reg[4]_0 ),
-        .O(\sample_cnt[0]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair3" *) 
-  LUT4 #(
-    .INIT(16'h0060)) 
-    \sample_cnt[1]_i_1 
-       (.I0(\sample_cnt_reg_n_0_[1] ),
-        .I1(\sample_cnt_reg_n_0_[0] ),
-        .I2(sample_en),
-        .I3(\sample_cnt_reg[4]_0 ),
-        .O(\sample_cnt[1]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair3" *) 
-  LUT5 #(
-    .INIT(32'h00006A00)) 
-    \sample_cnt[2]_i_1 
-       (.I0(\sample_cnt_reg_n_0_[2] ),
-        .I1(\sample_cnt_reg_n_0_[1] ),
         .I2(\sample_cnt_reg_n_0_[0] ),
-        .I3(sample_en),
-        .I4(\sample_cnt_reg[4]_0 ),
-        .O(\sample_cnt[2]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h000000006AAA0000)) 
-    \sample_cnt[3]_i_1 
-       (.I0(\sample_cnt_reg_n_0_[3] ),
-        .I1(\sample_cnt_reg_n_0_[2] ),
+        .O(p_0_in[0]));
+  (* SOFT_HLUTNM = "soft_lutpair9" *) 
+  LUT4 #(
+    .INIT(16'h0220)) 
+    \sample_cnt[1]_i_1 
+       (.I0(sample_en),
+        .I1(Q),
         .I2(\sample_cnt_reg_n_0_[0] ),
         .I3(\sample_cnt_reg_n_0_[1] ),
-        .I4(sample_en),
-        .I5(\sample_cnt_reg[4]_0 ),
-        .O(\sample_cnt[3]_i_1_n_0 ));
+        .O(p_0_in[1]));
+  (* SOFT_HLUTNM = "soft_lutpair9" *) 
+  LUT5 #(
+    .INIT(32'h07000800)) 
+    \sample_cnt[2]_i_1 
+       (.I0(\sample_cnt_reg_n_0_[0] ),
+        .I1(\sample_cnt_reg_n_0_[1] ),
+        .I2(Q),
+        .I3(sample_en),
+        .I4(\sample_cnt_reg_n_0_[2] ),
+        .O(p_0_in[2]));
   LUT6 #(
-    .INIT(64'h0000000080000000)) 
+    .INIT(64'h007F000000800000)) 
+    \sample_cnt[3]_i_1 
+       (.I0(\sample_cnt_reg_n_0_[1] ),
+        .I1(\sample_cnt_reg_n_0_[0] ),
+        .I2(\sample_cnt_reg_n_0_[2] ),
+        .I3(Q),
+        .I4(sample_en),
+        .I5(\sample_cnt_reg_n_0_[3] ),
+        .O(p_0_in[3]));
+  LUT6 #(
+    .INIT(64'h0800000000000000)) 
     \sample_cnt[4]_i_1 
        (.I0(\sample_cnt_reg_n_0_[3] ),
-        .I1(\sample_cnt_reg_n_0_[1] ),
-        .I2(\sample_cnt_reg_n_0_[0] ),
+        .I1(sample_en),
+        .I2(Q),
         .I3(\sample_cnt_reg_n_0_[2] ),
-        .I4(sample_en),
-        .I5(\sample_cnt_reg[4]_0 ),
-        .O(\sample_cnt[4]_i_1_n_0 ));
+        .I4(\sample_cnt_reg_n_0_[0] ),
+        .I5(\sample_cnt_reg_n_0_[1] ),
+        .O(p_0_in[4]));
   FDCE \sample_cnt_reg[0] 
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
-        .D(\sample_cnt[0]_i_1_n_0 ),
+        .D(p_0_in[0]),
         .Q(\sample_cnt_reg_n_0_[0] ));
   FDCE \sample_cnt_reg[1] 
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
-        .D(\sample_cnt[1]_i_1_n_0 ),
+        .D(p_0_in[1]),
         .Q(\sample_cnt_reg_n_0_[1] ));
   FDCE \sample_cnt_reg[2] 
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
-        .D(\sample_cnt[2]_i_1_n_0 ),
+        .D(p_0_in[2]),
         .Q(\sample_cnt_reg_n_0_[2] ));
   FDCE \sample_cnt_reg[3] 
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
-        .D(\sample_cnt[3]_i_1_n_0 ),
+        .D(p_0_in[3]),
         .Q(\sample_cnt_reg_n_0_[3] ));
   FDCE \sample_cnt_reg[4] 
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
-        .D(\sample_cnt[4]_i_1_n_0 ),
-        .Q(\sample_cnt_reg[4]_0 ));
+        .D(p_0_in[4]),
+        .Q(Q));
   FDCE sample_en_reg
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
-        .D(enable_trng),
+        .D(sample_en_reg_0),
         .Q(sample_en));
-  (* SOFT_HLUTNM = "soft_lutpair4" *) 
-  LUT2 #(
-    .INIT(4'hB)) 
-    \sample_sreg[2]_i_2 
-       (.I0(\sample_cnt_reg[4]_0 ),
-        .I1(sample_en),
-        .O(\sample_sreg[2]_i_2_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+  (* SOFT_HLUTNM = "soft_lutpair10" *) 
   LUT3 #(
-    .INIT(8'h08)) 
+    .INIT(8'h40)) 
     \sample_sreg[3]_i_1 
-       (.I0(Q[2]),
+       (.I0(Q),
         .I1(sample_en),
-        .I2(\sample_cnt_reg[4]_0 ),
+        .I2(\sample_sreg_reg[7]_0 [2]),
         .O(\sample_sreg[3]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  (* SOFT_HLUTNM = "soft_lutpair10" *) 
   LUT3 #(
-    .INIT(8'h08)) 
+    .INIT(8'h40)) 
     \sample_sreg[4]_i_1 
-       (.I0(Q[3]),
+       (.I0(Q),
         .I1(sample_en),
-        .I2(\sample_cnt_reg[4]_0 ),
+        .I2(\sample_sreg_reg[7]_0 [3]),
         .O(\sample_sreg[4]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  (* SOFT_HLUTNM = "soft_lutpair11" *) 
   LUT3 #(
-    .INIT(8'h08)) 
+    .INIT(8'h40)) 
     \sample_sreg[5]_i_1 
-       (.I0(Q[4]),
+       (.I0(Q),
         .I1(sample_en),
-        .I2(\sample_cnt_reg[4]_0 ),
+        .I2(\sample_sreg_reg[7]_0 [4]),
         .O(\sample_sreg[5]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair6" *) 
+  (* SOFT_HLUTNM = "soft_lutpair11" *) 
   LUT3 #(
-    .INIT(8'h08)) 
+    .INIT(8'h40)) 
     \sample_sreg[6]_i_1 
-       (.I0(Q[5]),
+       (.I0(Q),
         .I1(sample_en),
-        .I2(\sample_cnt_reg[4]_0 ),
+        .I2(\sample_sreg_reg[7]_0 [5]),
         .O(\sample_sreg[6]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair6" *) 
+  (* SOFT_HLUTNM = "soft_lutpair12" *) 
   LUT3 #(
-    .INIT(8'h08)) 
+    .INIT(8'h40)) 
     \sample_sreg[7]_i_1 
-       (.I0(Q[6]),
+       (.I0(Q),
         .I1(sample_en),
-        .I2(\sample_cnt_reg[4]_0 ),
+        .I2(\sample_sreg_reg[7]_0 [6]),
         .O(\sample_sreg[7]_i_1_n_0 ));
   FDCE \sample_sreg_reg[0] 
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
-        .D(\entropy_cell_gen[0].neoTRNG_cell_inst_n_1 ),
-        .Q(Q[0]));
+        .D(\entropy_cell_gen[0].neoTRNG_cell_inst_n_2 ),
+        .Q(\sample_sreg_reg[7]_0 [0]));
   FDCE \sample_sreg_reg[1] 
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
-        .D(\entropy_cell_gen[2].neoTRNG_cell_inst_n_1 ),
-        .Q(Q[1]));
+        .D(\entropy_cell_gen[0].neoTRNG_cell_inst_n_1 ),
+        .Q(\sample_sreg_reg[7]_0 [1]));
   FDCE \sample_sreg_reg[2] 
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
-        .D(\entropy_cell_gen[2].neoTRNG_cell_inst_n_0 ),
-        .Q(Q[2]));
+        .D(\entropy_cell_gen[0].neoTRNG_cell_inst_n_0 ),
+        .Q(\sample_sreg_reg[7]_0 [2]));
   FDCE \sample_sreg_reg[3] 
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
         .D(\sample_sreg[3]_i_1_n_0 ),
-        .Q(Q[3]));
+        .Q(\sample_sreg_reg[7]_0 [3]));
   FDCE \sample_sreg_reg[4] 
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
         .D(\sample_sreg[4]_i_1_n_0 ),
-        .Q(Q[4]));
+        .Q(\sample_sreg_reg[7]_0 [4]));
   FDCE \sample_sreg_reg[5] 
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
         .D(\sample_sreg[5]_i_1_n_0 ),
-        .Q(Q[5]));
+        .Q(\sample_sreg_reg[7]_0 [5]));
   FDCE \sample_sreg_reg[6] 
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
         .D(\sample_sreg[6]_i_1_n_0 ),
-        .Q(Q[6]));
+        .Q(\sample_sreg_reg[7]_0 [6]));
   FDCE \sample_sreg_reg[7] 
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
         .D(\sample_sreg[7]_i_1_n_0 ),
-        .Q(Q[7]));
+        .Q(\sample_sreg_reg[7]_0 [7]));
 endmodule
 
 (* ORIG_REF_NAME = "neoTRNG_cell" *) 
 module design_1_top_0_0_neoTRNG_cell
-   (Q,
-    D,
-    \sync_reg[1]_0 ,
-    \sreg_reg[4]_0 ,
-    \sample_sreg_reg[0] ,
-    \sample_sreg_reg[0]_0 ,
-    \sample_sreg_reg[0]_1 ,
+   (D,
     sample_en,
-    \sample_sreg_reg[0]_2 ,
+    Q,
+    \sample_sreg_reg[2] ,
     clk,
     rstb);
-  output [0:0]Q;
-  output [0:0]D;
-  output [0:0]\sync_reg[1]_0 ;
-  output \sreg_reg[4]_0 ;
-  input [0:0]\sample_sreg_reg[0] ;
-  input [0:0]\sample_sreg_reg[0]_0 ;
-  input [0:0]\sample_sreg_reg[0]_1 ;
+  output [2:0]D;
   input sample_en;
-  input [0:0]\sample_sreg_reg[0]_2 ;
+  input [0:0]Q;
+  input [2:0]\sample_sreg_reg[2] ;
   input clk;
   input rstb;
 
-  wire [0:0]D;
+  wire [2:0]D;
   wire [0:0]Q;
   wire clk;
   wire inv_out_0;
   wire inv_out_1;
+  wire inv_out_10;
   wire inv_out_2;
   wire inv_out_3;
   wire inv_out_4;
-  wire [4:0]latch;
+  wire inv_out_5;
+  wire inv_out_6;
+  wire inv_out_7;
+  wire inv_out_8;
+  wire inv_out_9;
+  wire [10:0]latch;
   wire \ring_osc_gen[0].latch_reg[0]_i_2_n_0 ;
+  wire rnd_o;
   wire rstb;
   wire sample_en;
-  wire [0:0]\sample_sreg_reg[0] ;
-  wire [0:0]\sample_sreg_reg[0]_0 ;
-  wire [0:0]\sample_sreg_reg[0]_1 ;
-  wire [0:0]\sample_sreg_reg[0]_2 ;
-  wire [3:0]sreg;
-  wire \sreg_reg[4]_0 ;
-  wire [0:0]\sync_reg[1]_0 ;
+  wire [2:0]\sample_sreg_reg[2] ;
+  wire [9:0]sreg;
+  wire \sreg_reg_n_0_[10] ;
   wire \sync_reg_n_0_[0] ;
 
   (* XILINX_LEGACY_PRIM = "LDC" *) 
@@ -1089,18 +1106,28 @@ module design_1_top_0_0_neoTRNG_cell
   LUT1 #(
     .INIT(2'h1)) 
     \ring_osc_gen[0].latch_reg[0]_i_1 
-       (.I0(latch[4]),
+       (.I0(latch[10]),
         .O(inv_out_0));
   LUT1 #(
     .INIT(2'h1)) 
     \ring_osc_gen[0].latch_reg[0]_i_2 
        (.I0(sample_en),
         .O(\ring_osc_gen[0].latch_reg[0]_i_2_n_0 ));
+  (* XILINX_LEGACY_PRIM = "LDC" *) 
+  (* XILINX_TRANSFORM_PINMAP = "VCC:GE" *) 
+  LDCE #(
+    .INIT(1'b0)) 
+    \ring_osc_gen[10].latch_reg[10] 
+       (.CLR(\ring_osc_gen[0].latch_reg[0]_i_2_n_0 ),
+        .D(inv_out_10),
+        .G(\sreg_reg_n_0_[10] ),
+        .GE(1'b1),
+        .Q(latch[10]));
   LUT1 #(
     .INIT(2'h1)) 
-    \ring_osc_gen[0].latch_reg[0]_i_2__0 
-       (.I0(Q),
-        .O(\sreg_reg[4]_0 ));
+    \ring_osc_gen[10].latch_reg[10]_i_1 
+       (.I0(latch[9]),
+        .O(inv_out_10));
   (* XILINX_LEGACY_PRIM = "LDC" *) 
   (* XILINX_TRANSFORM_PINMAP = "VCC:GE" *) 
   LDCE #(
@@ -1153,7 +1180,7 @@ module design_1_top_0_0_neoTRNG_cell
     \ring_osc_gen[4].latch_reg[4] 
        (.CLR(\ring_osc_gen[0].latch_reg[0]_i_2_n_0 ),
         .D(inv_out_4),
-        .G(Q),
+        .G(sreg[4]),
         .GE(1'b1),
         .Q(latch[4]));
   LUT1 #(
@@ -1161,181 +1188,12 @@ module design_1_top_0_0_neoTRNG_cell
     \ring_osc_gen[4].latch_reg[4]_i_1 
        (.I0(latch[3]),
         .O(inv_out_4));
-  LUT6 #(
-    .INIT(64'h0000000069960000)) 
-    \sample_sreg[0]_i_1 
-       (.I0(\sync_reg[1]_0 ),
-        .I1(\sample_sreg_reg[0] ),
-        .I2(\sample_sreg_reg[0]_0 ),
-        .I3(\sample_sreg_reg[0]_1 ),
-        .I4(sample_en),
-        .I5(\sample_sreg_reg[0]_2 ),
-        .O(D));
-  FDCE \sreg_reg[0] 
-       (.C(clk),
-        .CE(1'b1),
-        .CLR(rstb),
-        .D(sample_en),
-        .Q(sreg[0]));
-  FDCE \sreg_reg[1] 
-       (.C(clk),
-        .CE(1'b1),
-        .CLR(rstb),
-        .D(sreg[0]),
-        .Q(sreg[1]));
-  FDCE \sreg_reg[2] 
-       (.C(clk),
-        .CE(1'b1),
-        .CLR(rstb),
-        .D(sreg[1]),
-        .Q(sreg[2]));
-  FDCE \sreg_reg[3] 
-       (.C(clk),
-        .CE(1'b1),
-        .CLR(rstb),
-        .D(sreg[2]),
-        .Q(sreg[3]));
-  FDCE \sreg_reg[4] 
-       (.C(clk),
-        .CE(1'b1),
-        .CLR(rstb),
-        .D(sreg[3]),
-        .Q(Q));
-  FDCE \sync_reg[0] 
-       (.C(clk),
-        .CE(1'b1),
-        .CLR(rstb),
-        .D(latch[4]),
-        .Q(\sync_reg_n_0_[0] ));
-  FDCE \sync_reg[1] 
-       (.C(clk),
-        .CE(1'b1),
-        .CLR(rstb),
-        .D(\sync_reg_n_0_[0] ),
-        .Q(\sync_reg[1]_0 ));
-endmodule
-
-(* ORIG_REF_NAME = "neoTRNG_cell" *) 
-module design_1_top_0_0_neoTRNG_cell__parameterized1
-   (Q,
-    \sreg_reg[6]_0 ,
-    \sync_reg[1]_0 ,
-    \sync_reg[0]_0 ,
-    clk,
-    rstb,
-    D);
-  output [0:0]Q;
-  output \sreg_reg[6]_0 ;
-  output [0:0]\sync_reg[1]_0 ;
-  input \sync_reg[0]_0 ;
-  input clk;
-  input rstb;
-  input [0:0]D;
-
-  wire [0:0]D;
-  wire [0:0]Q;
-  wire clk;
-  wire inv_out_0;
-  wire inv_out_1;
-  wire inv_out_2;
-  wire inv_out_3;
-  wire inv_out_4;
-  wire inv_out_5;
-  wire inv_out_6;
-  wire [6:0]latch;
-  wire rstb;
-  wire [5:0]sreg;
-  wire \sreg_reg[6]_0 ;
-  wire \sync_reg[0]_0 ;
-  wire [0:0]\sync_reg[1]_0 ;
-  wire \sync_reg_n_0_[0] ;
-
-  (* XILINX_LEGACY_PRIM = "LDC" *) 
-  (* XILINX_TRANSFORM_PINMAP = "VCC:GE" *) 
-  LDCE #(
-    .INIT(1'b0)) 
-    \ring_osc_gen[0].latch_reg[0] 
-       (.CLR(\sync_reg[0]_0 ),
-        .D(inv_out_0),
-        .G(sreg[0]),
-        .GE(1'b1),
-        .Q(latch[0]));
-  LUT1 #(
-    .INIT(2'h1)) 
-    \ring_osc_gen[0].latch_reg[0]_i_1__0 
-       (.I0(latch[6]),
-        .O(inv_out_0));
-  LUT1 #(
-    .INIT(2'h1)) 
-    \ring_osc_gen[0].latch_reg[0]_i_2__1 
-       (.I0(Q),
-        .O(\sreg_reg[6]_0 ));
-  (* XILINX_LEGACY_PRIM = "LDC" *) 
-  (* XILINX_TRANSFORM_PINMAP = "VCC:GE" *) 
-  LDCE #(
-    .INIT(1'b0)) 
-    \ring_osc_gen[1].latch_reg[1] 
-       (.CLR(\sync_reg[0]_0 ),
-        .D(inv_out_1),
-        .G(sreg[1]),
-        .GE(1'b1),
-        .Q(latch[1]));
-  LUT1 #(
-    .INIT(2'h1)) 
-    \ring_osc_gen[1].latch_reg[1]_i_1__0 
-       (.I0(latch[0]),
-        .O(inv_out_1));
-  (* XILINX_LEGACY_PRIM = "LDC" *) 
-  (* XILINX_TRANSFORM_PINMAP = "VCC:GE" *) 
-  LDCE #(
-    .INIT(1'b0)) 
-    \ring_osc_gen[2].latch_reg[2] 
-       (.CLR(\sync_reg[0]_0 ),
-        .D(inv_out_2),
-        .G(sreg[2]),
-        .GE(1'b1),
-        .Q(latch[2]));
-  LUT1 #(
-    .INIT(2'h1)) 
-    \ring_osc_gen[2].latch_reg[2]_i_1__0 
-       (.I0(latch[1]),
-        .O(inv_out_2));
-  (* XILINX_LEGACY_PRIM = "LDC" *) 
-  (* XILINX_TRANSFORM_PINMAP = "VCC:GE" *) 
-  LDCE #(
-    .INIT(1'b0)) 
-    \ring_osc_gen[3].latch_reg[3] 
-       (.CLR(\sync_reg[0]_0 ),
-        .D(inv_out_3),
-        .G(sreg[3]),
-        .GE(1'b1),
-        .Q(latch[3]));
-  LUT1 #(
-    .INIT(2'h1)) 
-    \ring_osc_gen[3].latch_reg[3]_i_1__0 
-       (.I0(latch[2]),
-        .O(inv_out_3));
-  (* XILINX_LEGACY_PRIM = "LDC" *) 
-  (* XILINX_TRANSFORM_PINMAP = "VCC:GE" *) 
-  LDCE #(
-    .INIT(1'b0)) 
-    \ring_osc_gen[4].latch_reg[4] 
-       (.CLR(\sync_reg[0]_0 ),
-        .D(inv_out_4),
-        .G(sreg[4]),
-        .GE(1'b1),
-        .Q(latch[4]));
-  LUT1 #(
-    .INIT(2'h1)) 
-    \ring_osc_gen[4].latch_reg[4]_i_1__0 
-       (.I0(latch[3]),
-        .O(inv_out_4));
   (* XILINX_LEGACY_PRIM = "LDC" *) 
   (* XILINX_TRANSFORM_PINMAP = "VCC:GE" *) 
   LDCE #(
     .INIT(1'b0)) 
     \ring_osc_gen[5].latch_reg[5] 
-       (.CLR(\sync_reg[0]_0 ),
+       (.CLR(\ring_osc_gen[0].latch_reg[0]_i_2_n_0 ),
         .D(inv_out_5),
         .G(sreg[5]),
         .GE(1'b1),
@@ -1350,9 +1208,9 @@ module design_1_top_0_0_neoTRNG_cell__parameterized1
   LDCE #(
     .INIT(1'b0)) 
     \ring_osc_gen[6].latch_reg[6] 
-       (.CLR(\sync_reg[0]_0 ),
+       (.CLR(\ring_osc_gen[0].latch_reg[0]_i_2_n_0 ),
         .D(inv_out_6),
-        .G(Q),
+        .G(sreg[6]),
         .GE(1'b1),
         .Q(latch[6]));
   LUT1 #(
@@ -1360,220 +1218,12 @@ module design_1_top_0_0_neoTRNG_cell__parameterized1
     \ring_osc_gen[6].latch_reg[6]_i_1 
        (.I0(latch[5]),
         .O(inv_out_6));
-  FDCE \sreg_reg[0] 
-       (.C(clk),
-        .CE(1'b1),
-        .CLR(rstb),
-        .D(D),
-        .Q(sreg[0]));
-  FDCE \sreg_reg[1] 
-       (.C(clk),
-        .CE(1'b1),
-        .CLR(rstb),
-        .D(sreg[0]),
-        .Q(sreg[1]));
-  FDCE \sreg_reg[2] 
-       (.C(clk),
-        .CE(1'b1),
-        .CLR(rstb),
-        .D(sreg[1]),
-        .Q(sreg[2]));
-  FDCE \sreg_reg[3] 
-       (.C(clk),
-        .CE(1'b1),
-        .CLR(rstb),
-        .D(sreg[2]),
-        .Q(sreg[3]));
-  FDCE \sreg_reg[4] 
-       (.C(clk),
-        .CE(1'b1),
-        .CLR(rstb),
-        .D(sreg[3]),
-        .Q(sreg[4]));
-  FDCE \sreg_reg[5] 
-       (.C(clk),
-        .CE(1'b1),
-        .CLR(rstb),
-        .D(sreg[4]),
-        .Q(sreg[5]));
-  FDCE \sreg_reg[6] 
-       (.C(clk),
-        .CE(1'b1),
-        .CLR(rstb),
-        .D(sreg[5]),
-        .Q(Q));
-  FDCE \sync_reg[0] 
-       (.C(clk),
-        .CE(1'b1),
-        .CLR(rstb),
-        .D(latch[6]),
-        .Q(\sync_reg_n_0_[0] ));
-  FDCE \sync_reg[1] 
-       (.C(clk),
-        .CE(1'b1),
-        .CLR(rstb),
-        .D(\sync_reg_n_0_[0] ),
-        .Q(\sync_reg[1]_0 ));
-endmodule
-
-(* ORIG_REF_NAME = "neoTRNG_cell" *) 
-module design_1_top_0_0_neoTRNG_cell__parameterized3
-   (D,
-    \sync_reg[1]_0 ,
-    \sync_reg[0]_0 ,
-    Q,
-    \sample_sreg_reg[1] ,
-    \sample_sreg_reg[1]_0 ,
-    \sample_sreg_reg[1]_1 ,
-    clk,
-    rstb,
-    \sreg_reg[0]_0 );
-  output [1:0]D;
-  output [0:0]\sync_reg[1]_0 ;
-  input \sync_reg[0]_0 ;
-  input [2:0]Q;
-  input [0:0]\sample_sreg_reg[1] ;
-  input [0:0]\sample_sreg_reg[1]_0 ;
-  input \sample_sreg_reg[1]_1 ;
-  input clk;
-  input rstb;
-  input [0:0]\sreg_reg[0]_0 ;
-
-  wire [1:0]D;
-  wire [2:0]Q;
-  wire clk;
-  wire inv_out_0;
-  wire inv_out_1;
-  wire inv_out_2;
-  wire inv_out_3;
-  wire inv_out_4;
-  wire inv_out_5;
-  wire inv_out_6;
-  wire inv_out_7;
-  wire inv_out_8;
-  wire [8:0]latch;
-  wire rstb;
-  wire [0:0]\sample_sreg_reg[1] ;
-  wire [0:0]\sample_sreg_reg[1]_0 ;
-  wire \sample_sreg_reg[1]_1 ;
-  wire [7:0]sreg;
-  wire [0:0]\sreg_reg[0]_0 ;
-  wire \sreg_reg_n_0_[8] ;
-  wire \sync_reg[0]_0 ;
-  wire [0:0]\sync_reg[1]_0 ;
-  wire \sync_reg_n_0_[0] ;
-
-  (* XILINX_LEGACY_PRIM = "LDC" *) 
-  (* XILINX_TRANSFORM_PINMAP = "VCC:GE" *) 
-  LDCE #(
-    .INIT(1'b0)) 
-    \ring_osc_gen[0].latch_reg[0] 
-       (.CLR(\sync_reg[0]_0 ),
-        .D(inv_out_0),
-        .G(sreg[0]),
-        .GE(1'b1),
-        .Q(latch[0]));
-  LUT1 #(
-    .INIT(2'h1)) 
-    \ring_osc_gen[0].latch_reg[0]_i_1__1 
-       (.I0(latch[8]),
-        .O(inv_out_0));
-  (* XILINX_LEGACY_PRIM = "LDC" *) 
-  (* XILINX_TRANSFORM_PINMAP = "VCC:GE" *) 
-  LDCE #(
-    .INIT(1'b0)) 
-    \ring_osc_gen[1].latch_reg[1] 
-       (.CLR(\sync_reg[0]_0 ),
-        .D(inv_out_1),
-        .G(sreg[1]),
-        .GE(1'b1),
-        .Q(latch[1]));
-  LUT1 #(
-    .INIT(2'h1)) 
-    \ring_osc_gen[1].latch_reg[1]_i_1__1 
-       (.I0(latch[0]),
-        .O(inv_out_1));
-  (* XILINX_LEGACY_PRIM = "LDC" *) 
-  (* XILINX_TRANSFORM_PINMAP = "VCC:GE" *) 
-  LDCE #(
-    .INIT(1'b0)) 
-    \ring_osc_gen[2].latch_reg[2] 
-       (.CLR(\sync_reg[0]_0 ),
-        .D(inv_out_2),
-        .G(sreg[2]),
-        .GE(1'b1),
-        .Q(latch[2]));
-  LUT1 #(
-    .INIT(2'h1)) 
-    \ring_osc_gen[2].latch_reg[2]_i_1__1 
-       (.I0(latch[1]),
-        .O(inv_out_2));
-  (* XILINX_LEGACY_PRIM = "LDC" *) 
-  (* XILINX_TRANSFORM_PINMAP = "VCC:GE" *) 
-  LDCE #(
-    .INIT(1'b0)) 
-    \ring_osc_gen[3].latch_reg[3] 
-       (.CLR(\sync_reg[0]_0 ),
-        .D(inv_out_3),
-        .G(sreg[3]),
-        .GE(1'b1),
-        .Q(latch[3]));
-  LUT1 #(
-    .INIT(2'h1)) 
-    \ring_osc_gen[3].latch_reg[3]_i_1__1 
-       (.I0(latch[2]),
-        .O(inv_out_3));
-  (* XILINX_LEGACY_PRIM = "LDC" *) 
-  (* XILINX_TRANSFORM_PINMAP = "VCC:GE" *) 
-  LDCE #(
-    .INIT(1'b0)) 
-    \ring_osc_gen[4].latch_reg[4] 
-       (.CLR(\sync_reg[0]_0 ),
-        .D(inv_out_4),
-        .G(sreg[4]),
-        .GE(1'b1),
-        .Q(latch[4]));
-  LUT1 #(
-    .INIT(2'h1)) 
-    \ring_osc_gen[4].latch_reg[4]_i_1__1 
-       (.I0(latch[3]),
-        .O(inv_out_4));
-  (* XILINX_LEGACY_PRIM = "LDC" *) 
-  (* XILINX_TRANSFORM_PINMAP = "VCC:GE" *) 
-  LDCE #(
-    .INIT(1'b0)) 
-    \ring_osc_gen[5].latch_reg[5] 
-       (.CLR(\sync_reg[0]_0 ),
-        .D(inv_out_5),
-        .G(sreg[5]),
-        .GE(1'b1),
-        .Q(latch[5]));
-  LUT1 #(
-    .INIT(2'h1)) 
-    \ring_osc_gen[5].latch_reg[5]_i_1__0 
-       (.I0(latch[4]),
-        .O(inv_out_5));
-  (* XILINX_LEGACY_PRIM = "LDC" *) 
-  (* XILINX_TRANSFORM_PINMAP = "VCC:GE" *) 
-  LDCE #(
-    .INIT(1'b0)) 
-    \ring_osc_gen[6].latch_reg[6] 
-       (.CLR(\sync_reg[0]_0 ),
-        .D(inv_out_6),
-        .G(sreg[6]),
-        .GE(1'b1),
-        .Q(latch[6]));
-  LUT1 #(
-    .INIT(2'h1)) 
-    \ring_osc_gen[6].latch_reg[6]_i_1__0 
-       (.I0(latch[5]),
-        .O(inv_out_6));
   (* XILINX_LEGACY_PRIM = "LDC" *) 
   (* XILINX_TRANSFORM_PINMAP = "VCC:GE" *) 
   LDCE #(
     .INIT(1'b0)) 
     \ring_osc_gen[7].latch_reg[7] 
-       (.CLR(\sync_reg[0]_0 ),
+       (.CLR(\ring_osc_gen[0].latch_reg[0]_i_2_n_0 ),
         .D(inv_out_7),
         .G(sreg[7]),
         .GE(1'b1),
@@ -1588,9 +1238,9 @@ module design_1_top_0_0_neoTRNG_cell__parameterized3
   LDCE #(
     .INIT(1'b0)) 
     \ring_osc_gen[8].latch_reg[8] 
-       (.CLR(\sync_reg[0]_0 ),
+       (.CLR(\ring_osc_gen[0].latch_reg[0]_i_2_n_0 ),
         .D(inv_out_8),
-        .G(\sreg_reg_n_0_[8] ),
+        .G(sreg[8]),
         .GE(1'b1),
         .Q(latch[8]));
   LUT1 #(
@@ -1598,32 +1248,61 @@ module design_1_top_0_0_neoTRNG_cell__parameterized3
     \ring_osc_gen[8].latch_reg[8]_i_1 
        (.I0(latch[7]),
         .O(inv_out_8));
-  LUT6 #(
-    .INIT(64'h0000000096696996)) 
-    \sample_sreg[1]_i_1 
-       (.I0(Q[0]),
-        .I1(\sync_reg[1]_0 ),
-        .I2(\sample_sreg_reg[1] ),
-        .I3(Q[2]),
-        .I4(\sample_sreg_reg[1]_0 ),
-        .I5(\sample_sreg_reg[1]_1 ),
+  (* XILINX_LEGACY_PRIM = "LDC" *) 
+  (* XILINX_TRANSFORM_PINMAP = "VCC:GE" *) 
+  LDCE #(
+    .INIT(1'b0)) 
+    \ring_osc_gen[9].latch_reg[9] 
+       (.CLR(\ring_osc_gen[0].latch_reg[0]_i_2_n_0 ),
+        .D(inv_out_9),
+        .G(sreg[9]),
+        .GE(1'b1),
+        .Q(latch[9]));
+  LUT1 #(
+    .INIT(2'h1)) 
+    \ring_osc_gen[9].latch_reg[9]_i_1 
+       (.I0(latch[8]),
+        .O(inv_out_9));
+  (* SOFT_HLUTNM = "soft_lutpair8" *) 
+  LUT4 #(
+    .INIT(16'h0440)) 
+    \sample_sreg[0]_i_1 
+       (.I0(Q),
+        .I1(sample_en),
+        .I2(\sample_sreg_reg[2] [2]),
+        .I3(rnd_o),
         .O(D[0]));
-  LUT6 #(
-    .INIT(64'h0000000096696996)) 
-    \sample_sreg[2]_i_1 
-       (.I0(Q[1]),
-        .I1(\sync_reg[1]_0 ),
-        .I2(\sample_sreg_reg[1] ),
-        .I3(Q[2]),
-        .I4(\sample_sreg_reg[1]_0 ),
-        .I5(\sample_sreg_reg[1]_1 ),
+  (* SOFT_HLUTNM = "soft_lutpair8" *) 
+  LUT5 #(
+    .INIT(32'h09000600)) 
+    \sample_sreg[1]_i_1 
+       (.I0(rnd_o),
+        .I1(\sample_sreg_reg[2] [2]),
+        .I2(Q),
+        .I3(sample_en),
+        .I4(\sample_sreg_reg[2] [0]),
         .O(D[1]));
+  LUT5 #(
+    .INIT(32'h09000600)) 
+    \sample_sreg[2]_i_1 
+       (.I0(rnd_o),
+        .I1(\sample_sreg_reg[2] [2]),
+        .I2(Q),
+        .I3(sample_en),
+        .I4(\sample_sreg_reg[2] [1]),
+        .O(D[2]));
   FDCE \sreg_reg[0] 
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
-        .D(\sreg_reg[0]_0 ),
+        .D(sample_en),
         .Q(sreg[0]));
+  FDCE \sreg_reg[10] 
+       (.C(clk),
+        .CE(1'b1),
+        .CLR(rstb),
+        .D(sreg[9]),
+        .Q(\sreg_reg_n_0_[10] ));
   FDCE \sreg_reg[1] 
        (.C(clk),
         .CE(1'b1),
@@ -1671,23 +1350,29 @@ module design_1_top_0_0_neoTRNG_cell__parameterized3
         .CE(1'b1),
         .CLR(rstb),
         .D(sreg[7]),
-        .Q(\sreg_reg_n_0_[8] ));
+        .Q(sreg[8]));
+  FDCE \sreg_reg[9] 
+       (.C(clk),
+        .CE(1'b1),
+        .CLR(rstb),
+        .D(sreg[8]),
+        .Q(sreg[9]));
   FDCE \sync_reg[0] 
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
-        .D(latch[8]),
+        .D(latch[10]),
         .Q(\sync_reg_n_0_[0] ));
   FDCE \sync_reg[1] 
        (.C(clk),
         .CE(1'b1),
         .CLR(rstb),
         .D(\sync_reg_n_0_[0] ),
-        .Q(\sync_reg[1]_0 ));
+        .Q(rnd_o));
 endmodule
 
-(* NUM_CELLS = "3" *) (* NUM_INV_START = "5" *) (* ORIG_REF_NAME = "top" *) 
-(* SIM_MODE = "1'b0" *) 
+(* NUM_CELLS = "1" *) (* NUM_INV_START = "11" *) (* NUM_RAW_BITS = "16" *) 
+(* ORIG_REF_NAME = "top" *) (* SIM_MODE = "1'b0" *) 
 module design_1_top_0_0_top
    (clk,
     reset_n,
@@ -1698,7 +1383,8 @@ module design_1_top_0_0_top
     dina,
     douta,
     rsta_busy,
-    rstb_busy);
+    rstb_busy,
+    bram_full);
   input clk;
   input reset_n;
   input enable_trng;
@@ -1709,13 +1395,16 @@ module design_1_top_0_0_top
   output [31:0]douta;
   output rsta_busy;
   output rstb_busy;
+  output bram_full;
 
   wire [31:0]addra;
-  wire [12:0]bram_addrb;
+  wire [11:2]bram_addrb;
   wire [31:0]bram_dinb;
   wire bram_enb;
+  wire bram_full;
   wire [3:0]bram_web;
   wire bridge_inst_n_1;
+  wire bridge_inst_n_3;
   wire clk;
   wire [31:0]dina;
   wire [30:24]dinb0;
@@ -1733,7 +1422,7 @@ module design_1_top_0_0_top
   (* x_core_info = "blk_mem_gen_v8_4_5,Vivado 2022.2" *) 
   design_1_top_0_0_blk_mem_gen_0 bram_inst
        (.addra(addra),
-        .addrb({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,bram_addrb}),
+        .addrb({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,bram_addrb,1'b0,1'b0}),
         .clka(clk),
         .clkb(clk),
         .dina(dina),
@@ -1750,20 +1439,23 @@ module design_1_top_0_0_top
         .web(bram_web));
   design_1_top_0_0_dma_to_bram_bridge bridge_inst
        (.Q(neo_valid),
-        .\addrb_reg[12]_0 (bram_addrb),
+        .\addrb_reg[11]_0 (bram_addrb),
         .clk(clk),
         .\dinb_reg[31]_0 (bram_dinb),
         .\dinb_reg[31]_1 ({neo_data_out,dinb0}),
+        .enable_trng(enable_trng),
+        .enable_trng_0(bridge_inst_n_3),
         .enb(bram_enb),
+        .full_reg_0(bram_full),
         .reset_n(reset_n),
         .rstb(bridge_inst_n_1),
         .\web_reg[3]_0 (bram_web));
   design_1_top_0_0_neoTRNG neo_inst
-       (.Q({neo_data_out,dinb0}),
+       (.Q(neo_valid),
         .clk(clk),
-        .enable_trng(enable_trng),
         .rstb(bridge_inst_n_1),
-        .\sample_cnt_reg[4]_0 (neo_valid));
+        .sample_en_reg_0(bridge_inst_n_3),
+        .\sample_sreg_reg[7]_0 ({neo_data_out,dinb0}));
 endmodule
 `ifndef GLBL
 `define GLBL

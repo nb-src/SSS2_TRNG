@@ -85,9 +85,10 @@ output wire rstb_busy;
 output wire bram_full;
 
   top #(
-    .NUM_CELLS(3),
-    .NUM_INV_START(5),
-    .SIM_MODE(1'B0)
+    .NUM_CELLS(8),
+    .NUM_INV_START(11),
+    .SIM_MODE(1'B0),
+    .NUM_RAW_BITS(16)
   ) inst (
     .clk(clk),
     .reset_n(reset_n),

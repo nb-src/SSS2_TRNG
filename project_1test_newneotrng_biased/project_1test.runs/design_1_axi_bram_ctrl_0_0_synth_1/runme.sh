@@ -20,7 +20,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='/home/nick/uni/SSS/project_1test/project_1test.runs/design_1_axi_bram_ctrl_0_0_synth_1'
+HD_PWD='/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.runs/design_1_axi_bram_ctrl_0_0_synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

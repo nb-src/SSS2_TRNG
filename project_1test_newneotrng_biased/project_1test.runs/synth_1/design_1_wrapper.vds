@@ -2,13 +2,13 @@
 # Vivado v2022.2 (64-bit)
 # SW Build 3671981 on Fri Oct 14 04:59:54 MDT 2022
 # IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
-# Start of session at: Tue Nov 24 22:35:27 2026
-# Process ID: 198525
+# Start of session at: Sat Dec  5 12:11:42 2026
+# Process ID: 1807520
 # Current directory: /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1
 # Command line: vivado -log design_1_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_wrapper.tcl
 # Log file: /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/design_1_wrapper.vds
 # Journal file: /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/vivado.jou
-# Running On: Victor, OS: Linux, CPU Frequency: 3267.543 MHz, CPU Physical cores: 12, Host memory: 16057 MB
+# Running On: Victor, OS: Linux, CPU Frequency: 4092.195 MHz, CPU Physical cores: 12, Host memory: 16057 MB
 #-----------------------------------------------------------
 source design_1_wrapper.tcl -notrace
 INFO: [IP_Flow 19-234] Refreshing IP repositories
@@ -26,67 +26,71 @@ INFO: [Designutils 20-5440] No compile time benefit to using incremental synthes
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 198635
+INFO: [Synth 8-7075] Helper process launched with PID 1807957
 INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [/opt/vivado/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2010.309 ; gain = 364.734 ; free physical = 218 ; free virtual = 40409
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1412.582; parent = 1208.185; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 2983.715; parent = 2014.281; children = 969.434
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 2010.953 ; gain = 363.766 ; free physical = 305 ; free virtual = 36205
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1307.164; parent = 1138.387; children = 168.777
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 2986.039; parent = 2016.895; children = 969.145
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'design_1_wrapper' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:12]
 INFO: [Synth 8-6157] synthesizing module 'design_1' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:12]
-INFO: [Synth 8-6157] synthesizing module 'design_1_axi_bram_ctrl_0_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-198525-Victor/realtime/design_1_axi_bram_ctrl_0_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_bram_ctrl_0_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-198525-Victor/realtime/design_1_axi_bram_ctrl_0_0_stub.v:5]
-WARNING: [Synth 8-7071] port 'bram_rst_a' of module 'design_1_axi_bram_ctrl_0_0' is unconnected for instance 'axi_bram_ctrl_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:175]
-WARNING: [Synth 8-7071] port 'bram_clk_a' of module 'design_1_axi_bram_ctrl_0_0' is unconnected for instance 'axi_bram_ctrl_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:175]
-WARNING: [Synth 8-7023] instance 'axi_bram_ctrl_0' of module 'design_1_axi_bram_ctrl_0_0' has 40 connections declared, but only 38 given [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:175]
-INFO: [Synth 8-6157] synthesizing module 'design_1_axi_gpio_0_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-198525-Victor/realtime/design_1_axi_gpio_0_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_gpio_0_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-198525-Victor/realtime/design_1_axi_gpio_0_0_stub.v:5]
-INFO: [Synth 8-6157] synthesizing module 'design_1_axi_smc_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-198525-Victor/realtime/design_1_axi_smc_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_smc_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-198525-Victor/realtime/design_1_axi_smc_0_stub.v:5]
-WARNING: [Synth 8-7071] port 'M00_AXI_awqos' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:236]
-WARNING: [Synth 8-7071] port 'M00_AXI_arqos' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:236]
-WARNING: [Synth 8-7071] port 'M01_AXI_awprot' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:236]
-WARNING: [Synth 8-7071] port 'M01_AXI_arprot' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:236]
-WARNING: [Synth 8-7023] instance 'axi_smc' of module 'design_1_axi_smc_0' has 92 connections declared, but only 88 given [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:236]
-INFO: [Synth 8-6157] synthesizing module 'design_1_processing_system7_0_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-198525-Victor/realtime/design_1_processing_system7_0_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_processing_system7_0_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-198525-Victor/realtime/design_1_processing_system7_0_0_stub.v:5]
-WARNING: [Synth 8-7071] port 'USB0_PORT_INDCTL' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:325]
-WARNING: [Synth 8-7071] port 'USB0_VBUS_PWRSELECT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:325]
-WARNING: [Synth 8-7023] instance 'processing_system7_0' of module 'design_1_processing_system7_0_0' has 65 connections declared, but only 63 given [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:325]
-INFO: [Synth 8-6157] synthesizing module 'design_1_rst_ps7_0_100M_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-198525-Victor/realtime/design_1_rst_ps7_0_100M_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_rst_ps7_0_100M_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-198525-Victor/realtime/design_1_rst_ps7_0_100M_0_stub.v:5]
-WARNING: [Synth 8-7071] port 'mb_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:389]
-WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:389]
-WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:389]
-WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:389]
-WARNING: [Synth 8-7023] instance 'rst_ps7_0_100M' of module 'design_1_rst_ps7_0_100M_0' has 10 connections declared, but only 6 given [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:389]
-INFO: [Synth 8-6157] synthesizing module 'design_1_top_0_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-198525-Victor/realtime/design_1_top_0_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_top_0_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-198525-Victor/realtime/design_1_top_0_0_stub.v:5]
-WARNING: [Synth 8-7071] port 'rsta_busy' of module 'design_1_top_0_0' is unconnected for instance 'top_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:396]
-WARNING: [Synth 8-7071] port 'rstb_busy' of module 'design_1_top_0_0' is unconnected for instance 'top_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:396]
-WARNING: [Synth 8-7023] instance 'top_0' of module 'design_1_top_0_0' has 10 connections declared, but only 8 given [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:396]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_bram_ctrl_0_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-1807520-Victor/realtime/design_1_axi_bram_ctrl_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_bram_ctrl_0_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-1807520-Victor/realtime/design_1_axi_bram_ctrl_0_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'bram_rst_a' of module 'design_1_axi_bram_ctrl_0_0' is unconnected for instance 'axi_bram_ctrl_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:193]
+WARNING: [Synth 8-7071] port 'bram_clk_a' of module 'design_1_axi_bram_ctrl_0_0' is unconnected for instance 'axi_bram_ctrl_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:193]
+WARNING: [Synth 8-7023] instance 'axi_bram_ctrl_0' of module 'design_1_axi_bram_ctrl_0_0' has 40 connections declared, but only 38 given [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:193]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_gpio_0_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-1807520-Victor/realtime/design_1_axi_gpio_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_gpio_0_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-1807520-Victor/realtime/design_1_axi_gpio_0_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_gpio_1_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-1807520-Victor/realtime/design_1_axi_gpio_1_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_gpio_1_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-1807520-Victor/realtime/design_1_axi_gpio_1_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_smc_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-1807520-Victor/realtime/design_1_axi_smc_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_smc_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-1807520-Victor/realtime/design_1_axi_smc_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'M00_AXI_awqos' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:275]
+WARNING: [Synth 8-7071] port 'M00_AXI_arqos' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:275]
+WARNING: [Synth 8-7071] port 'M01_AXI_awprot' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:275]
+WARNING: [Synth 8-7071] port 'M01_AXI_arprot' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:275]
+WARNING: [Synth 8-7071] port 'M02_AXI_awprot' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:275]
+WARNING: [Synth 8-7071] port 'M02_AXI_arprot' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:275]
+WARNING: [Synth 8-7023] instance 'axi_smc' of module 'design_1_axi_smc_0' has 111 connections declared, but only 105 given [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:275]
+INFO: [Synth 8-6157] synthesizing module 'design_1_processing_system7_0_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-1807520-Victor/realtime/design_1_processing_system7_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_processing_system7_0_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-1807520-Victor/realtime/design_1_processing_system7_0_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'USB0_PORT_INDCTL' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:381]
+WARNING: [Synth 8-7071] port 'USB0_VBUS_PWRSELECT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:381]
+WARNING: [Synth 8-7023] instance 'processing_system7_0' of module 'design_1_processing_system7_0_0' has 65 connections declared, but only 63 given [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:381]
+INFO: [Synth 8-6157] synthesizing module 'design_1_rst_ps7_0_100M_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-1807520-Victor/realtime/design_1_rst_ps7_0_100M_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_rst_ps7_0_100M_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-1807520-Victor/realtime/design_1_rst_ps7_0_100M_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:445]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:445]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:445]
+WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:445]
+WARNING: [Synth 8-7023] instance 'rst_ps7_0_100M' of module 'design_1_rst_ps7_0_100M_0' has 10 connections declared, but only 6 given [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:445]
+INFO: [Synth 8-6157] synthesizing module 'design_1_top_0_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-1807520-Victor/realtime/design_1_top_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_top_0_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/.Xil/Vivado-1807520-Victor/realtime/design_1_top_0_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'rsta_busy' of module 'design_1_top_0_0' is unconnected for instance 'top_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:452]
+WARNING: [Synth 8-7071] port 'rstb_busy' of module 'design_1_top_0_0' is unconnected for instance 'top_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:452]
+WARNING: [Synth 8-7023] instance 'top_0' of module 'design_1_top_0_0' has 11 connections declared, but only 9 given [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:452]
 INFO: [Synth 8-6155] done synthesizing module 'design_1' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/synth/design_1.v:12]
 INFO: [Synth 8-6155] done synthesizing module 'design_1_wrapper' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:12]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2083.246 ; gain = 437.672 ; free physical = 332 ; free virtual = 40511
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1412.582; parent = 1208.185; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3052.684; parent = 2083.250; children = 969.434
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2084.859 ; gain = 437.672 ; free physical = 378 ; free virtual = 36376
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1307.164; parent = 1138.387; children = 168.777
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3054.008; parent = 2084.863; children = 969.145
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2101.059 ; gain = 455.484 ; free physical = 332 ; free virtual = 40511
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1412.582; parent = 1208.185; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3070.496; parent = 2101.062; children = 969.434
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2099.703 ; gain = 452.516 ; free physical = 338 ; free virtual = 36375
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1307.164; parent = 1138.387; children = 168.777
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3068.852; parent = 2099.707; children = 969.145
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2101.059 ; gain = 455.484 ; free physical = 332 ; free virtual = 40511
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1412.582; parent = 1208.185; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3070.496; parent = 2101.062; children = 969.434
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2099.703 ; gain = 452.516 ; free physical = 325 ; free virtual = 36375
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1307.164; parent = 1138.387; children = 168.777
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3068.852; parent = 2099.707; children = 969.145
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2101.059 ; gain = 0.000 ; free physical = 332 ; free virtual = 40511
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2099.703 ; gain = 0.000 ; free physical = 301 ; free virtual = 36375
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
@@ -101,33 +105,35 @@ Parsing XDC File [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/p
 Finished Parsing XDC File [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/ip/design_1_rst_ps7_0_100M_0/design_1_rst_ps7_0_100M_0/design_1_rst_ps7_0_100M_0_in_context.xdc] for cell 'design_1_i/rst_ps7_0_100M'
 Parsing XDC File [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/ip/design_1_axi_gpio_0_0/design_1_axi_gpio_0_0/design_1_axi_gpio_0_0_in_context.xdc] for cell 'design_1_i/axi_gpio_0'
 Finished Parsing XDC File [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/ip/design_1_axi_gpio_0_0/design_1_axi_gpio_0_0/design_1_axi_gpio_0_0_in_context.xdc] for cell 'design_1_i/axi_gpio_0'
+Parsing XDC File [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/ip/design_1_axi_gpio_1_0/design_1_axi_gpio_1_0/design_1_axi_gpio_1_0_in_context.xdc] for cell 'design_1_i/axi_gpio_1'
+Finished Parsing XDC File [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/ip/design_1_axi_gpio_1_0/design_1_axi_gpio_1_0/design_1_axi_gpio_1_0_in_context.xdc] for cell 'design_1_i/axi_gpio_1'
 Parsing XDC File [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/ip/design_1_top_0_0/design_1_top_0_0/design_1_top_0_0_in_context.xdc] for cell 'design_1_i/top_0'
 Finished Parsing XDC File [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/ip/design_1_top_0_0/design_1_top_0_0/design_1_top_0_0_in_context.xdc] for cell 'design_1_i/top_0'
 Parsing XDC File [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/dont_touch.xdc]
 Finished Parsing XDC File [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2149.984 ; gain = 0.000 ; free physical = 269 ; free virtual = 40448
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2148.629 ; gain = 0.000 ; free physical = 395 ; free virtual = 36703
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2149.984 ; gain = 0.000 ; free physical = 269 ; free virtual = 40448
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2148.629 ; gain = 0.000 ; free physical = 395 ; free virtual = 36703
 INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [/opt/vivado/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2149.984 ; gain = 504.410 ; free physical = 357 ; free virtual = 40535
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1415.516; parent = 1211.149; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3087.406; parent = 2117.973; children = 969.434
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2148.629 ; gain = 501.441 ; free physical = 256 ; free virtual = 36469
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1307.164; parent = 1138.387; children = 168.777
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3085.762; parent = 2116.617; children = 969.145
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7z020clg400-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2149.984 ; gain = 504.410 ; free physical = 357 ; free virtual = 40535
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1415.516; parent = 1211.149; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3087.406; parent = 2117.973; children = 969.434
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2148.629 ; gain = 501.441 ; free physical = 256 ; free virtual = 36469
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1307.164; parent = 1138.387; children = 168.777
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3085.762; parent = 2116.617; children = 969.145
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
@@ -398,16 +404,17 @@ Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_bram_ctrl_0. (cons
 Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_smc. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/rst_ps7_0_100M. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_gpio_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_gpio_1. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/top_0. (constraint file  auto generated constraint).
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2149.984 ; gain = 504.410 ; free physical = 354 ; free virtual = 40533
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1415.516; parent = 1211.149; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3087.406; parent = 2117.973; children = 969.434
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2148.629 ; gain = 501.441 ; free physical = 230 ; free virtual = 36443
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1307.164; parent = 1138.387; children = 168.777
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3085.762; parent = 2116.617; children = 969.145
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2149.984 ; gain = 504.410 ; free physical = 350 ; free virtual = 40530
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1415.516; parent = 1211.149; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3087.406; parent = 2117.973; children = 969.434
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2148.629 ; gain = 501.441 ; free physical = 221 ; free virtual = 36435
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1307.164; parent = 1138.387; children = 168.777
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3085.762; parent = 2116.617; children = 969.145
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -430,33 +437,33 @@ Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2149.984 ; gain = 504.410 ; free physical = 340 ; free virtual = 40523
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1415.516; parent = 1211.149; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3087.406; parent = 2117.973; children = 969.434
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2148.629 ; gain = 501.441 ; free physical = 209 ; free virtual = 36431
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1307.164; parent = 1138.387; children = 168.777
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3085.762; parent = 2116.617; children = 969.145
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 2149.984 ; gain = 504.410 ; free physical = 214 ; free virtual = 40398
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1497.012; parent = 1292.677; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3087.406; parent = 2117.973; children = 969.434
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2148.629 ; gain = 501.441 ; free physical = 2187 ; free virtual = 38408
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1437.041; parent = 1253.812; children = 183.229
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3085.762; parent = 2116.617; children = 969.145
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 2149.984 ; gain = 504.410 ; free physical = 214 ; free virtual = 40398
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1497.219; parent = 1292.884; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3087.406; parent = 2117.973; children = 969.434
+Finished Timing Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 2148.629 ; gain = 501.441 ; free physical = 2187 ; free virtual = 38408
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1437.236; parent = 1254.008; children = 183.229
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3085.762; parent = 2116.617; children = 969.145
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 2149.984 ; gain = 504.410 ; free physical = 198 ; free virtual = 40382
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1497.883; parent = 1293.548; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3087.406; parent = 2117.973; children = 969.434
+Finished Technology Mapping : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 2148.629 ; gain = 501.441 ; free physical = 2187 ; free virtual = 38408
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1437.932; parent = 1254.703; children = 183.229
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3085.762; parent = 2116.617; children = 969.145
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -474,49 +481,49 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 2149.984 ; gain = 504.410 ; free physical = 203 ; free virtual = 40386
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1498.050; parent = 1293.715; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3087.406; parent = 2117.973; children = 969.434
+Finished IO Insertion : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 2148.629 ; gain = 501.441 ; free physical = 2282 ; free virtual = 38474
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1437.932; parent = 1254.703; children = 183.229
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3085.762; parent = 2116.617; children = 969.145
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 2149.984 ; gain = 504.410 ; free physical = 203 ; free virtual = 40386
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1498.050; parent = 1293.715; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3087.406; parent = 2117.973; children = 969.434
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 2148.629 ; gain = 501.441 ; free physical = 2278 ; free virtual = 38470
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1437.932; parent = 1254.703; children = 183.229
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3085.762; parent = 2116.617; children = 969.145
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 2149.984 ; gain = 504.410 ; free physical = 203 ; free virtual = 40386
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1498.081; parent = 1293.746; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3087.406; parent = 2117.973; children = 969.434
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 2148.629 ; gain = 501.441 ; free physical = 2273 ; free virtual = 38466
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1437.932; parent = 1254.703; children = 183.229
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3085.762; parent = 2116.617; children = 969.145
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 2149.984 ; gain = 504.410 ; free physical = 203 ; free virtual = 40387
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1498.171; parent = 1293.836; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3087.406; parent = 2117.973; children = 969.434
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 2148.629 ; gain = 501.441 ; free physical = 2267 ; free virtual = 38463
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1437.932; parent = 1254.703; children = 183.229
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3085.762; parent = 2116.617; children = 969.145
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 2149.984 ; gain = 504.410 ; free physical = 203 ; free virtual = 40387
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1498.194; parent = 1293.859; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3087.406; parent = 2117.973; children = 969.434
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 2148.629 ; gain = 501.441 ; free physical = 2266 ; free virtual = 38465
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1437.932; parent = 1254.703; children = 183.229
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3085.762; parent = 2116.617; children = 969.145
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 2149.984 ; gain = 504.410 ; free physical = 203 ; free virtual = 40387
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1498.210; parent = 1293.875; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3087.406; parent = 2117.973; children = 969.434
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 2148.629 ; gain = 501.441 ; free physical = 2264 ; free virtual = 38464
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1437.932; parent = 1254.703; children = 183.229
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3085.762; parent = 2116.617; children = 969.145
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -528,10 +535,11 @@ Report BlackBoxes:
 +------+--------------------------------+----------+
 |1     |design_1_axi_bram_ctrl_0_0      |         1|
 |2     |design_1_axi_gpio_0_0           |         1|
-|3     |design_1_axi_smc_0              |         1|
-|4     |design_1_processing_system7_0_0 |         1|
-|5     |design_1_rst_ps7_0_100M_0       |         1|
-|6     |design_1_top_0_0                |         1|
+|3     |design_1_axi_gpio_1_0           |         1|
+|4     |design_1_axi_smc_0              |         1|
+|5     |design_1_processing_system7_0_0 |         1|
+|6     |design_1_rst_ps7_0_100M_0       |         1|
+|7     |design_1_top_0_0                |         1|
 +------+--------------------------------+----------+
 
 Report Cell Usage: 
@@ -540,32 +548,33 @@ Report Cell Usage:
 +------+------------------------------+------+
 |1     |design_1_axi_bram_ctrl_0      |     1|
 |2     |design_1_axi_gpio_0           |     1|
-|3     |design_1_axi_smc              |     1|
-|4     |design_1_processing_system7_0 |     1|
-|5     |design_1_rst_ps7_0_100M       |     1|
-|6     |design_1_top_0                |     1|
+|3     |design_1_axi_gpio_1           |     1|
+|4     |design_1_axi_smc              |     1|
+|5     |design_1_processing_system7_0 |     1|
+|6     |design_1_rst_ps7_0_100M       |     1|
+|7     |design_1_top_0                |     1|
 +------+------------------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 2149.984 ; gain = 504.410 ; free physical = 203 ; free virtual = 40387
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1498.214; parent = 1293.879; children = 204.397
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3087.406; parent = 2117.973; children = 969.434
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 2148.629 ; gain = 501.441 ; free physical = 2262 ; free virtual = 38462
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1437.932; parent = 1254.703; children = 183.229
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3085.762; parent = 2116.617; children = 969.145
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 2149.984 ; gain = 455.484 ; free physical = 250 ; free virtual = 40433
-Synthesis Optimization Complete : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 2149.984 ; gain = 504.410 ; free physical = 250 ; free virtual = 40433
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 2148.629 ; gain = 452.516 ; free physical = 2251 ; free virtual = 38451
+Synthesis Optimization Complete : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2148.629 ; gain = 501.441 ; free physical = 2245 ; free virtual = 38446
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2149.984 ; gain = 0.000 ; free physical = 258 ; free virtual = 40442
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2148.629 ; gain = 0.000 ; free physical = 2250 ; free virtual = 38451
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2149.984 ; gain = 0.000 ; free physical = 290 ; free virtual = 40473
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2148.629 ; gain = 0.000 ; free physical = 2292 ; free virtual = 38492
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Synth Design complete, checksum: 56492dc7
+Synth Design complete, checksum: 9f3feef6
 INFO: [Common 17-83] Releasing license: Synthesis
-39 Infos, 20 Warnings, 0 Critical Warnings and 0 Errors encountered.
+41 Infos, 22 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 2149.984 ; gain = 769.773 ; free physical = 455 ; free virtual = 40639
+synth_design: Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2148.629 ; gain = 700.020 ; free physical = 2447 ; free virtual = 38648
 INFO: [Common 17-1381] The checkpoint '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/synth_1/design_1_wrapper.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file design_1_wrapper_utilization_synth.rpt -pb design_1_wrapper_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Tue Nov 24 22:36:03 2026...
+INFO: [Common 17-206] Exiting Vivado at Sat Dec  5 12:12:11 2026...

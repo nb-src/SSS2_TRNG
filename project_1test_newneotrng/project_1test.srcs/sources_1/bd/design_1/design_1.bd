@@ -2097,6 +2097,17 @@
         "xci_name": "design_1_top_0_0",
         "xci_path": "ip/design_1_top_0_0/design_1_top_0_0.xci",
         "inst_hier_path": "top_0",
+        "parameters": {
+          "NUM_CELLS": {
+            "value": "8"
+          },
+          "NUM_INV_START": {
+            "value": "11"
+          },
+          "NUM_RAW_BITS": {
+            "value": "16"
+          }
+        },
         "reference_info": {
           "ref_type": "hdl",
           "ref_name": "top",

@@ -1,10 +1,10 @@
 -- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2022.2 (lin64) Build 3671981 Fri Oct 14 04:59:54 MDT 2022
--- Date        : Fri Nov 29 13:05:47 2024
--- Host        : AbishPC running 64-bit Ubuntu 22.04.4 LTS
+-- Date        : Sat Nov 28 12:31:29 2026
+-- Host        : Victor running 64-bit unknown
 -- Command     : write_vhdl -force -mode synth_stub
---               /home/abish/project_2/project_1test/project_1test.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0_stub.vhdl
+--               /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0_stub.vhdl
 -- Design      : blk_mem_gen_0
 -- Purpose     : Stub declaration of top-level module interface
 -- Device      : xc7z020clg400-1
