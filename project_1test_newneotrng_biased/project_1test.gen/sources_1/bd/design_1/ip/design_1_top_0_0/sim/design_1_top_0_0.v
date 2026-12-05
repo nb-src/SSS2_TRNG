@@ -86,9 +86,9 @@ output wire bram_full;
 
   top #(
     .NUM_CELLS(1),
-    .NUM_INV_START(11),
+    .NUM_INV_START(33),
     .SIM_MODE(1'B0),
-    .NUM_RAW_BITS(16)
+    .NUM_RAW_BITS(8)
   ) inst (
     .clk(clk),
     .reset_n(reset_n),

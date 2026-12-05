@@ -52,7 +52,7 @@
 
 (* X_CORE_INFO = "top,Vivado 2022.2" *)
 (* CHECK_LICENSE_TYPE = "design_1_top_0_0,top,{}" *)
-(* CORE_GENERATION_INFO = "design_1_top_0_0,top,{x_ipProduct=Vivado 2022.2,x_ipVendor=xilinx.com,x_ipLibrary=module_ref,x_ipName=top,x_ipVersion=1.0,x_ipCoreRevision=1,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,NUM_CELLS=8,NUM_INV_START=11,SIM_MODE=0,NUM_RAW_BITS=16}" *)
+(* CORE_GENERATION_INFO = "design_1_top_0_0,top,{x_ipProduct=Vivado 2022.2,x_ipVendor=xilinx.com,x_ipLibrary=module_ref,x_ipName=top,x_ipVersion=1.0,x_ipCoreRevision=1,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,NUM_CELLS=8,NUM_INV_START=33,SIM_MODE=0,NUM_RAW_BITS=8}" *)
 (* IP_DEFINITION_SOURCE = "module_ref" *)
 (* DowngradeIPIdentifiedWarnings = "yes" *)
 module design_1_top_0_0 (
@@ -87,9 +87,9 @@ output wire bram_full;
 
   top #(
     .NUM_CELLS(8),
-    .NUM_INV_START(11),
+    .NUM_INV_START(33),
     .SIM_MODE(1'B0),
-    .NUM_RAW_BITS(16)
+    .NUM_RAW_BITS(8)
   ) inst (
     .clk(clk),
     .reset_n(reset_n),

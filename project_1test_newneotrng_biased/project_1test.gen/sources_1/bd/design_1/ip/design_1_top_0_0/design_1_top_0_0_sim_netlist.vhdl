@@ -1,7 +1,7 @@
 -- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2022.2 (lin64) Build 3671981 Fri Oct 14 04:59:54 MDT 2022
--- Date        : Sat Dec  5 12:11:30 2026
+-- Date        : Sat Dec  5 12:21:06 2026
 -- Host        : Victor running 64-bit unknown
 -- Command     : write_vhdl -force -mode funcsim
 --               /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/ip/design_1_top_0_0/design_1_top_0_0_sim_netlist.vhdl
@@ -980,19 +980,41 @@ architecture STRUCTURE of design_1_top_0_0_neoTRNG_cell is
   signal inv_out_0 : STD_LOGIC;
   signal inv_out_1 : STD_LOGIC;
   signal inv_out_10 : STD_LOGIC;
+  signal inv_out_11 : STD_LOGIC;
+  signal inv_out_12 : STD_LOGIC;
+  signal inv_out_13 : STD_LOGIC;
+  signal inv_out_14 : STD_LOGIC;
+  signal inv_out_15 : STD_LOGIC;
+  signal inv_out_16 : STD_LOGIC;
+  signal inv_out_17 : STD_LOGIC;
+  signal inv_out_18 : STD_LOGIC;
+  signal inv_out_19 : STD_LOGIC;
   signal inv_out_2 : STD_LOGIC;
+  signal inv_out_20 : STD_LOGIC;
+  signal inv_out_21 : STD_LOGIC;
+  signal inv_out_22 : STD_LOGIC;
+  signal inv_out_23 : STD_LOGIC;
+  signal inv_out_24 : STD_LOGIC;
+  signal inv_out_25 : STD_LOGIC;
+  signal inv_out_26 : STD_LOGIC;
+  signal inv_out_27 : STD_LOGIC;
+  signal inv_out_28 : STD_LOGIC;
+  signal inv_out_29 : STD_LOGIC;
   signal inv_out_3 : STD_LOGIC;
+  signal inv_out_30 : STD_LOGIC;
+  signal inv_out_31 : STD_LOGIC;
+  signal inv_out_32 : STD_LOGIC;
   signal inv_out_4 : STD_LOGIC;
   signal inv_out_5 : STD_LOGIC;
   signal inv_out_6 : STD_LOGIC;
   signal inv_out_7 : STD_LOGIC;
   signal inv_out_8 : STD_LOGIC;
   signal inv_out_9 : STD_LOGIC;
-  signal latch : STD_LOGIC_VECTOR ( 10 downto 0 );
+  signal latch : STD_LOGIC_VECTOR ( 32 downto 0 );
   signal \ring_osc_gen[0].latch_reg[0]_i_2_n_0\ : STD_LOGIC;
   signal rnd_o : STD_LOGIC;
-  signal sreg : STD_LOGIC_VECTOR ( 9 downto 0 );
-  signal \sreg_reg_n_0_[10]\ : STD_LOGIC;
+  signal sreg : STD_LOGIC_VECTOR ( 31 downto 0 );
+  signal \sreg_reg_n_0_[32]\ : STD_LOGIC;
   signal \sync_reg_n_0_[0]\ : STD_LOGIC;
   attribute XILINX_LEGACY_PRIM : string;
   attribute XILINX_LEGACY_PRIM of \ring_osc_gen[0].latch_reg[0]\ : label is "LDC";
@@ -1000,10 +1022,54 @@ architecture STRUCTURE of design_1_top_0_0_neoTRNG_cell is
   attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[0].latch_reg[0]\ : label is "VCC:GE";
   attribute XILINX_LEGACY_PRIM of \ring_osc_gen[10].latch_reg[10]\ : label is "LDC";
   attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[10].latch_reg[10]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[11].latch_reg[11]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[11].latch_reg[11]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[12].latch_reg[12]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[12].latch_reg[12]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[13].latch_reg[13]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[13].latch_reg[13]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[14].latch_reg[14]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[14].latch_reg[14]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[15].latch_reg[15]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[15].latch_reg[15]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[16].latch_reg[16]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[16].latch_reg[16]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[17].latch_reg[17]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[17].latch_reg[17]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[18].latch_reg[18]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[18].latch_reg[18]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[19].latch_reg[19]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[19].latch_reg[19]\ : label is "VCC:GE";
   attribute XILINX_LEGACY_PRIM of \ring_osc_gen[1].latch_reg[1]\ : label is "LDC";
   attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[1].latch_reg[1]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[20].latch_reg[20]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[20].latch_reg[20]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[21].latch_reg[21]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[21].latch_reg[21]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[22].latch_reg[22]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[22].latch_reg[22]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[23].latch_reg[23]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[23].latch_reg[23]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[24].latch_reg[24]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[24].latch_reg[24]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[25].latch_reg[25]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[25].latch_reg[25]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[26].latch_reg[26]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[26].latch_reg[26]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[27].latch_reg[27]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[27].latch_reg[27]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[28].latch_reg[28]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[28].latch_reg[28]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[29].latch_reg[29]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[29].latch_reg[29]\ : label is "VCC:GE";
   attribute XILINX_LEGACY_PRIM of \ring_osc_gen[2].latch_reg[2]\ : label is "LDC";
   attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[2].latch_reg[2]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[30].latch_reg[30]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[30].latch_reg[30]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[31].latch_reg[31]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[31].latch_reg[31]\ : label is "VCC:GE";
+  attribute XILINX_LEGACY_PRIM of \ring_osc_gen[32].latch_reg[32]\ : label is "LDC";
+  attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[32].latch_reg[32]\ : label is "VCC:GE";
   attribute XILINX_LEGACY_PRIM of \ring_osc_gen[3].latch_reg[3]\ : label is "LDC";
   attribute XILINX_TRANSFORM_PINMAP of \ring_osc_gen[3].latch_reg[3]\ : label is "VCC:GE";
   attribute XILINX_LEGACY_PRIM of \ring_osc_gen[4].latch_reg[4]\ : label is "LDC";
@@ -1038,7 +1104,7 @@ begin
       INIT => X"1"
     )
         port map (
-      I0 => latch(10),
+      I0 => latch(32),
       O => inv_out_0
     );
 \ring_osc_gen[0].latch_reg[0]_i_2\: unisim.vcomponents.LUT1
@@ -1056,7 +1122,7 @@ begin
         port map (
       CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
       D => inv_out_10,
-      G => \sreg_reg_n_0_[10]\,
+      G => sreg(10),
       GE => '1',
       Q => latch(10)
     );
@@ -1067,6 +1133,177 @@ begin
         port map (
       I0 => latch(9),
       O => inv_out_10
+    );
+\ring_osc_gen[11].latch_reg[11]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_11,
+      G => sreg(11),
+      GE => '1',
+      Q => latch(11)
+    );
+\ring_osc_gen[11].latch_reg[11]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(10),
+      O => inv_out_11
+    );
+\ring_osc_gen[12].latch_reg[12]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_12,
+      G => sreg(12),
+      GE => '1',
+      Q => latch(12)
+    );
+\ring_osc_gen[12].latch_reg[12]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(11),
+      O => inv_out_12
+    );
+\ring_osc_gen[13].latch_reg[13]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_13,
+      G => sreg(13),
+      GE => '1',
+      Q => latch(13)
+    );
+\ring_osc_gen[13].latch_reg[13]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(12),
+      O => inv_out_13
+    );
+\ring_osc_gen[14].latch_reg[14]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_14,
+      G => sreg(14),
+      GE => '1',
+      Q => latch(14)
+    );
+\ring_osc_gen[14].latch_reg[14]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(13),
+      O => inv_out_14
+    );
+\ring_osc_gen[15].latch_reg[15]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_15,
+      G => sreg(15),
+      GE => '1',
+      Q => latch(15)
+    );
+\ring_osc_gen[15].latch_reg[15]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(14),
+      O => inv_out_15
+    );
+\ring_osc_gen[16].latch_reg[16]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_16,
+      G => sreg(16),
+      GE => '1',
+      Q => latch(16)
+    );
+\ring_osc_gen[16].latch_reg[16]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(15),
+      O => inv_out_16
+    );
+\ring_osc_gen[17].latch_reg[17]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_17,
+      G => sreg(17),
+      GE => '1',
+      Q => latch(17)
+    );
+\ring_osc_gen[17].latch_reg[17]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(16),
+      O => inv_out_17
+    );
+\ring_osc_gen[18].latch_reg[18]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_18,
+      G => sreg(18),
+      GE => '1',
+      Q => latch(18)
+    );
+\ring_osc_gen[18].latch_reg[18]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(17),
+      O => inv_out_18
+    );
+\ring_osc_gen[19].latch_reg[19]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_19,
+      G => sreg(19),
+      GE => '1',
+      Q => latch(19)
+    );
+\ring_osc_gen[19].latch_reg[19]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(18),
+      O => inv_out_19
     );
 \ring_osc_gen[1].latch_reg[1]\: unisim.vcomponents.LDCE
     generic map(
@@ -1087,6 +1324,196 @@ begin
       I0 => latch(0),
       O => inv_out_1
     );
+\ring_osc_gen[20].latch_reg[20]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_20,
+      G => sreg(20),
+      GE => '1',
+      Q => latch(20)
+    );
+\ring_osc_gen[20].latch_reg[20]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(19),
+      O => inv_out_20
+    );
+\ring_osc_gen[21].latch_reg[21]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_21,
+      G => sreg(21),
+      GE => '1',
+      Q => latch(21)
+    );
+\ring_osc_gen[21].latch_reg[21]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(20),
+      O => inv_out_21
+    );
+\ring_osc_gen[22].latch_reg[22]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_22,
+      G => sreg(22),
+      GE => '1',
+      Q => latch(22)
+    );
+\ring_osc_gen[22].latch_reg[22]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(21),
+      O => inv_out_22
+    );
+\ring_osc_gen[23].latch_reg[23]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_23,
+      G => sreg(23),
+      GE => '1',
+      Q => latch(23)
+    );
+\ring_osc_gen[23].latch_reg[23]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(22),
+      O => inv_out_23
+    );
+\ring_osc_gen[24].latch_reg[24]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_24,
+      G => sreg(24),
+      GE => '1',
+      Q => latch(24)
+    );
+\ring_osc_gen[24].latch_reg[24]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(23),
+      O => inv_out_24
+    );
+\ring_osc_gen[25].latch_reg[25]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_25,
+      G => sreg(25),
+      GE => '1',
+      Q => latch(25)
+    );
+\ring_osc_gen[25].latch_reg[25]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(24),
+      O => inv_out_25
+    );
+\ring_osc_gen[26].latch_reg[26]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_26,
+      G => sreg(26),
+      GE => '1',
+      Q => latch(26)
+    );
+\ring_osc_gen[26].latch_reg[26]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(25),
+      O => inv_out_26
+    );
+\ring_osc_gen[27].latch_reg[27]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_27,
+      G => sreg(27),
+      GE => '1',
+      Q => latch(27)
+    );
+\ring_osc_gen[27].latch_reg[27]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(26),
+      O => inv_out_27
+    );
+\ring_osc_gen[28].latch_reg[28]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_28,
+      G => sreg(28),
+      GE => '1',
+      Q => latch(28)
+    );
+\ring_osc_gen[28].latch_reg[28]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(27),
+      O => inv_out_28
+    );
+\ring_osc_gen[29].latch_reg[29]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_29,
+      G => sreg(29),
+      GE => '1',
+      Q => latch(29)
+    );
+\ring_osc_gen[29].latch_reg[29]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(28),
+      O => inv_out_29
+    );
 \ring_osc_gen[2].latch_reg[2]\: unisim.vcomponents.LDCE
     generic map(
       INIT => '0'
@@ -1105,6 +1532,63 @@ begin
         port map (
       I0 => latch(1),
       O => inv_out_2
+    );
+\ring_osc_gen[30].latch_reg[30]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_30,
+      G => sreg(30),
+      GE => '1',
+      Q => latch(30)
+    );
+\ring_osc_gen[30].latch_reg[30]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(29),
+      O => inv_out_30
+    );
+\ring_osc_gen[31].latch_reg[31]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_31,
+      G => sreg(31),
+      GE => '1',
+      Q => latch(31)
+    );
+\ring_osc_gen[31].latch_reg[31]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(30),
+      O => inv_out_31
+    );
+\ring_osc_gen[32].latch_reg[32]\: unisim.vcomponents.LDCE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      CLR => \ring_osc_gen[0].latch_reg[0]_i_2_n_0\,
+      D => inv_out_32,
+      G => \sreg_reg_n_0_[32]\,
+      GE => '1',
+      Q => latch(32)
+    );
+\ring_osc_gen[32].latch_reg[32]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => latch(31),
+      O => inv_out_32
     );
 \ring_osc_gen[3].latch_reg[3]\: unisim.vcomponents.LDCE
     generic map(
@@ -1288,7 +1772,79 @@ begin
       CE => '1',
       CLR => rstb,
       D => sreg(9),
-      Q => \sreg_reg_n_0_[10]\
+      Q => sreg(10)
+    );
+\sreg_reg[11]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(10),
+      Q => sreg(11)
+    );
+\sreg_reg[12]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(11),
+      Q => sreg(12)
+    );
+\sreg_reg[13]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(12),
+      Q => sreg(13)
+    );
+\sreg_reg[14]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(13),
+      Q => sreg(14)
+    );
+\sreg_reg[15]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(14),
+      Q => sreg(15)
+    );
+\sreg_reg[16]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(15),
+      Q => sreg(16)
+    );
+\sreg_reg[17]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(16),
+      Q => sreg(17)
+    );
+\sreg_reg[18]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(17),
+      Q => sreg(18)
+    );
+\sreg_reg[19]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(18),
+      Q => sreg(19)
     );
 \sreg_reg[1]\: unisim.vcomponents.FDCE
      port map (
@@ -1298,6 +1854,86 @@ begin
       D => sreg(0),
       Q => sreg(1)
     );
+\sreg_reg[20]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(19),
+      Q => sreg(20)
+    );
+\sreg_reg[21]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(20),
+      Q => sreg(21)
+    );
+\sreg_reg[22]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(21),
+      Q => sreg(22)
+    );
+\sreg_reg[23]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(22),
+      Q => sreg(23)
+    );
+\sreg_reg[24]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(23),
+      Q => sreg(24)
+    );
+\sreg_reg[25]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(24),
+      Q => sreg(25)
+    );
+\sreg_reg[26]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(25),
+      Q => sreg(26)
+    );
+\sreg_reg[27]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(26),
+      Q => sreg(27)
+    );
+\sreg_reg[28]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(27),
+      Q => sreg(28)
+    );
+\sreg_reg[29]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(28),
+      Q => sreg(29)
+    );
 \sreg_reg[2]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
@@ -1305,6 +1941,30 @@ begin
       CLR => rstb,
       D => sreg(1),
       Q => sreg(2)
+    );
+\sreg_reg[30]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(29),
+      Q => sreg(30)
+    );
+\sreg_reg[31]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(30),
+      Q => sreg(31)
+    );
+\sreg_reg[32]\: unisim.vcomponents.FDCE
+     port map (
+      C => clk,
+      CE => '1',
+      CLR => rstb,
+      D => sreg(31),
+      Q => \sreg_reg_n_0_[32]\
     );
 \sreg_reg[3]\: unisim.vcomponents.FDCE
      port map (
@@ -1367,7 +2027,7 @@ begin
       C => clk,
       CE => '1',
       CLR => rstb,
-      D => latch(10),
+      D => latch(32),
       Q => \sync_reg_n_0_[0]\
     );
 \sync_reg[1]\: unisim.vcomponents.FDCE
@@ -1400,11 +2060,10 @@ architecture STRUCTURE of design_1_top_0_0_neoTRNG is
   signal \entropy_cell_gen[0].neoTRNG_cell_inst_n_0\ : STD_LOGIC;
   signal \entropy_cell_gen[0].neoTRNG_cell_inst_n_1\ : STD_LOGIC;
   signal \entropy_cell_gen[0].neoTRNG_cell_inst_n_2\ : STD_LOGIC;
-  signal p_0_in : STD_LOGIC_VECTOR ( 4 downto 0 );
+  signal p_0_in : STD_LOGIC_VECTOR ( 3 downto 0 );
   signal \sample_cnt_reg_n_0_[0]\ : STD_LOGIC;
   signal \sample_cnt_reg_n_0_[1]\ : STD_LOGIC;
   signal \sample_cnt_reg_n_0_[2]\ : STD_LOGIC;
-  signal \sample_cnt_reg_n_0_[3]\ : STD_LOGIC;
   signal sample_en : STD_LOGIC;
   signal \sample_sreg[3]_i_1_n_0\ : STD_LOGIC;
   signal \sample_sreg[4]_i_1_n_0\ : STD_LOGIC;
@@ -1413,14 +2072,14 @@ architecture STRUCTURE of design_1_top_0_0_neoTRNG is
   signal \sample_sreg[7]_i_1_n_0\ : STD_LOGIC;
   signal \^sample_sreg_reg[7]_0\ : STD_LOGIC_VECTOR ( 7 downto 0 );
   attribute SOFT_HLUTNM : string;
-  attribute SOFT_HLUTNM of \sample_cnt[0]_i_1\ : label is "soft_lutpair12";
-  attribute SOFT_HLUTNM of \sample_cnt[1]_i_1\ : label is "soft_lutpair9";
+  attribute SOFT_HLUTNM of \sample_cnt[0]_i_1\ : label is "soft_lutpair10";
+  attribute SOFT_HLUTNM of \sample_cnt[1]_i_1\ : label is "soft_lutpair10";
   attribute SOFT_HLUTNM of \sample_cnt[2]_i_1\ : label is "soft_lutpair9";
-  attribute SOFT_HLUTNM of \sample_sreg[3]_i_1\ : label is "soft_lutpair10";
-  attribute SOFT_HLUTNM of \sample_sreg[4]_i_1\ : label is "soft_lutpair10";
-  attribute SOFT_HLUTNM of \sample_sreg[5]_i_1\ : label is "soft_lutpair11";
-  attribute SOFT_HLUTNM of \sample_sreg[6]_i_1\ : label is "soft_lutpair11";
-  attribute SOFT_HLUTNM of \sample_sreg[7]_i_1\ : label is "soft_lutpair12";
+  attribute SOFT_HLUTNM of \sample_cnt[3]_i_1\ : label is "soft_lutpair9";
+  attribute SOFT_HLUTNM of \sample_sreg[3]_i_1\ : label is "soft_lutpair11";
+  attribute SOFT_HLUTNM of \sample_sreg[4]_i_1\ : label is "soft_lutpair11";
+  attribute SOFT_HLUTNM of \sample_sreg[5]_i_1\ : label is "soft_lutpair12";
+  attribute SOFT_HLUTNM of \sample_sreg[6]_i_1\ : label is "soft_lutpair12";
 begin
   Q(0) <= \^q\(0);
   \sample_sreg_reg[7]_0\(7 downto 0) <= \^sample_sreg_reg[7]_0\(7 downto 0);
@@ -1469,31 +2128,17 @@ begin
       I4 => \sample_cnt_reg_n_0_[2]\,
       O => p_0_in(2)
     );
-\sample_cnt[3]_i_1\: unisim.vcomponents.LUT6
+\sample_cnt[3]_i_1\: unisim.vcomponents.LUT5
     generic map(
-      INIT => X"007F000000800000"
+      INIT => X"08000000"
     )
         port map (
-      I0 => \sample_cnt_reg_n_0_[1]\,
-      I1 => \sample_cnt_reg_n_0_[0]\,
-      I2 => \sample_cnt_reg_n_0_[2]\,
-      I3 => \^q\(0),
-      I4 => sample_en,
-      I5 => \sample_cnt_reg_n_0_[3]\,
-      O => p_0_in(3)
-    );
-\sample_cnt[4]_i_1\: unisim.vcomponents.LUT6
-    generic map(
-      INIT => X"0800000000000000"
-    )
-        port map (
-      I0 => \sample_cnt_reg_n_0_[3]\,
+      I0 => \sample_cnt_reg_n_0_[2]\,
       I1 => sample_en,
       I2 => \^q\(0),
-      I3 => \sample_cnt_reg_n_0_[2]\,
+      I3 => \sample_cnt_reg_n_0_[1]\,
       I4 => \sample_cnt_reg_n_0_[0]\,
-      I5 => \sample_cnt_reg_n_0_[1]\,
-      O => p_0_in(4)
+      O => p_0_in(3)
     );
 \sample_cnt_reg[0]\: unisim.vcomponents.FDCE
      port map (
@@ -1525,14 +2170,6 @@ begin
       CE => '1',
       CLR => rstb,
       D => p_0_in(3),
-      Q => \sample_cnt_reg_n_0_[3]\
-    );
-\sample_cnt_reg[4]\: unisim.vcomponents.FDCE
-     port map (
-      C => clk,
-      CE => '1',
-      CLR => rstb,
-      D => p_0_in(4),
       Q => \^q\(0)
     );
 sample_en_reg: unisim.vcomponents.FDCE
@@ -1679,9 +2316,9 @@ entity design_1_top_0_0_top is
   attribute NUM_CELLS : integer;
   attribute NUM_CELLS of design_1_top_0_0_top : entity is 1;
   attribute NUM_INV_START : integer;
-  attribute NUM_INV_START of design_1_top_0_0_top : entity is 11;
+  attribute NUM_INV_START of design_1_top_0_0_top : entity is 33;
   attribute NUM_RAW_BITS : integer;
-  attribute NUM_RAW_BITS of design_1_top_0_0_top : entity is 16;
+  attribute NUM_RAW_BITS of design_1_top_0_0_top : entity is 8;
   attribute ORIG_REF_NAME : string;
   attribute ORIG_REF_NAME of design_1_top_0_0_top : entity is "top";
   attribute SIM_MODE : string;
@@ -1803,9 +2440,9 @@ architecture STRUCTURE of design_1_top_0_0 is
   attribute NUM_CELLS : integer;
   attribute NUM_CELLS of inst : label is 1;
   attribute NUM_INV_START : integer;
-  attribute NUM_INV_START of inst : label is 11;
+  attribute NUM_INV_START of inst : label is 33;
   attribute NUM_RAW_BITS : integer;
-  attribute NUM_RAW_BITS of inst : label is 16;
+  attribute NUM_RAW_BITS of inst : label is 8;
   attribute SIM_MODE : string;
   attribute SIM_MODE of inst : label is "1'b0";
   attribute X_INTERFACE_INFO : string;
