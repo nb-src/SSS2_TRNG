@@ -314,3 +314,215 @@ Phase 3.1 Commit Multi Column Macros | Checksum: 85499d6a
 Time (s): cpu = 00:00:22 ; elapsed = 00:00:08 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 821 ; free virtual = 35987
 
 Phase 3.2 Commit Most Macros & LUTRAMs
+Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: 12ab55a77
+
+Time (s): cpu = 00:00:24 ; elapsed = 00:00:08 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 805 ; free virtual = 35975
+
+Phase 3.3 Area Swap Optimization
+Phase 3.3 Area Swap Optimization | Checksum: 14285f6ae
+
+Time (s): cpu = 00:00:24 ; elapsed = 00:00:08 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 800 ; free virtual = 35973
+
+Phase 3.4 Pipeline Register Optimization
+Phase 3.4 Pipeline Register Optimization | Checksum: 1c024cb11
+
+Time (s): cpu = 00:00:24 ; elapsed = 00:00:08 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 800 ; free virtual = 35974
+
+Phase 3.5 Small Shape Detail Placement
+Phase 3.5 Small Shape Detail Placement | Checksum: 14003d0ba
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:10 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 776 ; free virtual = 35951
+
+Phase 3.6 Re-assign LUT pins
+Phase 3.6 Re-assign LUT pins | Checksum: 104468253
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:11 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 772 ; free virtual = 35948
+
+Phase 3.7 Pipeline Register Optimization
+Phase 3.7 Pipeline Register Optimization | Checksum: 81e55dee
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:11 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 772 ; free virtual = 35948
+Phase 3 Detail Placement | Checksum: 81e55dee
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:11 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 772 ; free virtual = 35948
+
+Phase 4 Post Placement Optimization and Clean-Up
+
+Phase 4.1 Post Commit Optimization
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+
+Phase 4.1.1 Post Placement Optimization
+Post Placement Optimization Initialization | Checksum: 11125dd81
+
+Phase 4.1.1.1 BUFG Insertion
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 8 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=2.826 | TNS=0.000 |
+Phase 1 Physical Synthesis Initialization | Checksum: 17627dafe
+
+Time (s): cpu = 00:00:00.65 ; elapsed = 00:00:00.17 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1036 ; free virtual = 36206
+INFO: [Place 46-56] BUFG insertion identified 0 candidate nets. Inserted BUFG: 0, Replicated BUFG Driver: 0, Skipped due to Placement/Routing Conflicts: 0, Skipped due to Timing Degradation: 0, Skipped due to Illegal Netlist: 0.
+Ending Physical Synthesis Task | Checksum: 1a45916c0
+
+Time (s): cpu = 00:00:00.71 ; elapsed = 00:00:00.23 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1036 ; free virtual = 36206
+Phase 4.1.1.1 BUFG Insertion | Checksum: 11125dd81
+
+Time (s): cpu = 00:00:30 ; elapsed = 00:00:12 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1036 ; free virtual = 36206
+
+Phase 4.1.1.2 Post Placement Timing Optimization
+INFO: [Place 30-746] Post Placement Timing Summary WNS=2.826. For the most accurate timing information please run report_timing.
+Phase 4.1.1.2 Post Placement Timing Optimization | Checksum: f7e17f84
+
+Time (s): cpu = 00:00:30 ; elapsed = 00:00:12 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1036 ; free virtual = 36206
+
+Time (s): cpu = 00:00:30 ; elapsed = 00:00:12 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1036 ; free virtual = 36206
+Phase 4.1 Post Commit Optimization | Checksum: f7e17f84
+
+Time (s): cpu = 00:00:30 ; elapsed = 00:00:12 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1039 ; free virtual = 36209
+
+Phase 4.2 Post Placement Cleanup
+Phase 4.2 Post Placement Cleanup | Checksum: f7e17f84
+
+Time (s): cpu = 00:00:30 ; elapsed = 00:00:12 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1039 ; free virtual = 36209
+
+Phase 4.3 Placer Reporting
+
+Phase 4.3.1 Print Estimated Congestion
+INFO: [Place 30-612] Post-Placement Estimated Congestion 
+ ____________________________________________________
+|           | Global Congestion | Short Congestion  |
+| Direction | Region Size       | Region Size       |
+|___________|___________________|___________________|
+|      North|                1x1|                2x2|
+|___________|___________________|___________________|
+|      South|                1x1|                2x2|
+|___________|___________________|___________________|
+|       East|                1x1|                1x1|
+|___________|___________________|___________________|
+|       West|                1x1|                1x1|
+|___________|___________________|___________________|
+
+Phase 4.3.1 Print Estimated Congestion | Checksum: f7e17f84
+
+Time (s): cpu = 00:00:30 ; elapsed = 00:00:12 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1039 ; free virtual = 36209
+Phase 4.3 Placer Reporting | Checksum: f7e17f84
+
+Time (s): cpu = 00:00:31 ; elapsed = 00:00:12 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1039 ; free virtual = 36209
+
+Phase 4.4 Final Placement Cleanup
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1039 ; free virtual = 36209
+
+Time (s): cpu = 00:00:31 ; elapsed = 00:00:12 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1039 ; free virtual = 36209
+Phase 4 Post Placement Optimization and Clean-Up | Checksum: 9b458dae
+
+Time (s): cpu = 00:00:31 ; elapsed = 00:00:12 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1039 ; free virtual = 36209
+Ending Placer Task | Checksum: 9a9b5d7c
+
+Time (s): cpu = 00:00:31 ; elapsed = 00:00:12 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1039 ; free virtual = 36209
+INFO: [Common 17-83] Releasing license: Implementation
+82 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+place_design completed successfully
+place_design: Time (s): cpu = 00:00:32 ; elapsed = 00:00:13 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1070 ; free virtual = 36240
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.63 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1075 ; free virtual = 36261
+INFO: [Common 17-1381] The checkpoint '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.runs/impl_1/design_1_wrapper_placed.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_io -file design_1_wrapper_io_placed.rpt
+report_io: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.06 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1086 ; free virtual = 36262
+INFO: [runtcl-4] Executing : report_utilization -file design_1_wrapper_utilization_placed.rpt -pb design_1_wrapper_utilization_placed.pb
+INFO: [runtcl-4] Executing : report_control_sets -verbose -file design_1_wrapper_control_sets_placed.rpt
+report_control_sets: Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.07 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1085 ; free virtual = 36262
+Command: phys_opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+
+Starting Initial Update Timing Task
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.74 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1086 ; free virtual = 36262
+INFO: [Vivado_Tcl 4-383] Design worst setup slack (WNS) is greater than or equal to 0.000 ns. Skipping all physical synthesis optimizations.
+INFO: [Vivado_Tcl 4-232] No setup violation found. The netlist was not modified.
+INFO: [Common 17-83] Releasing license: Implementation
+91 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+phys_opt_design completed successfully
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.62 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1065 ; free virtual = 36258
+INFO: [Common 17-1381] The checkpoint '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.runs/impl_1/design_1_wrapper_physopt.dcp' has been generated.
+Command: route_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+Running DRC as a precondition to command route_design
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+
+
+Starting Routing Task
+INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 8 CPUs
+
+Phase 1 Build RT Design
+Checksum: PlaceDB: 481fc9f1 ConstDB: 0 ShapeSum: 527b938b RouteDB: 0
+Post Restoration Checksum: NetGraph: 460ee885 NumContArr: bd1e3fa8 Constraints: 0 Timing: 0
+Phase 1 Build RT Design | Checksum: 1032d282d
+
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:13 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1535 ; free virtual = 36717
+
+Phase 2 Router Initialization
+
+Phase 2.1 Fix Topology Constraints
+Phase 2.1 Fix Topology Constraints | Checksum: 1032d282d
+
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:13 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1527 ; free virtual = 36709
+
+Phase 2.2 Pre Route Cleanup
+Phase 2.2 Pre Route Cleanup | Checksum: 1032d282d
+
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:13 . Memory (MB): peak = 2994.832 ; gain = 0.000 ; free physical = 1527 ; free virtual = 36709
+ Number of Nodes with overlaps = 0
+
+Phase 2.3 Update Timing
+Phase 2.3 Update Timing | Checksum: 136eb3bd2
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:15 . Memory (MB): peak = 2998.633 ; gain = 3.801 ; free physical = 1426 ; free virtual = 36612
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=2.981  | TNS=0.000  | WHS=-0.356 | THS=-399.260|
+
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0.0715543 %
+  Global Horizontal Routing Utilization  = 0.0420047 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 9452
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 8852
+  Number of Partially Routed Nets     = 600
+  Number of Node Overlaps             = 151
+
+Phase 2 Router Initialization | Checksum: 1739d3d96
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:16 . Memory (MB): peak = 2998.633 ; gain = 3.801 ; free physical = 1430 ; free virtual = 36616
+
+Phase 3 Initial Routing
+
+Phase 3.1 Global Routing
+Phase 3.1 Global Routing | Checksum: 1739d3d96
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:16 . Memory (MB): peak = 2998.633 ; gain = 3.801 ; free physical = 1430 ; free virtual = 36616
+Phase 3 Initial Routing | Checksum: 1826dc14b
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:16 . Memory (MB): peak = 2998.633 ; gain = 3.801 ; free physical = 1418 ; free virtual = 36604
+
+Phase 4 Rip-up And Reroute
+
+Phase 4.1 Global Iteration 0
+ Number of Nodes with overlaps = 803
+ Number of Nodes with overlaps = 32
+ Number of Nodes with overlaps = 3
