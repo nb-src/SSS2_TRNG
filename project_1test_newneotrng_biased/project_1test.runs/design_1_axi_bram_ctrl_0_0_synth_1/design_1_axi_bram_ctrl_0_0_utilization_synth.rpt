@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -----------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2022.2 (lin64) Build 3671981 Fri Oct 14 04:59:54 MDT 2022
-| Date         : Mon Nov 23 18:57:26 2026
+| Date         : Thu Nov 26 13:38:27 2026
 | Host         : Victor running 64-bit unknown
 | Command      : report_utilization -file design_1_axi_bram_ctrl_0_0_utilization_synth.rpt -pb design_1_axi_bram_ctrl_0_0_utilization_synth.pb
 | Design       : design_1_axi_bram_ctrl_0_0
@@ -31,13 +31,13 @@ Table of Contents
 +-------------------------+------+-------+------------+-----------+-------+
 |        Site Type        | Used | Fixed | Prohibited | Available | Util% |
 +-------------------------+------+-------+------------+-----------+-------+
-| Slice LUTs*             |  188 |     0 |          0 |     53200 |  0.35 |
-|   LUT as Logic          |  188 |     0 |          0 |     53200 |  0.35 |
+| Slice LUTs*             |  187 |     0 |          0 |     53200 |  0.35 |
+|   LUT as Logic          |  187 |     0 |          0 |     53200 |  0.35 |
 |   LUT as Memory         |    0 |     0 |          0 |     17400 |  0.00 |
-| Slice Registers         |  197 |     0 |          0 |    106400 |  0.19 |
-|   Register as Flip Flop |  197 |     0 |          0 |    106400 |  0.19 |
+| Slice Registers         |  194 |     0 |          0 |    106400 |  0.18 |
+|   Register as Flip Flop |  194 |     0 |          0 |    106400 |  0.18 |
 |   Register as Latch     |    0 |     0 |          0 |    106400 |  0.00 |
-| F7 Muxes                |    1 |     0 |          0 |     26600 | <0.01 |
+| F7 Muxes                |    0 |     0 |          0 |     26600 |  0.00 |
 | F8 Muxes                |    0 |     0 |          0 |     13300 |  0.00 |
 +-------------------------+------+-------+------------+-----------+-------+
 * Warning! The Final LUT count, after physical optimizations and full implementation, is typically lower. Run opt_design after synthesis, if not already completed, for a more realistic count.
@@ -59,7 +59,7 @@ Warning! LUT value is adjusted to account for LUT combining.
 | 0     |          Yes |           - |          Set |
 | 0     |          Yes |           - |        Reset |
 | 1     |          Yes |         Set |            - |
-| 196   |          Yes |       Reset |            - |
+| 193   |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
@@ -148,13 +148,12 @@ Warning! LUT value is adjusted to account for LUT combining.
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| FDRE     |  196 |        Flop & Latch |
-| LUT6     |  102 |                 LUT |
-| LUT3     |   52 |                 LUT |
-| LUT5     |   28 |                 LUT |
+| FDRE     |  193 |        Flop & Latch |
+| LUT6     |  101 |                 LUT |
+| LUT3     |   53 |                 LUT |
 | LUT4     |   27 |                 LUT |
+| LUT5     |   26 |                 LUT |
 | LUT2     |   23 |                 LUT |
-| MUXF7    |    1 |               MuxFx |
 | LUT1     |    1 |                 LUT |
 | FDSE     |    1 |        Flop & Latch |
 +----------+------+---------------------+

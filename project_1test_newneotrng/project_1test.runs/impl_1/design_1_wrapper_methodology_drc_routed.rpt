@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2022.2 (lin64) Build 3671981 Fri Oct 14 04:59:54 MDT 2022
-| Date         : Mon Nov 30 23:37:41 2026
+| Date         : Sat Dec  5 14:20:07 2026
 | Host         : Victor running 64-bit unknown
 | Command      : report_methodology -file design_1_wrapper_methodology_drc_routed.rpt -pb design_1_wrapper_methodology_drc_routed.pb -rpx design_1_wrapper_methodology_drc_routed.rpx
 | Design       : design_1_wrapper
@@ -23,11 +23,11 @@ Table of Contents
           Floorplan: design_1
       Design limits: <entire design considered>
              Max violations: <unlimited>
-             Violations found: 22
+             Violations found: 481
 +-----------+----------+--------------------------------+------------+
 | Rule      | Severity | Description                    | Violations |
 +-----------+----------+--------------------------------+------------+
-| TIMING-20 | Warning  | Non-clocked latch              | 21         |
+| TIMING-20 | Warning  | Non-clocked latch              | 480        |
 | LATCH-1   | Advisory | Existing latches in the design | 1          |
 +-----------+----------+--------------------------------+------------+
 
@@ -60,87 +60,2382 @@ Related violations: <none>
 
 TIMING-20#6 Warning
 Non-clocked latch  
-The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
 Related violations: <none>
 
 TIMING-20#7 Warning
 Non-clocked latch  
-The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10]/G is not reached by a timing clock
 Related violations: <none>
 
 TIMING-20#8 Warning
 Non-clocked latch  
-The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11]/G is not reached by a timing clock
 Related violations: <none>
 
 TIMING-20#9 Warning
 Non-clocked latch  
-The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12]/G is not reached by a timing clock
 Related violations: <none>
 
 TIMING-20#10 Warning
 Non-clocked latch  
-The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13]/G is not reached by a timing clock
 Related violations: <none>
 
 TIMING-20#11 Warning
 Non-clocked latch  
-The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14]/G is not reached by a timing clock
 Related violations: <none>
 
 TIMING-20#12 Warning
 Non-clocked latch  
-The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15]/G is not reached by a timing clock
 Related violations: <none>
 
 TIMING-20#13 Warning
 Non-clocked latch  
-The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16]/G is not reached by a timing clock
 Related violations: <none>
 
 TIMING-20#14 Warning
 Non-clocked latch  
-The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17]/G is not reached by a timing clock
 Related violations: <none>
 
 TIMING-20#15 Warning
 Non-clocked latch  
-The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18]/G is not reached by a timing clock
 Related violations: <none>
 
 TIMING-20#16 Warning
 Non-clocked latch  
-The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19]/G is not reached by a timing clock
 Related violations: <none>
 
 TIMING-20#17 Warning
 Non-clocked latch  
-The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
 Related violations: <none>
 
 TIMING-20#18 Warning
 Non-clocked latch  
-The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20]/G is not reached by a timing clock
 Related violations: <none>
 
 TIMING-20#19 Warning
 Non-clocked latch  
-The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21]/G is not reached by a timing clock
 Related violations: <none>
 
 TIMING-20#20 Warning
 Non-clocked latch  
-The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22]/G is not reached by a timing clock
 Related violations: <none>
 
 TIMING-20#21 Warning
 Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#22 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#23 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#24 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#25 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#26 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#27 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#28 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#29 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#30 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[10].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#31 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#32 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#33 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#34 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#35 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#36 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#37 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#38 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#39 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#40 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#41 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#42 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#43 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#44 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#45 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#46 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#47 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#48 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#49 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#50 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#51 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#52 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#53 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#54 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#55 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#56 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#57 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[11].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#58 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#59 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#60 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#61 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#62 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#63 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#64 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#65 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#66 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#67 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#68 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#69 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#70 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#71 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#72 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#73 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#74 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#75 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#76 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#77 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[27].latch_reg[27] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[27].latch_reg[27]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#78 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[28].latch_reg[28] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[28].latch_reg[28]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#79 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#80 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#81 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#82 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#83 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#84 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#85 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#86 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[12].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#87 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#88 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#89 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#90 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#91 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#92 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#93 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#94 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#95 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#96 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#97 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#98 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#99 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#100 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#101 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#102 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#103 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#104 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#105 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#106 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[27].latch_reg[27] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[27].latch_reg[27]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#107 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[28].latch_reg[28] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[28].latch_reg[28]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#108 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[29].latch_reg[29] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[29].latch_reg[29]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#109 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#110 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[30].latch_reg[30] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[30].latch_reg[30]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#111 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#112 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#113 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#114 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#115 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#116 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#117 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[13].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#118 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#119 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#120 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#121 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#122 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#123 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#124 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#125 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#126 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#127 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#128 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#129 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#130 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#131 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#132 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#133 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#134 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#135 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#136 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#137 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[27].latch_reg[27] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[27].latch_reg[27]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#138 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[28].latch_reg[28] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[28].latch_reg[28]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#139 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[29].latch_reg[29] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[29].latch_reg[29]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#140 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#141 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[30].latch_reg[30] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[30].latch_reg[30]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#142 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[31].latch_reg[31] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[31].latch_reg[31]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#143 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[32].latch_reg[32] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[32].latch_reg[32]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#144 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#145 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#146 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#147 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#148 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#149 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#150 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[14].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#151 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#152 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#153 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#154 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#155 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#156 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#157 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#158 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#159 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#160 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#161 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#162 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#163 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#164 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#165 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#166 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#167 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#168 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#169 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#170 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[27].latch_reg[27] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[27].latch_reg[27]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#171 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[28].latch_reg[28] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[28].latch_reg[28]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#172 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[29].latch_reg[29] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[29].latch_reg[29]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#173 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#174 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[30].latch_reg[30] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[30].latch_reg[30]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#175 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[31].latch_reg[31] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[31].latch_reg[31]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#176 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[32].latch_reg[32] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[32].latch_reg[32]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#177 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[33].latch_reg[33] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[33].latch_reg[33]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#178 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[34].latch_reg[34] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[34].latch_reg[34]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#179 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#180 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#181 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#182 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#183 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#184 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#185 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[15].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#186 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#187 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#188 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#189 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#190 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#191 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#192 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#193 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#194 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#195 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#196 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#197 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#198 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#199 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#200 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#201 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#202 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#203 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#204 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#205 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[27].latch_reg[27] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[27].latch_reg[27]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#206 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[28].latch_reg[28] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[28].latch_reg[28]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#207 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[29].latch_reg[29] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[29].latch_reg[29]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#208 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#209 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[30].latch_reg[30] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[30].latch_reg[30]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#210 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[31].latch_reg[31] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[31].latch_reg[31]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#211 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[32].latch_reg[32] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[32].latch_reg[32]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#212 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[33].latch_reg[33] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[33].latch_reg[33]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#213 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[34].latch_reg[34] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[34].latch_reg[34]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#214 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[35].latch_reg[35] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[35].latch_reg[35]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#215 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[36].latch_reg[36] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[36].latch_reg[36]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#216 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#217 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#218 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#219 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#220 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#221 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#222 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[16].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#223 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#224 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#225 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#226 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#227 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#228 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#229 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#230 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#231 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#232 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#233 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#234 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#235 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#236 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#237 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#238 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#239 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#240 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#241 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#242 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[27].latch_reg[27] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[27].latch_reg[27]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#243 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[28].latch_reg[28] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[28].latch_reg[28]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#244 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[29].latch_reg[29] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[29].latch_reg[29]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#245 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#246 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[30].latch_reg[30] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[30].latch_reg[30]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#247 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[31].latch_reg[31] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[31].latch_reg[31]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#248 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[32].latch_reg[32] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[32].latch_reg[32]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#249 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[33].latch_reg[33] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[33].latch_reg[33]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#250 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[34].latch_reg[34] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[34].latch_reg[34]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#251 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[35].latch_reg[35] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[35].latch_reg[35]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#252 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[36].latch_reg[36] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[36].latch_reg[36]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#253 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[37].latch_reg[37] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[37].latch_reg[37]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#254 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[38].latch_reg[38] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[38].latch_reg[38]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#255 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#256 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#257 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#258 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#259 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#260 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#261 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[17].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#262 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#263 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#264 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#265 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#266 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#267 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#268 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#269 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#270 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#271 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#272 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#273 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#274 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#275 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#276 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#277 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#278 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#279 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#280 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#281 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[27].latch_reg[27] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[27].latch_reg[27]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#282 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[28].latch_reg[28] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[28].latch_reg[28]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#283 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[29].latch_reg[29] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[29].latch_reg[29]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#284 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#285 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[30].latch_reg[30] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[30].latch_reg[30]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#286 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[31].latch_reg[31] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[31].latch_reg[31]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#287 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[32].latch_reg[32] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[32].latch_reg[32]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#288 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[33].latch_reg[33] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[33].latch_reg[33]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#289 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[34].latch_reg[34] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[34].latch_reg[34]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#290 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[35].latch_reg[35] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[35].latch_reg[35]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#291 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[36].latch_reg[36] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[36].latch_reg[36]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#292 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[37].latch_reg[37] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[37].latch_reg[37]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#293 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[38].latch_reg[38] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[38].latch_reg[38]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#294 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[39].latch_reg[39] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[39].latch_reg[39]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#295 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#296 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[40].latch_reg[40] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[40].latch_reg[40]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#297 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#298 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#299 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#300 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#301 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#302 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[18].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#303 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#304 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#305 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#306 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#307 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#308 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#309 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#310 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#311 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#312 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#313 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#314 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#315 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#316 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#317 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#318 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[23].latch_reg[23]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#319 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[24].latch_reg[24]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#320 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[25].latch_reg[25]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#321 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[26].latch_reg[26]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#322 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[27].latch_reg[27] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[27].latch_reg[27]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#323 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[28].latch_reg[28] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[28].latch_reg[28]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#324 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[29].latch_reg[29] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[29].latch_reg[29]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#325 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#326 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[30].latch_reg[30] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[30].latch_reg[30]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#327 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[31].latch_reg[31] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[31].latch_reg[31]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#328 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[32].latch_reg[32] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[32].latch_reg[32]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#329 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[33].latch_reg[33] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[33].latch_reg[33]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#330 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[34].latch_reg[34] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[34].latch_reg[34]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#331 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[35].latch_reg[35] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[35].latch_reg[35]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#332 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[36].latch_reg[36] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[36].latch_reg[36]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#333 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[37].latch_reg[37] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[37].latch_reg[37]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#334 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[38].latch_reg[38] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[38].latch_reg[38]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#335 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[39].latch_reg[39] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[39].latch_reg[39]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#336 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#337 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[40].latch_reg[40] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[40].latch_reg[40]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#338 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[41].latch_reg[41] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[41].latch_reg[41]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#339 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[42].latch_reg[42] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[42].latch_reg[42]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#340 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#341 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#342 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#343 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#344 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#345 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[19].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#346 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#347 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#348 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#349 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#350 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#351 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#352 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[1].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#353 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#354 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#355 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#356 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#357 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#358 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#359 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#360 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#361 Warning
+Non-clocked latch  
 The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[2].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#362 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#363 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#364 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#365 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#366 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#367 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#368 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#369 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#370 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#371 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#372 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[3].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#373 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#374 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#375 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#376 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#377 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#378 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#379 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#380 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#381 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#382 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#383 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#384 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#385 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[4].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#386 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#387 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#388 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#389 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#390 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#391 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#392 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#393 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#394 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#395 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#396 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#397 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#398 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#399 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#400 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[5].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#401 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#402 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#403 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#404 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#405 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#406 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#407 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#408 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#409 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#410 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#411 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#412 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#413 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#414 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#415 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#416 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#417 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[6].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#418 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#419 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#420 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#421 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#422 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#423 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#424 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#425 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#426 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#427 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#428 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#429 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#430 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#431 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#432 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#433 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#434 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#435 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#436 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[7].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#437 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#438 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#439 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#440 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#441 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#442 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#443 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#444 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#445 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#446 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#447 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#448 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#449 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#450 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#451 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#452 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#453 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#454 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#455 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#456 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#457 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[8].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#458 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[0].latch_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#459 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[10].latch_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#460 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[11].latch_reg[11]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#461 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[12].latch_reg[12]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#462 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[13].latch_reg[13]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#463 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[14].latch_reg[14]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#464 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[15].latch_reg[15]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#465 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[16].latch_reg[16]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#466 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[17].latch_reg[17]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#467 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[18].latch_reg[18]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#468 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[19].latch_reg[19]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#469 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[1].latch_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#470 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[20].latch_reg[20]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#471 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[21].latch_reg[21]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#472 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[22].latch_reg[22]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#473 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[2].latch_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#474 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[3].latch_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#475 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[4].latch_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#476 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[5].latch_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#477 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[6].latch_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#478 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[7].latch_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#479 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[8].latch_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#480 Warning
+Non-clocked latch  
+The latch design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9] cannot be properly analyzed as its control pin design_1_i/top_0/inst/neo_inst/entropy_cell_gen[9].neoTRNG_cell_inst/ring_osc_gen[9].latch_reg[9]/G is not reached by a timing clock
 Related violations: <none>
 
 LATCH-1#1 Advisory
 Existing latches in the design  
-There are 21 latches found in the design. Inferred latches are often the result of HDL coding mistakes, such as incomplete if or case statements.
+There are 480 latches found in the design. Inferred latches are often the result of HDL coding mistakes, such as incomplete if or case statements.
 Related violations: <none>
 
 

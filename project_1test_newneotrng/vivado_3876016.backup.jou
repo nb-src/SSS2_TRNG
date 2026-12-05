@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 04:59:54 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Sat Dec  5 13:28:08 2026
+# Process ID: 3876016
+# Current directory: /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng
+# Command line: vivado -mode batch -source build_all.tcl
+# Log file: /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/vivado.log
+# Journal file: /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/vivado.jou
+# Running On: Victor, OS: Linux, CPU Frequency: 4130.631 MHz, CPU Physical cores: 12, Host memory: 16057 MB
+#-----------------------------------------------------------
+source build_all.tcl

@@ -1,7 +1,8 @@
 module top #(
     parameter NUM_CELLS = 3,          // Number of ring-oscillator cells for neoTRNG
     parameter NUM_INV_START = 5,      // Number of inverters in the first cell (odd)
-    parameter SIM_MODE = 1'b0         // Simulation mode (0 for physical randomness, 1 for simulation)
+    parameter SIM_MODE = 1'b0,        // Simulation mode (0 for physical randomness, 1 for simulation)
+    parameter NUM_RAW_BITS = 16       // Number of raw bits per random sample byte (has to be a power of 2)
 ) (
     input wire clk,                   // System clock
     input wire reset_n,               // Active low reset
@@ -12,7 +13,8 @@ module top #(
     input wire [31:0] dina,
     output wire [31:0] douta,
     output wire rsta_busy,
-    output wire rstb_busy
+    output wire rstb_busy,
+    output wire bram_full
     
      
 );
@@ -34,11 +36,12 @@ module top #(
     neoTRNG #(
         .NUM_CELLS(NUM_CELLS),
         .NUM_INV_START(NUM_INV_START),
-        .SIM_MODE(SIM_MODE)
+        .SIM_MODE(SIM_MODE),
+        .NUM_RAW_BITS(NUM_RAW_BITS)
     ) neo_inst (
         .clk_i(clk),
         .rstn_i(reset_n),
-        .enable_i(enable_trng),    // Controlled by top module
+        .enable_i(enable_trng & ~bram_full),    // Controlled by top module
         .valid_o(neo_valid),
         .data_o(neo_data_out)
     );
@@ -52,7 +55,8 @@ module top #(
         .dinb(bram_dinb),
         .addrb(bram_addrb),
         .enb(bram_enb),
-        .web(bram_web)
+        .web(bram_web),
+        .full(bram_full)
     );
 
     // Instantiate BRAM (blk_mem_gen_0)

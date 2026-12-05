@@ -1,7 +1,8 @@
 module top #(
     parameter NUM_CELLS = 3,          // Number of ring-oscillator cells for neoTRNG
     parameter NUM_INV_START = 5,      // Number of inverters in the first cell (odd)
-    parameter SIM_MODE = 1'b0         // Simulation mode (0 for physical randomness, 1 for simulation)
+    parameter SIM_MODE = 1'b0,        // Simulation mode (0 for physical randomness, 1 for simulation)
+    parameter NUM_RAW_BITS = 16       // Number of raw bits per random sample byte (has to be a power of 2)
 ) (
     input wire clk,                   // System clock
     input wire reset_n,               // Active low reset
@@ -35,7 +36,8 @@ module top #(
     neoTRNG #(
         .NUM_CELLS(NUM_CELLS),
         .NUM_INV_START(NUM_INV_START),
-        .SIM_MODE(SIM_MODE)
+        .SIM_MODE(SIM_MODE),
+        .NUM_RAW_BITS(NUM_RAW_BITS)
     ) neo_inst (
         .clk_i(clk),
         .rstn_i(reset_n),

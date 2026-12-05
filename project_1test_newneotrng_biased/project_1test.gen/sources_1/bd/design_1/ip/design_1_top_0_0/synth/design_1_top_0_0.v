@@ -52,7 +52,7 @@
 
 (* X_CORE_INFO = "top,Vivado 2022.2" *)
 (* CHECK_LICENSE_TYPE = "design_1_top_0_0,top,{}" *)
-(* CORE_GENERATION_INFO = "design_1_top_0_0,top,{x_ipProduct=Vivado 2022.2,x_ipVendor=xilinx.com,x_ipLibrary=module_ref,x_ipName=top,x_ipVersion=1.0,x_ipCoreRevision=1,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,NUM_CELLS=3,NUM_INV_START=5,SIM_MODE=0}" *)
+(* CORE_GENERATION_INFO = "design_1_top_0_0,top,{x_ipProduct=Vivado 2022.2,x_ipVendor=xilinx.com,x_ipLibrary=module_ref,x_ipName=top,x_ipVersion=1.0,x_ipCoreRevision=1,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,NUM_CELLS=20,NUM_INV_START=5,SIM_MODE=0,NUM_RAW_BITS=128}" *)
 (* IP_DEFINITION_SOURCE = "module_ref" *)
 (* DowngradeIPIdentifiedWarnings = "yes" *)
 module design_1_top_0_0 (
@@ -65,7 +65,8 @@ module design_1_top_0_0 (
   dina,
   douta,
   rsta_busy,
-  rstb_busy
+  rstb_busy,
+  bram_full
 );
 
 (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN design_1_processing_system7_0_0_FCLK_CLK0, INSERT_VIP 0" *)
@@ -82,11 +83,13 @@ input wire [31 : 0] dina;
 output wire [31 : 0] douta;
 output wire rsta_busy;
 output wire rstb_busy;
+output wire bram_full;
 
   top #(
-    .NUM_CELLS(3),
+    .NUM_CELLS(20),
     .NUM_INV_START(5),
-    .SIM_MODE(1'B0)
+    .SIM_MODE(1'B0),
+    .NUM_RAW_BITS(128)
   ) inst (
     .clk(clk),
     .reset_n(reset_n),
@@ -97,6 +100,7 @@ output wire rstb_busy;
     .dina(dina),
     .douta(douta),
     .rsta_busy(rsta_busy),
-    .rstb_busy(rstb_busy)
+    .rstb_busy(rstb_busy),
+    .bram_full(bram_full)
   );
 endmodule
