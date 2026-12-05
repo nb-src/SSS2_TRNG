@@ -1,0 +1,8 @@
+# Direct Python dependencies of the TRNG analysis pipeline.
+# Install:  python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+# For a byte-exact environment (all transitive packages), use requirements-lock.txt instead.
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+scipy==1.18.1
+jupyterlab==4.6.7

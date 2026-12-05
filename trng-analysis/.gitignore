@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Third-party test suites: re-created by setup.sh at pinned commits
+suites/
+
+# Compiled adapter binaries
+scripts/testu01_adapter/tu01_runner
+scripts/testu01_adapter/linktest
+
+# RNG data can be large: share it separately (keep the folder structure)
+data/**/*.bin
+data/**/*.dat
+data/**/*.txt
+data/converted/
+!data/**/.gitkeep
+!data/**/README.md
+
+# Raw run output is large; reports and figures are small and kept
+results/nist_sts/
+results/nist_90b/
+results/testu01/
+results/reports/validation/
+*.tmp
