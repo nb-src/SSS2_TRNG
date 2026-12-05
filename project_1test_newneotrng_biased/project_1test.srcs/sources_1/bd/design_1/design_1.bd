@@ -2099,13 +2099,13 @@
         "inst_hier_path": "top_0",
         "parameters": {
           "NUM_CELLS": {
-            "value": "1"
+            "value": "3"
           },
           "NUM_INV_START": {
-            "value": "33"
+            "value": "11"
           },
           "NUM_RAW_BITS": {
-            "value": "8"
+            "value": "64"
           }
         },
         "reference_info": {
