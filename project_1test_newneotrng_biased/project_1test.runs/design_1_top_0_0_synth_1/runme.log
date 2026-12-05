@@ -19,112 +19,112 @@ INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020
 INFO: [Device 21-403] Loading part xc7z020clg400-1
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 1359007
+INFO: [Synth 8-7075] Helper process launched with PID 2132932
 INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [/opt/vivado/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1959.422 ; gain = 371.770 ; free physical = 3119 ; free virtual = 36820
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1384.532; parent = 1180.200; children = 204.332
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1959.422 ; gain = 371.770 ; free physical = 849 ; free virtual = 36308
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1384.449; parent = 1180.111; children = 204.338
 Synthesis current peak Virtual Memory [VSS] (MB): peak = 2935.680; parent = 1962.395; children = 973.285
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'design_1_top_0_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/ip/design_1_top_0_0/synth/design_1_top_0_0.v:53]
 INFO: [Synth 8-6157] synthesizing module 'top' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/top.v:1]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:68]
-	Parameter NUM_INV bound to: 33 - type: integer 
+	Parameter NUM_INV bound to: 5 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 35 - type: integer 
+	Parameter NUM_INV bound to: 7 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized1' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized1' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 37 - type: integer 
+	Parameter NUM_INV bound to: 9 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized3' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized3' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 39 - type: integer 
+	Parameter NUM_INV bound to: 11 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized5' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized5' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 41 - type: integer 
+	Parameter NUM_INV bound to: 13 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized7' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized7' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 43 - type: integer 
+	Parameter NUM_INV bound to: 15 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized9' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized9' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 45 - type: integer 
+	Parameter NUM_INV bound to: 17 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized11' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized11' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 47 - type: integer 
+	Parameter NUM_INV bound to: 19 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized13' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized13' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 49 - type: integer 
+	Parameter NUM_INV bound to: 21 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized15' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized15' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 51 - type: integer 
+	Parameter NUM_INV bound to: 23 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized17' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized17' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 53 - type: integer 
+	Parameter NUM_INV bound to: 25 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized19' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized19' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 55 - type: integer 
+	Parameter NUM_INV bound to: 27 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized21' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized21' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 57 - type: integer 
+	Parameter NUM_INV bound to: 29 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized23' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized23' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 59 - type: integer 
+	Parameter NUM_INV bound to: 31 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized25' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized25' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 61 - type: integer 
+	Parameter NUM_INV bound to: 33 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized27' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized27' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 63 - type: integer 
+	Parameter NUM_INV bound to: 35 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized29' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized29' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 65 - type: integer 
+	Parameter NUM_INV bound to: 37 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized31' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized31' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 67 - type: integer 
+	Parameter NUM_INV bound to: 39 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized33' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized33' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 69 - type: integer 
+	Parameter NUM_INV bound to: 41 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized35' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
 INFO: [Synth 8-256] done synthesizing module 'neoTRNG_cell__parameterized35' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
-	Parameter NUM_INV bound to: 71 - type: integer 
+	Parameter NUM_INV bound to: 43 - type: integer 
 	Parameter SIM_MODE bound to: 0 - type: bool 
 INFO: [Synth 8-3491] module 'neoTRNG_cell' declared at '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:201' bound to instance 'neoTRNG_cell_inst' of component 'neoTRNG_cell' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:132]
 INFO: [Synth 8-638] synthesizing module 'neoTRNG_cell__parameterized37' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:215]
@@ -133,30 +133,30 @@ INFO: [Synth 8-256] done synthesizing module 'neoTRNG' (0#1) [/home/nick/uni/SSS
 INFO: [Synth 8-6157] synthesizing module 'dma_to_bram_bridge' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/bridge.v:1]
 INFO: [Synth 8-155] case statement is not full and has no default [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/bridge.v:42]
 INFO: [Synth 8-6155] done synthesizing module 'dma_to_bram_bridge' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/bridge.v:1]
-INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/design_1_top_0_0_synth_1/.Xil/Vivado-1358799-Victor/realtime/blk_mem_gen_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/design_1_top_0_0_synth_1/.Xil/Vivado-1358799-Victor/realtime/blk_mem_gen_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/design_1_top_0_0_synth_1/.Xil/Vivado-2132724-Victor/realtime/blk_mem_gen_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/design_1_top_0_0_synth_1/.Xil/Vivado-2132724-Victor/realtime/blk_mem_gen_0_stub.v:5]
 WARNING: [Synth 8-689] width (16) of port connection 'doutb' does not match port width (32) of module 'blk_mem_gen_0' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/top.v:77]
 INFO: [Synth 8-6155] done synthesizing module 'top' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/top.v:1]
 INFO: [Synth 8-6155] done synthesizing module 'design_1_top_0_0' (0#1) [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.gen/sources_1/bd/design_1/ip/design_1_top_0_0/synth/design_1_top_0_0.v:53]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2074.359 ; gain = 486.707 ; free physical = 3055 ; free virtual = 36758
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1384.532; parent = 1180.200; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3047.648; parent = 2074.363; children = 973.285
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2051.359 ; gain = 463.707 ; free physical = 794 ; free virtual = 36254
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1384.449; parent = 1180.111; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3024.648; parent = 2051.363; children = 973.285
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2092.172 ; gain = 504.520 ; free physical = 3071 ; free virtual = 36773
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1384.532; parent = 1180.200; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3065.461; parent = 2092.176; children = 973.285
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2069.172 ; gain = 481.520 ; free physical = 793 ; free virtual = 36254
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1384.449; parent = 1180.111; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3042.461; parent = 2069.176; children = 973.285
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2092.172 ; gain = 504.520 ; free physical = 3071 ; free virtual = 36773
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1384.532; parent = 1180.200; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3065.461; parent = 2092.176; children = 973.285
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2069.172 ; gain = 481.520 ; free physical = 793 ; free virtual = 36254
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1384.449; parent = 1180.111; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3042.461; parent = 2069.176; children = 973.285
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2092.172 ; gain = 0.000 ; free physical = 3071 ; free virtual = 36773
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2069.172 ; gain = 0.000 ; free physical = 793 ; free virtual = 36254
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
@@ -169,26 +169,26 @@ Parsing XDC File [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/p
 Finished Parsing XDC File [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/design_1_top_0_0_synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2247.953 ; gain = 0.000 ; free physical = 3080 ; free virtual = 36783
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2224.922 ; gain = 0.000 ; free physical = 754 ; free virtual = 36216
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2247.953 ; gain = 0.000 ; free physical = 3080 ; free virtual = 36783
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2224.922 ; gain = 0.000 ; free physical = 754 ; free virtual = 36216
 INFO: [Designutils 20-5008] Incremental synthesis strategy off
 INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [/opt/vivado/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2247.953 ; gain = 660.301 ; free physical = 3203 ; free virtual = 36906
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1399.251; parent = 1194.950; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3189.227; parent = 2215.941; children = 973.285
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 2224.922 ; gain = 637.270 ; free physical = 799 ; free virtual = 36262
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1384.449; parent = 1180.111; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3166.195; parent = 2192.910; children = 973.285
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7z020clg400-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 2247.953 ; gain = 660.301 ; free physical = 3203 ; free virtual = 36906
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1399.251; parent = 1194.950; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3189.227; parent = 2215.941; children = 973.285
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 2224.922 ; gain = 637.270 ; free physical = 799 ; free virtual = 36262
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1384.449; parent = 1180.111; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3166.195; parent = 2192.910; children = 973.285
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
@@ -196,9 +196,9 @@ Start Applying 'set_property' XDC Constraints
 Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  /home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/design_1_top_0_0_synth_1/dont_touch.xdc, line 12).
 Applied set_property KEEP_HIERARCHY = SOFT for inst/bram_inst. (constraint file  auto generated constraint).
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 2247.953 ; gain = 660.301 ; free physical = 3202 ; free virtual = 36905
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1399.251; parent = 1194.950; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3189.227; parent = 2215.941; children = 973.285
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2224.922 ; gain = 637.270 ; free physical = 798 ; free virtual = 36261
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1384.449; parent = 1180.111; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3166.195; parent = 2192.910; children = 973.285
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'dma_to_bram_bridge'
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[0].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
@@ -206,6 +206,66 @@ WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[1].latch_reg' 
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[2].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[3].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[4].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[0].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[1].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[2].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[3].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[4].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[5].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[6].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[0].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[1].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[2].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[3].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[4].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[5].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[6].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[7].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[8].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[0].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[1].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[2].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[3].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[4].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[5].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[6].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[7].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[8].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[9].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[10].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[0].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[1].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[2].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[3].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[4].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[5].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[6].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[7].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[8].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[9].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[10].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[11].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[12].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[0].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[1].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[2].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[3].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[4].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[5].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[6].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[7].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[8].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[9].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[10].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[11].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[12].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[13].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[14].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[0].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[1].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[2].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[3].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
+WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[4].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[5].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[6].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[7].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
@@ -218,22 +278,6 @@ WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[13].latch_reg'
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[14].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[15].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[16].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[17].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[18].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[19].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[20].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[21].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[22].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[23].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[24].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[25].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[26].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[27].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[28].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[29].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[30].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[31].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[32].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[0].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[1].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[2].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
@@ -253,54 +297,10 @@ WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[15].latch_reg'
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[16].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[17].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[18].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[19].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[20].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[21].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[22].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[23].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[24].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[25].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[26].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[27].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[28].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[29].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[30].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[31].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[32].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[33].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[34].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[0].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[1].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[2].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
 WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[3].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[4].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[5].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[6].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[7].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[8].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[9].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[10].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[11].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[12].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[13].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[14].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[15].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[16].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[17].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[18].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[19].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[20].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[21].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[22].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[23].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[24].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[25].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[26].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[27].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[28].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[29].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[30].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
-WARNING: [Synth 8-327] inferring latch for variable 'ring_osc_gen[31].latch_reg' [/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/new/neo.vhd:256]
 INFO: [Common 17-14] Message 'Synth 8-327' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------------------------
                    State |                     New Encoding |                Previous Encoding 
@@ -311,9 +311,9 @@ INFO: [Common 17-14] Message 'Synth 8-327' appears 100 times and further instanc
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'dma_to_bram_bridge'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 2247.953 ; gain = 660.301 ; free physical = 3186 ; free virtual = 36890
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1399.251; parent = 1194.950; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3189.227; parent = 2215.941; children = 973.285
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2224.922 ; gain = 637.270 ; free physical = 810 ; free virtual = 36274
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1384.449; parent = 1180.111; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3166.195; parent = 2192.910; children = 973.285
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -327,20 +327,6 @@ Detailed RTL Component Info :
 	   2 Input      8 Bit         XORs := 1     
 	  21 Input      1 Bit         XORs := 1     
 +---Registers : 
-	               71 Bit    Registers := 1     
-	               69 Bit    Registers := 1     
-	               67 Bit    Registers := 1     
-	               65 Bit    Registers := 1     
-	               63 Bit    Registers := 1     
-	               61 Bit    Registers := 1     
-	               59 Bit    Registers := 1     
-	               57 Bit    Registers := 1     
-	               55 Bit    Registers := 1     
-	               53 Bit    Registers := 1     
-	               51 Bit    Registers := 1     
-	               49 Bit    Registers := 1     
-	               47 Bit    Registers := 1     
-	               45 Bit    Registers := 1     
 	               43 Bit    Registers := 1     
 	               41 Bit    Registers := 1     
 	               39 Bit    Registers := 1     
@@ -348,8 +334,22 @@ Detailed RTL Component Info :
 	               35 Bit    Registers := 1     
 	               33 Bit    Registers := 1     
 	               32 Bit    Registers := 2     
+	               31 Bit    Registers := 1     
+	               29 Bit    Registers := 1     
+	               27 Bit    Registers := 1     
+	               25 Bit    Registers := 1     
+	               23 Bit    Registers := 1     
+	               21 Bit    Registers := 1     
+	               19 Bit    Registers := 1     
+	               17 Bit    Registers := 1     
+	               15 Bit    Registers := 1     
+	               13 Bit    Registers := 1     
+	               11 Bit    Registers := 1     
 	               10 Bit    Registers := 1     
+	                9 Bit    Registers := 1     
 	                8 Bit    Registers := 2     
+	                7 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
 	                4 Bit    Registers := 1     
 	                2 Bit    Registers := 21    
 	                1 Bit    Registers := 3     
@@ -380,33 +380,33 @@ Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:18 . Memory (MB): peak = 2247.953 ; gain = 660.301 ; free physical = 3158 ; free virtual = 36868
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1399.251; parent = 1194.950; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3189.227; parent = 2215.941; children = 973.285
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2224.922 ; gain = 637.270 ; free physical = 654 ; free virtual = 36163
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1384.449; parent = 1180.111; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3166.195; parent = 2192.910; children = 973.285
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:21 . Memory (MB): peak = 2247.953 ; gain = 660.301 ; free physical = 3112 ; free virtual = 36822
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1505.603; parent = 1301.333; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3189.227; parent = 2215.941; children = 973.285
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 2224.922 ; gain = 637.270 ; free physical = 428 ; free virtual = 35953
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1492.348; parent = 1288.072; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3166.195; parent = 2192.910; children = 973.285
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:21 . Memory (MB): peak = 2247.953 ; gain = 660.301 ; free physical = 3092 ; free virtual = 36802
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1507.864; parent = 1303.595; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3189.227; parent = 2215.941; children = 973.285
+Finished Timing Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 2224.922 ; gain = 637.270 ; free physical = 407 ; free virtual = 35931
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1494.621; parent = 1290.346; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3166.195; parent = 2192.910; children = 973.285
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:22 . Memory (MB): peak = 2247.953 ; gain = 660.301 ; free physical = 3091 ; free virtual = 36801
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1508.196; parent = 1303.927; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3189.227; parent = 2215.941; children = 973.285
+Finished Technology Mapping : Time (s): cpu = 00:00:14 ; elapsed = 00:00:18 . Memory (MB): peak = 2224.922 ; gain = 637.270 ; free physical = 400 ; free virtual = 35924
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1494.621; parent = 1290.346; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3166.195; parent = 2192.910; children = 973.285
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -424,49 +424,49 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:18 ; elapsed = 00:00:24 . Memory (MB): peak = 2247.953 ; gain = 660.301 ; free physical = 3101 ; free virtual = 36811
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1508.747; parent = 1304.478; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3189.227; parent = 2215.941; children = 973.285
+Finished IO Insertion : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 2224.922 ; gain = 637.270 ; free physical = 402 ; free virtual = 35926
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1494.621; parent = 1290.346; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3166.195; parent = 2192.910; children = 973.285
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:19 ; elapsed = 00:00:24 . Memory (MB): peak = 2247.953 ; gain = 660.301 ; free physical = 3101 ; free virtual = 36811
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1508.751; parent = 1304.481; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3189.227; parent = 2215.941; children = 973.285
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 2224.922 ; gain = 637.270 ; free physical = 402 ; free virtual = 35926
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1494.621; parent = 1290.346; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3166.195; parent = 2192.910; children = 973.285
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:19 ; elapsed = 00:00:24 . Memory (MB): peak = 2247.953 ; gain = 660.301 ; free physical = 3103 ; free virtual = 36813
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1509.127; parent = 1304.860; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3189.227; parent = 2215.941; children = 973.285
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 2224.922 ; gain = 637.270 ; free physical = 401 ; free virtual = 35925
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1494.707; parent = 1290.432; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3166.195; parent = 2192.910; children = 973.285
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:19 ; elapsed = 00:00:24 . Memory (MB): peak = 2247.953 ; gain = 660.301 ; free physical = 3103 ; free virtual = 36813
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1509.192; parent = 1304.923; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3189.227; parent = 2215.941; children = 973.285
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 2224.922 ; gain = 637.270 ; free physical = 401 ; free virtual = 35925
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1494.770; parent = 1290.494; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3166.195; parent = 2192.910; children = 973.285
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:24 . Memory (MB): peak = 2247.953 ; gain = 660.301 ; free physical = 3103 ; free virtual = 36813
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1509.192; parent = 1304.923; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3189.227; parent = 2215.941; children = 973.285
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 2224.922 ; gain = 637.270 ; free physical = 401 ; free virtual = 35925
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1494.770; parent = 1290.494; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3166.195; parent = 2192.910; children = 973.285
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:19 ; elapsed = 00:00:24 . Memory (MB): peak = 2247.953 ; gain = 660.301 ; free physical = 3103 ; free virtual = 36813
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1509.192; parent = 1304.923; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3189.227; parent = 2215.941; children = 973.285
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 2224.922 ; gain = 637.270 ; free physical = 401 ; free virtual = 35925
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1494.770; parent = 1290.494; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3166.195; parent = 2192.910; children = 973.285
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -484,41 +484,41 @@ Report Cell Usage:
 |      |Cell        |Count |
 +------+------------+------+
 |1     |blk_mem_gen |     1|
-|2     |LUT1        |  1062|
+|2     |LUT1        |   502|
 |3     |LUT2        |     4|
 |4     |LUT3        |    12|
 |5     |LUT4        |    18|
 |6     |LUT5        |    10|
 |7     |LUT6        |    11|
-|8     |FDCE        |  1159|
+|8     |FDCE        |   599|
 |9     |FDPE        |     1|
-|10    |LDC         |  1040|
+|10    |LDC         |   480|
 +------+------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:19 ; elapsed = 00:00:24 . Memory (MB): peak = 2247.953 ; gain = 660.301 ; free physical = 3103 ; free virtual = 36813
-Synthesis current peak Physical Memory [PSS] (MB): peak = 1509.192; parent = 1304.923; children = 204.332
-Synthesis current peak Virtual Memory [VSS] (MB): peak = 3189.227; parent = 2215.941; children = 973.285
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 2224.922 ; gain = 637.270 ; free physical = 401 ; free virtual = 35925
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1494.770; parent = 1290.494; children = 204.338
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3166.195; parent = 2192.910; children = 973.285
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 0 critical warnings and 1041 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:23 . Memory (MB): peak = 2247.953 ; gain = 504.520 ; free physical = 3156 ; free virtual = 36865
-Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:25 . Memory (MB): peak = 2247.953 ; gain = 660.301 ; free physical = 3155 ; free virtual = 36865
+Synthesis finished with 0 errors, 0 critical warnings and 481 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:15 ; elapsed = 00:00:19 . Memory (MB): peak = 2224.922 ; gain = 481.520 ; free physical = 409 ; free virtual = 35932
+Synthesis Optimization Complete : Time (s): cpu = 00:00:17 ; elapsed = 00:00:21 . Memory (MB): peak = 2224.922 ; gain = 637.270 ; free physical = 409 ; free virtual = 35932
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2247.953 ; gain = 0.000 ; free physical = 3254 ; free virtual = 36964
-INFO: [Netlist 29-17] Analyzing 1040 Unisim elements for replacement
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2224.922 ; gain = 0.000 ; free physical = 449 ; free virtual = 35972
+INFO: [Netlist 29-17] Analyzing 480 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2247.953 ; gain = 0.000 ; free physical = 3216 ; free virtual = 36926
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2224.922 ; gain = 0.000 ; free physical = 429 ; free virtual = 35953
 INFO: [Project 1-111] Unisim Transformation Summary:
-  A total of 1040 instances were transformed.
-  LDC => LDCE: 1040 instances
+  A total of 480 instances were transformed.
+  LDC => LDCE: 480 instances
 
-Synth Design complete, checksum: 46b3e0d8
+Synth Design complete, checksum: 157bbe
 INFO: [Common 17-83] Releasing license: Synthesis
 94 Infos, 102 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:24 ; elapsed = 00:00:28 . Memory (MB): peak = 2247.953 ; gain = 984.926 ; free physical = 3406 ; free virtual = 37116
+synth_design: Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 2224.922 ; gain = 961.895 ; free physical = 638 ; free virtual = 36163
 INFO: [Coretcl 2-1174] Renamed 24 cell refs.
 INFO: [Common 17-1381] The checkpoint '/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.runs/design_1_top_0_0_synth_1/design_1_top_0_0.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file design_1_top_0_0_utilization_synth.rpt -pb design_1_top_0_0_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Sat Dec  5 14:25:44 2026...
+INFO: [Common 17-206] Exiting Vivado at Sat Dec  5 15:22:39 2026...
