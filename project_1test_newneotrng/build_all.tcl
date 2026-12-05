@@ -1,11 +1,11 @@
 set cells_list   {1 3 8 20}
-set inv_list     {3 11 33}
+set inv_list     {5}
 set raw_bit_list {8 16 64 128}
 
 open_project project_1test.xpr
 set out ./bitsteams
 file mkdir $out
-open_bd_design {/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng_biased/project_1test.srcs/sources_1/bd/design_1/design_1.bd}
+open_bd_design {/home/nick/uni/SSS/SSS2_TRNG/project_1test_newneotrng/project_1test.srcs/sources_1/bd/design_1/design_1.bd}
 
 foreach c $cells_list {
   foreach i $inv_list {

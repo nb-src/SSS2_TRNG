@@ -142,7 +142,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:c35e1307</spirit:value>
+            <spirit:value>9:02eaf699</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -156,11 +156,11 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>GENtimestamp</spirit:name>
-            <spirit:value>Sat Dec 05 12:50:34 UTC 2026</spirit:value>
+            <spirit:value>Sat Dec 05 14:17:23 UTC 2026</spirit:value>
           </spirit:parameter>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:c35e1307</spirit:value>
+            <spirit:value>9:02eaf699</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -176,11 +176,11 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>GENtimestamp</spirit:name>
-            <spirit:value>Sat Dec 05 12:50:34 UTC 2026</spirit:value>
+            <spirit:value>Sat Dec 05 14:17:23 UTC 2026</spirit:value>
           </spirit:parameter>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:c35e1307</spirit:value>
+            <spirit:value>9:02eaf699</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -192,7 +192,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:a8f66be4</spirit:value>
+            <spirit:value>9:66e37d44</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -208,11 +208,11 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>GENtimestamp</spirit:name>
-            <spirit:value>Sat Dec 05 12:50:34 UTC 2026</spirit:value>
+            <spirit:value>Sat Dec 05 14:17:23 UTC 2026</spirit:value>
           </spirit:parameter>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:a8f66be4</spirit:value>
+            <spirit:value>9:66e37d44</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -226,11 +226,11 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>GENtimestamp</spirit:name>
-            <spirit:value>Sat Dec 05 12:51:14 UTC 2026</spirit:value>
+            <spirit:value>Sat Dec 05 14:18:02 UTC 2026</spirit:value>
           </spirit:parameter>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:c35e1307</spirit:value>
+            <spirit:value>9:02eaf699</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -405,7 +405,7 @@
       <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>NUM_INV_START</spirit:name>
         <spirit:displayName>Num Inv Start</spirit:displayName>
-        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.NUM_INV_START">11</spirit:value>
+        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.NUM_INV_START">5</spirit:value>
       </spirit:modelParameter>
       <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>SIM_MODE</spirit:name>
@@ -415,7 +415,7 @@
       <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>NUM_RAW_BITS</spirit:name>
         <spirit:displayName>Num Raw Bits</spirit:displayName>
-        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.NUM_RAW_BITS">16</spirit:value>
+        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.NUM_RAW_BITS">128</spirit:value>
       </spirit:modelParameter>
     </spirit:modelParameters>
   </spirit:model>
@@ -493,7 +493,7 @@
     <spirit:parameter>
       <spirit:name>NUM_INV_START</spirit:name>
       <spirit:displayName>Num Inv Start</spirit:displayName>
-      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.NUM_INV_START">11</spirit:value>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.NUM_INV_START">5</spirit:value>
     </spirit:parameter>
     <spirit:parameter>
       <spirit:name>SIM_MODE</spirit:name>
@@ -503,7 +503,7 @@
     <spirit:parameter>
       <spirit:name>NUM_RAW_BITS</spirit:name>
       <spirit:displayName>Num Raw Bits</spirit:displayName>
-      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.NUM_RAW_BITS">16</spirit:value>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.NUM_RAW_BITS">128</spirit:value>
     </spirit:parameter>
     <spirit:parameter>
       <spirit:name>Component_Name</spirit:name>

@@ -2102,10 +2102,10 @@
             "value": "20"
           },
           "NUM_INV_START": {
-            "value": "11"
+            "value": "5"
           },
           "NUM_RAW_BITS": {
-            "value": "16"
+            "value": "128"
           }
         },
         "reference_info": {

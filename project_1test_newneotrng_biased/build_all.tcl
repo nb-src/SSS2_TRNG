@@ -1,5 +1,5 @@
 set cells_list   {1 3 8 20}
-set inv_list     {3 11 33}
+set inv_list     {5}
 set raw_bit_list {8 16 64 128}
 
 open_project project_1test.xpr
