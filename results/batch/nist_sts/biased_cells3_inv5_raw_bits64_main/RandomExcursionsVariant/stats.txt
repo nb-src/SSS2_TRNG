@@ -1,0 +1,1704 @@
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 102
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 692
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  568; p-value = 0.418857
+SUCCESS		(x = -8) Total visits =  555; p-value = 0.341686
+SUCCESS		(x = -7) Total visits =  523; p-value = 0.207694
+SUCCESS		(x = -6) Total visits =  550; p-value = 0.249788
+SUCCESS		(x = -5) Total visits =  591; p-value = 0.365484
+SUCCESS		(x = -4) Total visits =  601; p-value = 0.355207
+SUCCESS		(x = -3) Total visits =  626; p-value = 0.427546
+SUCCESS		(x = -2) Total visits =  663; p-value = 0.652668
+SUCCESS		(x = -1) Total visits =  695; p-value = 0.935728
+SUCCESS		(x =  1) Total visits =  671; p-value = 0.572425
+SUCCESS		(x =  2) Total visits =  662; p-value = 0.641517
+SUCCESS		(x =  3) Total visits =  656; p-value = 0.665187
+SUCCESS		(x =  4) Total visits =  667; p-value = 0.799500
+SUCCESS		(x =  5) Total visits =  714; p-value = 0.843733
+SUCCESS		(x =  6) Total visits =  769; p-value = 0.532588
+SUCCESS		(x =  7) Total visits =  794; p-value = 0.446996
+SUCCESS		(x =  8) Total visits =  803; p-value = 0.441070
+SUCCESS		(x =  9) Total visits =  800; p-value = 0.481374
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 45
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 231
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 817
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  617; p-value = 0.230141
+SUCCESS		(x = -8) Total visits =  611; p-value = 0.188235
+SUCCESS		(x = -7) Total visits =  647; p-value = 0.243449
+SUCCESS		(x = -6) Total visits =  686; p-value = 0.328509
+SUCCESS		(x = -5) Total visits =  711; p-value = 0.382067
+SUCCESS		(x = -4) Total visits =  757; p-value = 0.574786
+SUCCESS		(x = -3) Total visits =  766; p-value = 0.572595
+SUCCESS		(x = -2) Total visits =  738; p-value = 0.259176
+SUCCESS		(x = -1) Total visits =  773; p-value = 0.276376
+SUCCESS		(x =  1) Total visits =  774; p-value = 0.287439
+SUCCESS		(x =  2) Total visits =  702; p-value = 0.100482
+SUCCESS		(x =  3) Total visits =  679; p-value = 0.126823
+SUCCESS		(x =  4) Total visits =  715; p-value = 0.340221
+SUCCESS		(x =  5) Total visits =  702; p-value = 0.342971
+SUCCESS		(x =  6) Total visits =  631; p-value = 0.165331
+SUCCESS		(x =  7) Total visits =  605; p-value = 0.145785
+SUCCESS		(x =  8) Total visits =  601; p-value = 0.167682
+SUCCESS		(x =  9) Total visits =  584; p-value = 0.162115
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 123
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 32
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 1024
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits = 1011; p-value = 0.944455
+SUCCESS		(x = -8) Total visits = 1038; p-value = 0.936336
+SUCCESS		(x = -7) Total visits = 1009; p-value = 0.926754
+SUCCESS		(x = -6) Total visits =  979; p-value = 0.764319
+SUCCESS		(x = -5) Total visits =  924; p-value = 0.461384
+SUCCESS		(x = -4) Total visits =  890; p-value = 0.263073
+SUCCESS		(x = -3) Total visits =  908; p-value = 0.251660
+SUCCESS		(x = -2) Total visits =  959; p-value = 0.406961
+SUCCESS		(x = -1) Total visits = 1005; p-value = 0.674599
+SUCCESS		(x =  1) Total visits = 1022; p-value = 0.964750
+SUCCESS		(x =  2) Total visits =  989; p-value = 0.655221
+SUCCESS		(x =  3) Total visits = 1039; p-value = 0.882160
+SUCCESS		(x =  4) Total visits = 1091; p-value = 0.575767
+SUCCESS		(x =  5) Total visits = 1128; p-value = 0.443657
+SUCCESS		(x =  6) Total visits = 1119; p-value = 0.526773
+SUCCESS		(x =  7) Total visits = 1050; p-value = 0.873398
+SUCCESS		(x =  8) Total visits = 1013; p-value = 0.949958
+SUCCESS		(x =  9) Total visits =  959; p-value = 0.727572
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 722
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  822; p-value = 0.523310
+SUCCESS		(x = -8) Total visits =  830; p-value = 0.463053
+SUCCESS		(x = -7) Total visits =  795; p-value = 0.594169
+SUCCESS		(x = -6) Total visits =  755; p-value = 0.793446
+SUCCESS		(x = -5) Total visits =  737; p-value = 0.895317
+SUCCESS		(x = -4) Total visits =  716; p-value = 0.952412
+SUCCESS		(x = -3) Total visits =  718; p-value = 0.962453
+SUCCESS		(x = -2) Total visits =  731; p-value = 0.891236
+SUCCESS		(x = -1) Total visits =  743; p-value = 0.580516
+SUCCESS		(x =  1) Total visits =  738; p-value = 0.673717
+SUCCESS		(x =  2) Total visits =  746; p-value = 0.715378
+SUCCESS		(x =  3) Total visits =  728; p-value = 0.943706
+SUCCESS		(x =  4) Total visits =  698; p-value = 0.811327
+SUCCESS		(x =  5) Total visits =  692; p-value = 0.792429
+SUCCESS		(x =  6) Total visits =  705; p-value = 0.892701
+SUCCESS		(x =  7) Total visits =  699; p-value = 0.866686
+SUCCESS		(x =  8) Total visits =  687; p-value = 0.812025
+SUCCESS		(x =  9) Total visits =  655; p-value = 0.668922
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 921
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  741; p-value = 0.309062
+SUCCESS		(x = -8) Total visits =  760; p-value = 0.332755
+SUCCESS		(x = -7) Total visits =  762; p-value = 0.304186
+SUCCESS		(x = -6) Total visits =  775; p-value = 0.305043
+SUCCESS		(x = -5) Total visits =  743; p-value = 0.166829
+SUCCESS		(x = -4) Total visits =  732; p-value = 0.096025
+SUCCESS		(x = -3) Total visits =  775; p-value = 0.128177
+SUCCESS		(x = -2) Total visits =  853; p-value = 0.360322
+SUCCESS		(x = -1) Total visits =  937; p-value = 0.709298
+SUCCESS		(x =  1) Total visits =  889; p-value = 0.455910
+SUCCESS		(x =  2) Total visits =  923; p-value = 0.978536
+SUCCESS		(x =  3) Total visits =  963; p-value = 0.661645
+SUCCESS		(x =  4) Total visits =  959; p-value = 0.737890
+SUCCESS		(x =  5) Total visits =  948; p-value = 0.833902
+SUCCESS		(x =  6) Total visits =  929; p-value = 0.955181
+SUCCESS		(x =  7) Total visits =  896; p-value = 0.871655
+SUCCESS		(x =  8) Total visits =  895; p-value = 0.875705
+SUCCESS		(x =  9) Total visits =  839; p-value = 0.643086
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 76
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 16
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 795
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  573; p-value = 0.176920
+SUCCESS		(x = -8) Total visits =  578; p-value = 0.159984
+SUCCESS		(x = -7) Total visits =  573; p-value = 0.122558
+SUCCESS		(x = -6) Total visits =  576; p-value = 0.097730
+SUCCESS		(x = -5) Total visits =  614; p-value = 0.130262
+SUCCESS		(x = -4) Total visits =  642; p-value = 0.146988
+SUCCESS		(x = -3) Total visits =  657; p-value = 0.121687
+SUCCESS		(x = -2) Total visits =  724; p-value = 0.303943
+SUCCESS		(x = -1) Total visits =  784; p-value = 0.782653
+SUCCESS		(x =  1) Total visits =  801; p-value = 0.880393
+SUCCESS		(x =  2) Total visits =  824; p-value = 0.674563
+SUCCESS		(x =  3) Total visits =  877; p-value = 0.357747
+SUCCESS		(x =  4) Total visits =  931; p-value = 0.197358
+SUCCESS		(x =  5) Total visits =  976; p-value = 0.130262
+SUCCESS		(x =  6) Total visits = 1058; p-value = 0.046739
+SUCCESS		(x =  7) Total visits = 1143; p-value = 0.015498
+SUCCESS		(x =  8) Total visits = 1173; p-value = 0.014380
+SUCCESS		(x =  9) Total visits = 1197; p-value = 0.014480
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 530
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  472; p-value = 0.665693
+SUCCESS		(x = -8) Total visits =  452; p-value = 0.536193
+SUCCESS		(x = -7) Total visits =  435; p-value = 0.418354
+SUCCESS		(x = -6) Total visits =  452; p-value = 0.470082
+SUCCESS		(x = -5) Total visits =  458; p-value = 0.461029
+SUCCESS		(x = -4) Total visits =  466; p-value = 0.457493
+SUCCESS		(x = -3) Total visits =  475; p-value = 0.449959
+SUCCESS		(x = -2) Total visits =  451; p-value = 0.161238
+SUCCESS		(x = -1) Total visits =  490; p-value = 0.219225
+SUCCESS		(x =  1) Total visits =  519; p-value = 0.735467
+SUCCESS		(x =  2) Total visits =  480; p-value = 0.375263
+SUCCESS		(x =  3) Total visits =  453; p-value = 0.290203
+SUCCESS		(x =  4) Total visits =  480; p-value = 0.561608
+SUCCESS		(x =  5) Total visits =  496; p-value = 0.727765
+SUCCESS		(x =  6) Total visits =  486; p-value = 0.683657
+SUCCESS		(x =  7) Total visits =  487; p-value = 0.714137
+SUCCESS		(x =  8) Total visits =  492; p-value = 0.763140
+SUCCESS		(x =  9) Total visits =  462; p-value = 0.612463
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 493
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 49
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 2
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 102
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 338
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 39
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 410
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 318
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 1207
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits = 1309; p-value = 0.614607
+SUCCESS		(x = -8) Total visits = 1290; p-value = 0.662708
+SUCCESS		(x = -7) Total visits = 1276; p-value = 0.696905
+SUCCESS		(x = -6) Total visits = 1238; p-value = 0.849123
+SUCCESS		(x = -5) Total visits = 1288; p-value = 0.582639
+SUCCESS		(x = -4) Total visits = 1332; p-value = 0.336253
+SUCCESS		(x = -3) Total visits = 1302; p-value = 0.387199
+SUCCESS		(x = -2) Total visits = 1310; p-value = 0.226148
+SUCCESS		(x = -1) Total visits = 1308; p-value = 0.039815
+SUCCESS		(x =  1) Total visits = 1142; p-value = 0.185851
+SUCCESS		(x =  2) Total visits = 1146; p-value = 0.473495
+SUCCESS		(x =  3) Total visits = 1128; p-value = 0.472095
+SUCCESS		(x =  4) Total visits = 1092; p-value = 0.376336
+SUCCESS		(x =  5) Total visits = 1038; p-value = 0.251563
+SUCCESS		(x =  6) Total visits =  984; p-value = 0.171160
+SUCCESS		(x =  7) Total visits =  973; p-value = 0.186529
+SUCCESS		(x =  8) Total visits =  949; p-value = 0.175153
+SUCCESS		(x =  9) Total visits =  903; p-value = 0.133445
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 666
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  483; p-value = 0.223941
+SUCCESS		(x = -8) Total visits =  548; p-value = 0.403828
+SUCCESS		(x = -7) Total visits =  644; p-value = 0.867224
+SUCCESS		(x = -6) Total visits =  659; p-value = 0.953884
+SUCCESS		(x = -5) Total visits =  636; p-value = 0.784086
+SUCCESS		(x = -4) Total visits =  647; p-value = 0.844010
+SUCCESS		(x = -3) Total visits =  664; p-value = 0.980448
+SUCCESS		(x = -2) Total visits =  727; p-value = 0.334556
+SUCCESS		(x = -1) Total visits =  725; p-value = 0.105967
+SUCCESS		(x =  1) Total visits =  675; p-value = 0.805219
+SUCCESS		(x =  2) Total visits =  685; p-value = 0.763745
+SUCCESS		(x =  3) Total visits =  661; p-value = 0.951146
+SUCCESS		(x =  4) Total visits =  658; p-value = 0.933971
+SUCCESS		(x =  5) Total visits =  661; p-value = 0.963576
+SUCCESS		(x =  6) Total visits =  668; p-value = 0.986817
+SUCCESS		(x =  7) Total visits =  690; p-value = 0.855281
+SUCCESS		(x =  8) Total visits =  675; p-value = 0.949232
+SUCCESS		(x =  9) Total visits =  655; p-value = 0.941727
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 297
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 594
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  709; p-value = 0.418390
+SUCCESS		(x = -8) Total visits =  726; p-value = 0.322748
+SUCCESS		(x = -7) Total visits =  692; p-value = 0.430357
+SUCCESS		(x = -6) Total visits =  696; p-value = 0.372249
+SUCCESS		(x = -5) Total visits =  716; p-value = 0.238056
+SUCCESS		(x = -4) Total visits =  740; p-value = 0.109373
+SUCCESS		(x = -3) Total visits =  753; p-value = 0.039111
+SUCCESS		(x = -2) Total visits =  712; p-value = 0.048090
+SUCCESS		(x = -1) Total visits =  635; p-value = 0.234231
+SUCCESS		(x =  1) Total visits =  595; p-value = 0.976854
+SUCCESS		(x =  2) Total visits =  619; p-value = 0.675387
+SUCCESS		(x =  3) Total visits =  618; p-value = 0.755497
+SUCCESS		(x =  4) Total visits =  555; p-value = 0.668892
+SUCCESS		(x =  5) Total visits =  511; p-value = 0.422153
+SUCCESS		(x =  6) Total visits =  482; p-value = 0.327212
+SUCCESS		(x =  7) Total visits =  451; p-value = 0.249862
+SUCCESS		(x =  8) Total visits =  458; p-value = 0.308302
+SUCCESS		(x =  9) Total visits =  509; p-value = 0.549762
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 1104
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  954; p-value = 0.438798
+SUCCESS		(x = -8) Total visits =  939; p-value = 0.364593
+SUCCESS		(x = -7) Total visits = 1008; p-value = 0.570965
+SUCCESS		(x = -6) Total visits = 1050; p-value = 0.728970
+SUCCESS		(x = -5) Total visits = 1106; p-value = 0.988680
+SUCCESS		(x = -4) Total visits = 1206; p-value = 0.411960
+SUCCESS		(x = -3) Total visits = 1166; p-value = 0.555140
+SUCCESS		(x = -2) Total visits = 1116; p-value = 0.882783
+SUCCESS		(x = -1) Total visits = 1129; p-value = 0.594702
+SUCCESS		(x =  1) Total visits = 1037; p-value = 0.153910
+SUCCESS		(x =  2) Total visits =  989; p-value = 0.157660
+SUCCESS		(x =  3) Total visits =  966; p-value = 0.189051
+SUCCESS		(x =  4) Total visits =  941; p-value = 0.189821
+SUCCESS		(x =  5) Total visits =  913; p-value = 0.175444
+SUCCESS		(x =  6) Total visits =  898; p-value = 0.186229
+SUCCESS		(x =  7) Total visits =  934; p-value = 0.315664
+SUCCESS		(x =  8) Total visits =  949; p-value = 0.394381
+SUCCESS		(x =  9) Total visits =  960; p-value = 0.457327
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 431
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 434
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 1764
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+FAILURE		(x = -9) Total visits = 2447; p-value = 0.005289
+SUCCESS		(x = -8) Total visits = 2291; p-value = 0.021971
+SUCCESS		(x = -7) Total visits = 2237; p-value = 0.027200
+FAILURE		(x = -6) Total visits = 2278; p-value = 0.009076
+SUCCESS		(x = -5) Total visits = 2136; p-value = 0.036830
+SUCCESS		(x = -4) Total visits = 1989; p-value = 0.152213
+SUCCESS		(x = -3) Total visits = 1968; p-value = 0.124547
+SUCCESS		(x = -2) Total visits = 1885; p-value = 0.239537
+SUCCESS		(x = -1) Total visits = 1789; p-value = 0.673830
+SUCCESS		(x =  1) Total visits = 1745; p-value = 0.749058
+SUCCESS		(x =  2) Total visits = 1653; p-value = 0.280614
+SUCCESS		(x =  3) Total visits = 1552; p-value = 0.110445
+SUCCESS		(x =  4) Total visits = 1453; p-value = 0.047815
+SUCCESS		(x =  5) Total visits = 1385; p-value = 0.033426
+SUCCESS		(x =  6) Total visits = 1428; p-value = 0.088082
+SUCCESS		(x =  7) Total visits = 1513; p-value = 0.241186
+SUCCESS		(x =  8) Total visits = 1557; p-value = 0.368211
+SUCCESS		(x =  9) Total visits = 1546; p-value = 0.373380
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 1271
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits = 1155; p-value = 0.576834
+SUCCESS		(x = -8) Total visits = 1101; p-value = 0.383976
+SUCCESS		(x = -7) Total visits = 1095; p-value = 0.332958
+SUCCESS		(x = -6) Total visits = 1140; p-value = 0.433388
+SUCCESS		(x = -5) Total visits = 1238; p-value = 0.827293
+SUCCESS		(x = -4) Total visits = 1359; p-value = 0.509447
+SUCCESS		(x = -3) Total visits = 1422; p-value = 0.180447
+SUCCESS		(x = -2) Total visits = 1440; p-value = 0.052959
+SUCCESS		(x = -1) Total visits = 1398; p-value = 0.011771
+FAILURE		(x =  1) Total visits = 1141; p-value = 0.009925
+SUCCESS		(x =  2) Total visits = 1109; p-value = 0.063582
+SUCCESS		(x =  3) Total visits = 1098; p-value = 0.124901
+SUCCESS		(x =  4) Total visits = 1071; p-value = 0.133792
+SUCCESS		(x =  5) Total visits = 1073; p-value = 0.190517
+SUCCESS		(x =  6) Total visits = 1006; p-value = 0.113022
+SUCCESS		(x =  7) Total visits =  909; p-value = 0.046442
+SUCCESS		(x =  8) Total visits =  902; p-value = 0.058798
+SUCCESS		(x =  9) Total visits =  909; p-value = 0.081615
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 362
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 135
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 48
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 142
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 127
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 264
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 188
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 268
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 979
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits = 1440; p-value = 0.011511
+SUCCESS		(x = -8) Total visits = 1401; p-value = 0.013801
+SUCCESS		(x = -7) Total visits = 1314; p-value = 0.035751
+SUCCESS		(x = -6) Total visits = 1216; p-value = 0.106332
+SUCCESS		(x = -5) Total visits = 1197; p-value = 0.100546
+SUCCESS		(x = -4) Total visits = 1134; p-value = 0.185515
+SUCCESS		(x = -3) Total visits = 1087; p-value = 0.275043
+SUCCESS		(x = -2) Total visits = 1052; p-value = 0.340854
+SUCCESS		(x = -1) Total visits = 1008; p-value = 0.512225
+SUCCESS		(x =  1) Total visits =  988; p-value = 0.838828
+SUCCESS		(x =  2) Total visits =  987; p-value = 0.916867
+SUCCESS		(x =  3) Total visits =  959; p-value = 0.839812
+SUCCESS		(x =  4) Total visits =  985; p-value = 0.959126
+SUCCESS		(x =  5) Total visits =  987; p-value = 0.951945
+SUCCESS		(x =  6) Total visits =  941; p-value = 0.795690
+SUCCESS		(x =  7) Total visits =  962; p-value = 0.915143
+SUCCESS		(x =  8) Total visits =  960; p-value = 0.911722
+SUCCESS		(x =  9) Total visits =  869; p-value = 0.546560
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 479
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 133
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 606
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  633; p-value = 0.850799
+SUCCESS		(x = -8) Total visits =  592; p-value = 0.917303
+SUCCESS		(x = -7) Total visits =  589; p-value = 0.892269
+SUCCESS		(x = -6) Total visits =  604; p-value = 0.986180
+SUCCESS		(x = -5) Total visits =  629; p-value = 0.825700
+SUCCESS		(x = -4) Total visits =  634; p-value = 0.761136
+SUCCESS		(x = -3) Total visits =  627; p-value = 0.787342
+SUCCESS		(x = -2) Total visits =  628; p-value = 0.715226
+SUCCESS		(x = -1) Total visits =  614; p-value = 0.818252
+SUCCESS		(x =  1) Total visits =  575; p-value = 0.373223
+SUCCESS		(x =  2) Total visits =  539; p-value = 0.266515
+SUCCESS		(x =  3) Total visits =  525; p-value = 0.298100
+SUCCESS		(x =  4) Total visits =  479; p-value = 0.167954
+SUCCESS		(x =  5) Total visits =  452; p-value = 0.140344
+SUCCESS		(x =  6) Total visits =  460; p-value = 0.206065
+SUCCESS		(x =  7) Total visits =  502; p-value = 0.407368
+SUCCESS		(x =  8) Total visits =  549; p-value = 0.672482
+SUCCESS		(x =  9) Total visits =  567; p-value = 0.785853
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 270
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 173
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 335
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 571
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  404; p-value = 0.230700
+SUCCESS		(x = -8) Total visits =  426; p-value = 0.267917
+SUCCESS		(x = -7) Total visits =  452; p-value = 0.328739
+SUCCESS		(x = -6) Total visits =  473; p-value = 0.381915
+SUCCESS		(x = -5) Total visits =  466; p-value = 0.300341
+SUCCESS		(x = -4) Total visits =  478; p-value = 0.298265
+SUCCESS		(x = -3) Total visits =  558; p-value = 0.863407
+SUCCESS		(x = -2) Total visits =  607; p-value = 0.538523
+SUCCESS		(x = -1) Total visits =  595; p-value = 0.477583
+SUCCESS		(x =  1) Total visits =  594; p-value = 0.496122
+SUCCESS		(x =  2) Total visits =  621; p-value = 0.392976
+SUCCESS		(x =  3) Total visits =  656; p-value = 0.260646
+SUCCESS		(x =  4) Total visits =  685; p-value = 0.202296
+SUCCESS		(x =  5) Total visits =  644; p-value = 0.471488
+SUCCESS		(x =  6) Total visits =  576; p-value = 0.964417
+SUCCESS		(x =  7) Total visits =  581; p-value = 0.934589
+SUCCESS		(x =  8) Total visits =  632; p-value = 0.641165
+SUCCESS		(x =  9) Total visits =  645; p-value = 0.595351
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 292
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 19
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 376
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 595
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  660; p-value = 0.647672
+SUCCESS		(x = -8) Total visits =  660; p-value = 0.626604
+SUCCESS		(x = -7) Total visits =  660; p-value = 0.601254
+SUCCESS		(x = -6) Total visits =  640; p-value = 0.694085
+SUCCESS		(x = -5) Total visits =  631; p-value = 0.727943
+SUCCESS		(x = -4) Total visits =  651; p-value = 0.539498
+SUCCESS		(x = -3) Total visits =  635; p-value = 0.604066
+SUCCESS		(x = -2) Total visits =  564; p-value = 0.603877
+SUCCESS		(x = -1) Total visits =  567; p-value = 0.416976
+SUCCESS		(x =  1) Total visits =  591; p-value = 0.907689
+SUCCESS		(x =  2) Total visits =  606; p-value = 0.853933
+SUCCESS		(x =  3) Total visits =  601; p-value = 0.938000
+SUCCESS		(x =  4) Total visits =  589; p-value = 0.947585
+SUCCESS		(x =  5) Total visits =  611; p-value = 0.877132
+SUCCESS		(x =  6) Total visits =  604; p-value = 0.937300
+SUCCESS		(x =  7) Total visits =  544; p-value = 0.681777
+SUCCESS		(x =  8) Total visits =  529; p-value = 0.621308
+SUCCESS		(x =  9) Total visits =  492; p-value = 0.468963
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 266
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 206
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 192
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 1736
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits = 1440; p-value = 0.223085
+SUCCESS		(x = -8) Total visits = 1495; p-value = 0.290949
+SUCCESS		(x = -7) Total visits = 1537; p-value = 0.348923
+SUCCESS		(x = -6) Total visits = 1466; p-value = 0.167099
+SUCCESS		(x = -5) Total visits = 1421; p-value = 0.074755
+SUCCESS		(x = -4) Total visits = 1410; p-value = 0.036517
+SUCCESS		(x = -3) Total visits = 1457; p-value = 0.034215
+SUCCESS		(x = -2) Total visits = 1525; p-value = 0.038693
+SUCCESS		(x = -1) Total visits = 1637; p-value = 0.092930
+SUCCESS		(x =  1) Total visits = 1755; p-value = 0.747111
+SUCCESS		(x =  2) Total visits = 1717; p-value = 0.852314
+SUCCESS		(x =  3) Total visits = 1619; p-value = 0.374543
+SUCCESS		(x =  4) Total visits = 1527; p-value = 0.180042
+SUCCESS		(x =  5) Total visits = 1444; p-value = 0.098564
+SUCCESS		(x =  6) Total visits = 1406; p-value = 0.091295
+SUCCESS		(x =  7) Total visits = 1404; p-value = 0.118122
+SUCCESS		(x =  8) Total visits = 1378; p-value = 0.116711
+SUCCESS		(x =  9) Total visits = 1355; p-value = 0.116827
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 242
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 236
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 217
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 688
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  641; p-value = 0.758614
+SUCCESS		(x = -8) Total visits =  673; p-value = 0.916845
+SUCCESS		(x = -7) Total visits =  706; p-value = 0.892941
+SUCCESS		(x = -6) Total visits =  722; p-value = 0.782272
+SUCCESS		(x = -5) Total visits =  716; p-value = 0.801343
+SUCCESS		(x = -4) Total visits =  718; p-value = 0.759850
+SUCCESS		(x = -3) Total visits =  704; p-value = 0.847040
+SUCCESS		(x = -2) Total visits =  729; p-value = 0.523384
+SUCCESS		(x = -1) Total visits =  752; p-value = 0.084469
+SUCCESS		(x =  1) Total visits =  684; p-value = 0.914128
+SUCCESS		(x =  2) Total visits =  717; p-value = 0.651726
+SUCCESS		(x =  3) Total visits =  716; p-value = 0.735687
+SUCCESS		(x =  4) Total visits =  739; p-value = 0.603307
+SUCCESS		(x =  5) Total visits =  723; p-value = 0.753132
+SUCCESS		(x =  6) Total visits =  716; p-value = 0.819965
+SUCCESS		(x =  7) Total visits =  751; p-value = 0.637611
+SUCCESS		(x =  8) Total visits =  763; p-value = 0.601640
+SUCCESS		(x =  9) Total visits =  751; p-value = 0.680402
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 531
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  294; p-value = 0.077757
+SUCCESS		(x = -8) Total visits =  378; p-value = 0.225426
+SUCCESS		(x = -7) Total visits =  450; p-value = 0.490592
+SUCCESS		(x = -6) Total visits =  518; p-value = 0.904263
+SUCCESS		(x = -5) Total visits =  571; p-value = 0.682434
+SUCCESS		(x = -4) Total visits =  591; p-value = 0.486498
+SUCCESS		(x = -3) Total visits =  605; p-value = 0.309862
+SUCCESS		(x = -2) Total visits =  583; p-value = 0.356917
+SUCCESS		(x = -1) Total visits =  556; p-value = 0.442995
+SUCCESS		(x =  1) Total visits =  515; p-value = 0.623445
+SUCCESS		(x =  2) Total visits =  507; p-value = 0.670694
+SUCCESS		(x =  3) Total visits =  491; p-value = 0.583057
+SUCCESS		(x =  4) Total visits =  476; p-value = 0.523540
+SUCCESS		(x =  5) Total visits =  494; p-value = 0.705090
+SUCCESS		(x =  6) Total visits =  506; p-value = 0.817079
+SUCCESS		(x =  7) Total visits =  467; p-value = 0.585970
+SUCCESS		(x =  8) Total visits =  414; p-value = 0.353928
+SUCCESS		(x =  9) Total visits =  380; p-value = 0.261097
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 40
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 19
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 427
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 223
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 184
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 945
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits = 1025; p-value = 0.655375
+SUCCESS		(x = -8) Total visits = 1103; p-value = 0.348047
+SUCCESS		(x = -7) Total visits = 1216; p-value = 0.083829
+SUCCESS		(x = -6) Total visits = 1226; p-value = 0.051313
+SUCCESS		(x = -5) Total visits = 1137; p-value = 0.140983
+SUCCESS		(x = -4) Total visits = 1028; p-value = 0.470539
+SUCCESS		(x = -3) Total visits =  995; p-value = 0.607011
+SUCCESS		(x = -2) Total visits = 1044; p-value = 0.188593
+SUCCESS		(x = -1) Total visits = 1036; p-value = 0.036331
+SUCCESS		(x =  1) Total visits =  927; p-value = 0.678845
+SUCCESS		(x =  2) Total visits = 1017; p-value = 0.338980
+SUCCESS		(x =  3) Total visits = 1070; p-value = 0.198491
+SUCCESS		(x =  4) Total visits = 1056; p-value = 0.334527
+SUCCESS		(x =  5) Total visits = 1084; p-value = 0.286529
+SUCCESS		(x =  6) Total visits = 1114; p-value = 0.241163
+SUCCESS		(x =  7) Total visits = 1097; p-value = 0.332192
+SUCCESS		(x =  8) Total visits = 1061; p-value = 0.490861
+SUCCESS		(x =  9) Total visits = 1014; p-value = 0.700281
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 552
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  504; p-value = 0.726058
+SUCCESS		(x = -8) Total visits =  523; p-value = 0.821703
+SUCCESS		(x = -7) Total visits =  560; p-value = 0.946758
+SUCCESS		(x = -6) Total visits =  563; p-value = 0.920488
+SUCCESS		(x = -5) Total visits =  590; p-value = 0.703039
+SUCCESS		(x = -4) Total visits =  613; p-value = 0.487746
+SUCCESS		(x = -3) Total visits =  596; p-value = 0.553703
+SUCCESS		(x = -2) Total visits =  570; p-value = 0.754454
+SUCCESS		(x = -1) Total visits =  544; p-value = 0.809732
+SUCCESS		(x =  1) Total visits =  562; p-value = 0.763441
+SUCCESS		(x =  2) Total visits =  587; p-value = 0.543077
+SUCCESS		(x =  3) Total visits =  592; p-value = 0.590313
+SUCCESS		(x =  4) Total visits =  544; p-value = 0.927490
+SUCCESS		(x =  5) Total visits =  533; p-value = 0.848830
+SUCCESS		(x =  6) Total visits =  533; p-value = 0.863112
+SUCCESS		(x =  7) Total visits =  530; p-value = 0.854296
+SUCCESS		(x =  8) Total visits =  567; p-value = 0.907206
+SUCCESS		(x =  9) Total visits =  594; p-value = 0.759165
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 178
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 14
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 790
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  783; p-value = 0.965931
+SUCCESS		(x = -8) Total visits =  788; p-value = 0.989635
+SUCCESS		(x = -7) Total visits =  820; p-value = 0.834195
+SUCCESS		(x = -6) Total visits =  874; p-value = 0.524015
+SUCCESS		(x = -5) Total visits =  838; p-value = 0.687299
+SUCCESS		(x = -4) Total visits =  769; p-value = 0.841728
+SUCCESS		(x = -3) Total visits =  764; p-value = 0.769887
+SUCCESS		(x = -2) Total visits =  785; p-value = 0.942105
+SUCCESS		(x = -1) Total visits =  776; p-value = 0.724682
+SUCCESS		(x =  1) Total visits =  797; p-value = 0.860212
+SUCCESS		(x =  2) Total visits =  791; p-value = 0.988411
+SUCCESS		(x =  3) Total visits =  824; p-value = 0.702068
+SUCCESS		(x =  4) Total visits =  845; p-value = 0.600988
+SUCCESS		(x =  5) Total visits =  848; p-value = 0.626696
+SUCCESS		(x =  6) Total visits =  866; p-value = 0.564287
+SUCCESS		(x =  7) Total visits =  872; p-value = 0.567217
+SUCCESS		(x =  8) Total visits =  910; p-value = 0.435695
+SUCCESS		(x =  9) Total visits =  941; p-value = 0.356868
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 956
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  530; p-value = 0.018134
+SUCCESS		(x = -8) Total visits =  605; p-value = 0.038209
+SUCCESS		(x = -7) Total visits =  664; p-value = 0.064010
+SUCCESS		(x = -6) Total visits =  713; p-value = 0.093820
+SUCCESS		(x = -5) Total visits =  736; p-value = 0.093524
+SUCCESS		(x = -4) Total visits =  724; p-value = 0.044923
+SUCCESS		(x = -3) Total visits =  754; p-value = 0.038832
+SUCCESS		(x = -2) Total visits =  884; p-value = 0.341774
+SUCCESS		(x = -1) Total visits =  943; p-value = 0.766235
+SUCCESS		(x =  1) Total visits =  981; p-value = 0.567500
+SUCCESS		(x =  2) Total visits =  967; p-value = 0.884521
+SUCCESS		(x =  3) Total visits = 1000; p-value = 0.652702
+SUCCESS		(x =  4) Total visits = 1068; p-value = 0.332989
+SUCCESS		(x =  5) Total visits = 1127; p-value = 0.192384
+SUCCESS		(x =  6) Total visits = 1190; p-value = 0.106631
+SUCCESS		(x =  7) Total visits = 1281; p-value = 0.039262
+SUCCESS		(x =  8) Total visits = 1336; p-value = 0.024842
+SUCCESS		(x =  9) Total visits = 1334; p-value = 0.036026
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 830
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  673; p-value = 0.350000
+SUCCESS		(x = -8) Total visits =  673; p-value = 0.319762
+SUCCESS		(x = -7) Total visits =  718; p-value = 0.445811
+SUCCESS		(x = -6) Total visits =  744; p-value = 0.524499
+SUCCESS		(x = -5) Total visits =  743; p-value = 0.476603
+SUCCESS		(x = -4) Total visits =  712; p-value = 0.273666
+SUCCESS		(x = -3) Total visits =  718; p-value = 0.218937
+SUCCESS		(x = -2) Total visits =  727; p-value = 0.144410
+SUCCESS		(x = -1) Total visits =  784; p-value = 0.258887
+SUCCESS		(x =  1) Total visits =  859; p-value = 0.476603
+SUCCESS		(x =  2) Total visits =  883; p-value = 0.452631
+SUCCESS		(x =  3) Total visits =  816; p-value = 0.877870
+SUCCESS		(x =  4) Total visits =  795; p-value = 0.745418
+SUCCESS		(x =  5) Total visits =  793; p-value = 0.762111
+SUCCESS		(x =  6) Total visits =  800; p-value = 0.824307
+SUCCESS		(x =  7) Total visits =  812; p-value = 0.902478
+SUCCESS		(x =  8) Total visits =  789; p-value = 0.794997
+SUCCESS		(x =  9) Total visits =  739; p-value = 0.588022
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 598
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  540; p-value = 0.684184
+SUCCESS		(x = -8) Total visits =  510; p-value = 0.511175
+SUCCESS		(x = -7) Total visits =  529; p-value = 0.580013
+SUCCESS		(x = -6) Total visits =  566; p-value = 0.780253
+SUCCESS		(x = -5) Total visits =  572; p-value = 0.802121
+SUCCESS		(x = -4) Total visits =  616; p-value = 0.844043
+SUCCESS		(x = -3) Total visits =  678; p-value = 0.300893
+SUCCESS		(x = -2) Total visits =  681; p-value = 0.165855
+SUCCESS		(x = -1) Total visits =  649; p-value = 0.140292
+FAILURE		(x =  1) Total visits =  503; p-value = 0.006014
+SUCCESS		(x =  2) Total visits =  447; p-value = 0.011706
+SUCCESS		(x =  3) Total visits =  487; p-value = 0.151174
+SUCCESS		(x =  4) Total visits =  483; p-value = 0.208808
+SUCCESS		(x =  5) Total visits =  468; p-value = 0.210200
+SUCCESS		(x =  6) Total visits =  525; p-value = 0.524486
+SUCCESS		(x =  7) Total visits =  563; p-value = 0.778946
+SUCCESS		(x =  8) Total visits =  560; p-value = 0.776634
+SUCCESS		(x =  9) Total visits =  542; p-value = 0.694516
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 365
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 313
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 489
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 253
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 15
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 514
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  606; p-value = 0.486471
+SUCCESS		(x = -8) Total visits =  606; p-value = 0.458769
+SUCCESS		(x = -7) Total visits =  576; p-value = 0.591738
+SUCCESS		(x = -6) Total visits =  614; p-value = 0.347019
+SUCCESS		(x = -5) Total visits =  652; p-value = 0.151372
+SUCCESS		(x = -4) Total visits =  626; p-value = 0.186735
+SUCCESS		(x = -3) Total visits =  594; p-value = 0.264483
+SUCCESS		(x = -2) Total visits =  550; p-value = 0.516821
+SUCCESS		(x = -1) Total visits =  514; p-value = 1.000000
+SUCCESS		(x =  1) Total visits =  544; p-value = 0.349441
+SUCCESS		(x =  2) Total visits =  572; p-value = 0.296296
+SUCCESS		(x =  3) Total visits =  554; p-value = 0.576893
+SUCCESS		(x =  4) Total visits =  565; p-value = 0.547702
+SUCCESS		(x =  5) Total visits =  597; p-value = 0.388193
+SUCCESS		(x =  6) Total visits =  588; p-value = 0.486500
+SUCCESS		(x =  7) Total visits =  617; p-value = 0.372939
+SUCCESS		(x =  8) Total visits =  678; p-value = 0.186604
+SUCCESS		(x =  9) Total visits =  663; p-value = 0.259697
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 118
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 80
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 419
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 433
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 642
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  531; p-value = 0.452469
+SUCCESS		(x = -8) Total visits =  485; p-value = 0.257936
+SUCCESS		(x = -7) Total visits =  501; p-value = 0.275118
+SUCCESS		(x = -6) Total visits =  499; p-value = 0.228878
+SUCCESS		(x = -5) Total visits =  503; p-value = 0.195998
+SUCCESS		(x = -4) Total visits =  531; p-value = 0.241670
+SUCCESS		(x = -3) Total visits =  571; p-value = 0.375555
+SUCCESS		(x = -2) Total visits =  603; p-value = 0.529756
+SUCCESS		(x = -1) Total visits =  605; p-value = 0.301805
+SUCCESS		(x =  1) Total visits =  682; p-value = 0.264298
+SUCCESS		(x =  2) Total visits =  721; p-value = 0.203064
+SUCCESS		(x =  3) Total visits =  767; p-value = 0.118745
+SUCCESS		(x =  4) Total visits =  817; p-value = 0.064908
+SUCCESS		(x =  5) Total visits =  892; p-value = 0.020040
+FAILURE		(x =  6) Total visits =  974; p-value = 0.005213
+FAILURE		(x =  7) Total visits = 1017; p-value = 0.003702
+FAILURE		(x =  8) Total visits = 1064; p-value = 0.002360
+FAILURE		(x =  9) Total visits = 1154; p-value = 0.000529
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 705
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  834; p-value = 0.404725
+SUCCESS		(x = -8) Total visits =  839; p-value = 0.356840
+SUCCESS		(x = -7) Total visits =  848; p-value = 0.290867
+SUCCESS		(x = -6) Total visits =  868; p-value = 0.190594
+SUCCESS		(x = -5) Total visits =  848; p-value = 0.204291
+SUCCESS		(x = -4) Total visits =  797; p-value = 0.354426
+SUCCESS		(x = -3) Total visits =  750; p-value = 0.591998
+SUCCESS		(x = -2) Total visits =  729; p-value = 0.712118
+SUCCESS		(x = -1) Total visits =  746; p-value = 0.274887
+SUCCESS		(x =  1) Total visits =  628; p-value = 0.040306
+SUCCESS		(x =  2) Total visits =  596; p-value = 0.093752
+SUCCESS		(x =  3) Total visits =  611; p-value = 0.262917
+SUCCESS		(x =  4) Total visits =  648; p-value = 0.566143
+SUCCESS		(x =  5) Total visits =  654; p-value = 0.650743
+SUCCESS		(x =  6) Total visits =  621; p-value = 0.500002
+SUCCESS		(x =  7) Total visits =  598; p-value = 0.429341
+SUCCESS		(x =  8) Total visits =  590; p-value = 0.429086
+SUCCESS		(x =  9) Total visits =  597; p-value = 0.485444
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 676
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  679; p-value = 0.984212
+SUCCESS		(x = -8) Total visits =  651; p-value = 0.860646
+SUCCESS		(x = -7) Total visits =  655; p-value = 0.874140
+SUCCESS		(x = -6) Total visits =  694; p-value = 0.882658
+SUCCESS		(x = -5) Total visits =  701; p-value = 0.820706
+SUCCESS		(x = -4) Total visits =  638; p-value = 0.696084
+SUCCESS		(x = -3) Total visits =  615; p-value = 0.458136
+SUCCESS		(x = -2) Total visits =  674; p-value = 0.974948
+SUCCESS		(x = -1) Total visits =  700; p-value = 0.513941
+SUCCESS		(x =  1) Total visits =  682; p-value = 0.870378
+SUCCESS		(x =  2) Total visits =  681; p-value = 0.937423
+SUCCESS		(x =  3) Total visits =  630; p-value = 0.575834
+SUCCESS		(x =  4) Total visits =  584; p-value = 0.344305
+SUCCESS		(x =  5) Total visits =  586; p-value = 0.414562
+SUCCESS		(x =  6) Total visits =  606; p-value = 0.565966
+SUCCESS		(x =  7) Total visits =  580; p-value = 0.468991
+SUCCESS		(x =  8) Total visits =  534; p-value = 0.318699
+SUCCESS		(x =  9) Total visits =  540; p-value = 0.369682
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 554
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  504; p-value = 0.715624
+SUCCESS		(x = -8) Total visits =  564; p-value = 0.938171
+SUCCESS		(x = -7) Total visits =  620; p-value = 0.582372
+SUCCESS		(x = -6) Total visits =  614; p-value = 0.586798
+SUCCESS		(x = -5) Total visits =  589; p-value = 0.725970
+SUCCESS		(x = -4) Total visits =  580; p-value = 0.767821
+SUCCESS		(x = -3) Total visits =  557; p-value = 0.967849
+SUCCESS		(x = -2) Total visits =  546; p-value = 0.889641
+SUCCESS		(x = -1) Total visits =  542; p-value = 0.718469
+SUCCESS		(x =  1) Total visits =  576; p-value = 0.508660
+SUCCESS		(x =  2) Total visits =  574; p-value = 0.728669
+SUCCESS		(x =  3) Total visits =  614; p-value = 0.420177
+SUCCESS		(x =  4) Total visits =  658; p-value = 0.237641
+SUCCESS		(x =  5) Total visits =  656; p-value = 0.307050
+SUCCESS		(x =  6) Total visits =  641; p-value = 0.430668
+SUCCESS		(x =  7) Total visits =  616; p-value = 0.605439
+SUCCESS		(x =  8) Total visits =  595; p-value = 0.750462
+SUCCESS		(x =  9) Total visits =  566; p-value = 0.930325
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 310
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 320
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 415
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 562
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  640; p-value = 0.572570
+SUCCESS		(x = -8) Total visits =  619; p-value = 0.660675
+SUCCESS		(x = -7) Total visits =  616; p-value = 0.655075
+SUCCESS		(x = -6) Total visits =  586; p-value = 0.829113
+SUCCESS		(x = -5) Total visits =  536; p-value = 0.796017
+SUCCESS		(x = -4) Total visits =  517; p-value = 0.611932
+SUCCESS		(x = -3) Total visits =  515; p-value = 0.530695
+SUCCESS		(x = -2) Total visits =  545; p-value = 0.769709
+SUCCESS		(x = -1) Total visits =  555; p-value = 0.834610
+SUCCESS		(x =  1) Total visits =  579; p-value = 0.612107
+SUCCESS		(x =  2) Total visits =  570; p-value = 0.890424
+SUCCESS		(x =  3) Total visits =  562; p-value = 1.000000
+SUCCESS		(x =  4) Total visits =  543; p-value = 0.830390
+SUCCESS		(x =  5) Total visits =  576; p-value = 0.889296
+SUCCESS		(x =  6) Total visits =  638; p-value = 0.494295
+SUCCESS		(x =  7) Total visits =  610; p-value = 0.691303
+SUCCESS		(x =  8) Total visits =  553; p-value = 0.944741
+SUCCESS		(x =  9) Total visits =  566; p-value = 0.976915
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 1113
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits = 1312; p-value = 0.306319
+SUCCESS		(x = -8) Total visits = 1189; p-value = 0.677472
+SUCCESS		(x = -7) Total visits = 1112; p-value = 0.995310
+SUCCESS		(x = -6) Total visits = 1100; p-value = 0.933790
+SUCCESS		(x = -5) Total visits = 1086; p-value = 0.848716
+SUCCESS		(x = -4) Total visits = 1076; p-value = 0.766918
+SUCCESS		(x = -3) Total visits = 1082; p-value = 0.768879
+SUCCESS		(x = -2) Total visits = 1049; p-value = 0.433527
+SUCCESS		(x = -1) Total visits = 1033; p-value = 0.089959
+SUCCESS		(x =  1) Total visits = 1172; p-value = 0.211111
+SUCCESS		(x =  2) Total visits = 1192; p-value = 0.333680
+SUCCESS		(x =  3) Total visits = 1165; p-value = 0.622086
+SUCCESS		(x =  4) Total visits = 1091; p-value = 0.860103
+SUCCESS		(x =  5) Total visits = 1071; p-value = 0.766671
+SUCCESS		(x =  6) Total visits = 1112; p-value = 0.994901
+SUCCESS		(x =  7) Total visits = 1153; p-value = 0.814100
+SUCCESS		(x =  8) Total visits = 1145; p-value = 0.860983
+SUCCESS		(x =  9) Total visits = 1154; p-value = 0.833071
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 478
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 1258
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits = 1095; p-value = 0.430610
+SUCCESS		(x = -8) Total visits = 1172; p-value = 0.657992
+SUCCESS		(x = -7) Total visits = 1230; p-value = 0.876962
+SUCCESS		(x = -6) Total visits = 1217; p-value = 0.805332
+SUCCESS		(x = -5) Total visits = 1239; p-value = 0.899524
+SUCCESS		(x = -4) Total visits = 1298; p-value = 0.763103
+SUCCESS		(x = -3) Total visits = 1299; p-value = 0.714703
+SUCCESS		(x = -2) Total visits = 1269; p-value = 0.899247
+SUCCESS		(x = -1) Total visits = 1281; p-value = 0.646568
+FAILURE		(x =  1) Total visits = 1125; p-value = 0.008013
+SUCCESS		(x =  2) Total visits = 1063; p-value = 0.024801
+SUCCESS		(x =  3) Total visits = 1088; p-value = 0.129599
+SUCCESS		(x =  4) Total visits = 1085; p-value = 0.192373
+SUCCESS		(x =  5) Total visits = 1132; p-value = 0.402410
+SUCCESS		(x =  6) Total visits = 1178; p-value = 0.630601
+SUCCESS		(x =  7) Total visits = 1146; p-value = 0.535728
+SUCCESS		(x =  8) Total visits = 1098; p-value = 0.410164
+SUCCESS		(x =  9) Total visits = 1049; p-value = 0.312222
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 735
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  709; p-value = 0.869360
+SUCCESS		(x = -8) Total visits =  701; p-value = 0.818894
+SUCCESS		(x = -7) Total visits =  640; p-value = 0.491947
+SUCCESS		(x = -6) Total visits =  611; p-value = 0.329491
+SUCCESS		(x = -5) Total visits =  615; p-value = 0.296818
+SUCCESS		(x = -4) Total visits =  636; p-value = 0.329089
+SUCCESS		(x = -3) Total visits =  691; p-value = 0.607793
+SUCCESS		(x = -2) Total visits =  710; p-value = 0.706574
+SUCCESS		(x = -1) Total visits =  709; p-value = 0.497688
+SUCCESS		(x =  1) Total visits =  731; p-value = 0.916909
+SUCCESS		(x =  2) Total visits =  729; p-value = 0.928008
+SUCCESS		(x =  3) Total visits =  733; p-value = 0.981388
+SUCCESS		(x =  4) Total visits =  737; p-value = 0.984270
+SUCCESS		(x =  5) Total visits =  732; p-value = 0.979192
+SUCCESS		(x =  6) Total visits =  696; p-value = 0.759074
+SUCCESS		(x =  7) Total visits =  666; p-value = 0.617684
+SUCCESS		(x =  8) Total visits =  657; p-value = 0.599389
+SUCCESS		(x =  9) Total visits =  651; p-value = 0.595163
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 526
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+SUCCESS		(x = -9) Total visits =  353; p-value = 0.195789
+SUCCESS		(x = -8) Total visits =  356; p-value = 0.175958
+SUCCESS		(x = -7) Total visits =  399; p-value = 0.277485
+SUCCESS		(x = -6) Total visits =  456; p-value = 0.515228
+SUCCESS		(x = -5) Total visits =  448; p-value = 0.422776
+SUCCESS		(x = -4) Total visits =  440; p-value = 0.316261
+SUCCESS		(x = -3) Total visits =  440; p-value = 0.235708
+SUCCESS		(x = -2) Total visits =  409; p-value = 0.037283
+SUCCESS		(x = -1) Total visits =  456; p-value = 0.030913
+SUCCESS		(x =  1) Total visits =  545; p-value = 0.558013
+SUCCESS		(x =  2) Total visits =  514; p-value = 0.830855
+SUCCESS		(x =  3) Total visits =  481; p-value = 0.534949
+SUCCESS		(x =  4) Total visits =  493; p-value = 0.700568
+SUCCESS		(x =  5) Total visits =  521; p-value = 0.959018
+SUCCESS		(x =  6) Total visits =  512; p-value = 0.896453
+SUCCESS		(x =  7) Total visits =  495; p-value = 0.790945
+SUCCESS		(x =  8) Total visits =  522; p-value = 0.974598
+SUCCESS		(x =  9) Total visits =  558; p-value = 0.810884
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 21
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 273
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 359
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+
+			RANDOM EXCURSIONS VARIANT TEST
+		--------------------------------------------
+		COMPUTATIONAL INFORMATION:
+		--------------------------------------------
+		(a) Number Of Cycles (J) = 17
+		(b) Sequence Length (n)  = 1000000
+		--------------------------------------------
+
+		WARNING:  TEST NOT APPLICABLE.  THERE ARE AN
+			  INSUFFICIENT NUMBER OF CYCLES.
+		---------------------------------------------
+

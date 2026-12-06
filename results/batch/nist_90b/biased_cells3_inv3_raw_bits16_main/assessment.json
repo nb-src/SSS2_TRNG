@@ -1,0 +1,61 @@
+{
+   "IID" : false,
+   "commandline" : "/data/s4084217/SSS/SSS2_TRNG/suites/nist-sp800-90b/cpp/ea_non_iid -c -a -v -l 0,1000000 -o /data/s4084217/SSS/SSS2_TRNG/results/batch/nist_90b/biased_cells3_inv3_raw_bits16_main.part-nd3j_408/assessment.json /data/s4084217/SSS/SSS2_TRNG/datasets/biased_cells3_inv3_raw_bits16_main.bin 8",
+   "dateTimeStamp" : "20261206093933",
+   "errorLevel" : 0,
+   "filename" : "/data/s4084217/SSS/SSS2_TRNG/datasets/biased_cells3_inv3_raw_bits16_main.bin",
+   "sha256" : "ef3ae7d30f7166056b1539ea1082e2dc0ac289967aa3d0cd2330bc0e1cc74d70",
+   "testCases" : [
+      {
+         "hBitstring" : 0.99033618932586787,
+         "mcvEstimateMode" : 4023241.0,
+         "mcvEstimatePHat" : 0.50290512499999995,
+         "mcvEstimatePU" : 0.50336046393429945,
+         "testCaseDesc" : "Most Common Value"
+      },
+      {
+         "hBitstring" : 1.0,
+         "testCaseDesc" : "Collision Test (for bit strings only)"
+      },
+      {
+         "hBitstring" : 0.98913854776320376,
+         "testCaseDesc" : "Markov Test (for bit strings only)"
+      },
+      {
+         "hBitstring" : 0.93438470359465675,
+         "testCaseDesc" : "Compression Test (for bit strings only)"
+      },
+      {
+         "binTTupleRes" : 0.80441479680027383,
+         "testCaseDesc" : "T-Tuple Test"
+      },
+      {
+         "binLrsRes" : 0.57041078596698314,
+         "testCaseDesc" : "LRS Test"
+      },
+      {
+         "hBitstring" : 0.99706842325010858,
+         "testCaseDesc" : "Multi Most Common in Window Test"
+      },
+      {
+         "hBitstring" : 0.54714641952711707,
+         "testCaseDesc" : "Lag Prediction Test"
+      },
+      {
+         "hBitstring" : 0.88768880920178783,
+         "testCaseDesc" : "Multi Markov Model with Counting Test (MultiMMC)"
+      },
+      {
+         "hBitstring" : 0.99044956549676566,
+         "testCaseDesc" : "LZ78Y Test"
+      },
+      {
+         "dataWordSize" : 8.0,
+         "hAssessed" : 4.3771713562169365,
+         "hBitstring" : 0.54714641952711707,
+         "testCaseDesc" : "Overall"
+      }
+   ],
+   "toolVersion" : "1.1.7",
+   "type" : ""
+}

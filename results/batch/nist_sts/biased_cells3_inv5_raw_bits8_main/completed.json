@@ -1,0 +1,15 @@
+{
+    "dataset": "biased_cells3_inv5_raw_bits8_main.bin",
+    "dataset_sha256": "94ed0c65584973bf4243991887313b7b97c3715b0835cd9ee2d0cc9e1516f4d9",
+    "suite": "sts",
+    "executable_sha256": "ad6a900ac4e47f1f5fe153ebbaa43b2ad8f1b133197bf5da902891b0196ef010",
+    "total_bits": 100000000,
+    "bits_per_sequence": 1000000,
+    "num_sequences": 100,
+    "entropy_samples": 1000000,
+    "testu01_batteries": [
+        "alphabit",
+        "rabbit"
+    ],
+    "runtime_s": 180.09423128294293
+}

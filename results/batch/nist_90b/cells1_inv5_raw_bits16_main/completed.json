@@ -1,0 +1,15 @@
+{
+    "dataset": "cells1_inv5_raw_bits16_main.bin",
+    "dataset_sha256": "3937dbf74e552ecc098342c4e8f033fd2063e88fdfcac2f64975cc06e1925e15",
+    "suite": "90b",
+    "executable_sha256": "eb30daa420593f0aca1985a36a11a53b31cb70b73438920fb9f84a6f2f4a4a9e",
+    "total_bits": 100000000,
+    "bits_per_sequence": 1000000,
+    "num_sequences": 100,
+    "entropy_samples": 1000000,
+    "testu01_batteries": [
+        "alphabit",
+        "rabbit"
+    ],
+    "runtime_s": 3.6396466080332175
+}

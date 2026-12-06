@@ -1,0 +1,61 @@
+{
+   "IID" : false,
+   "commandline" : "/data/s4084217/SSS/SSS2_TRNG/suites/nist-sp800-90b/cpp/ea_non_iid -c -a -v -l 0,1000000 -o /data/s4084217/SSS/SSS2_TRNG/results/batch/nist_90b/biased_cells3_inv5_raw_bits128_main.part-08imoziq/assessment.json /data/s4084217/SSS/SSS2_TRNG/datasets/biased_cells3_inv5_raw_bits128_main.bin 8",
+   "dateTimeStamp" : "20261206093933",
+   "errorLevel" : 0,
+   "filename" : "/data/s4084217/SSS/SSS2_TRNG/datasets/biased_cells3_inv5_raw_bits128_main.bin",
+   "sha256" : "f440f0a7080935a925c1d448f411e4e3b411b8c67c92d06f71f9636942a8eba7",
+   "testCases" : [
+      {
+         "hBitstring" : 0.99814524757007228,
+         "mcvEstimateMode" : 4001503.0,
+         "mcvEstimatePHat" : 0.50018787499999995,
+         "mcvEstimatePU" : 0.50064322158824393,
+         "testCaseDesc" : "Most Common Value"
+      },
+      {
+         "hBitstring" : 0.93468327645889049,
+         "testCaseDesc" : "Collision Test (for bit strings only)"
+      },
+      {
+         "hBitstring" : 0.99966240791836003,
+         "testCaseDesc" : "Markov Test (for bit strings only)"
+      },
+      {
+         "hBitstring" : 0.94220626441176292,
+         "testCaseDesc" : "Compression Test (for bit strings only)"
+      },
+      {
+         "binTTupleRes" : 0.93356924430377808,
+         "testCaseDesc" : "T-Tuple Test"
+      },
+      {
+         "binLrsRes" : 0.9986762195881409,
+         "testCaseDesc" : "LRS Test"
+      },
+      {
+         "hBitstring" : 0.99864692215272943,
+         "testCaseDesc" : "Multi Most Common in Window Test"
+      },
+      {
+         "hBitstring" : 0.99835292361401906,
+         "testCaseDesc" : "Lag Prediction Test"
+      },
+      {
+         "hBitstring" : 0.99861467777353241,
+         "testCaseDesc" : "Multi Markov Model with Counting Test (MultiMMC)"
+      },
+      {
+         "hBitstring" : 0.99885161176732729,
+         "testCaseDesc" : "LZ78Y Test"
+      },
+      {
+         "dataWordSize" : 8.0,
+         "hAssessed" : 7.4685539544302246,
+         "hBitstring" : 0.93356924430377808,
+         "testCaseDesc" : "Overall"
+      }
+   ],
+   "toolVersion" : "1.1.7",
+   "type" : ""
+}

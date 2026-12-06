@@ -1,0 +1,35 @@
+Opening file: '/data/s4084217/SSS/SSS2_TRNG/datasets/biased_cells3_inv11_raw_bits16_main.bin' (SHA-256 hash c4a06f2aedc645cbbd087b153cdb74e6c0aa7e8676f7ddeb42e706f118027444), reading block 0 of size 1000000
+Loaded 1000000 samples of 256 distinct 8-bit-wide symbols
+Number of Binary Symbols: 8000000
+
+Running non-IID tests...
+
+Running Most Common Value Estimate...
+Bitstring MCV Estimate: mode = 4016723, p-hat = 0.50209037499999998, p_u = 0.50254571764094458
+	Most Common Value Estimate (bit string) = 0.992673 / 1 bit(s)
+
+Running Entropic Statistic Estimates (bit strings only)...
+Bitstring Collision Estimate: X-bar = 2.4837258500319934, sigma-hat = 0.49973515943653535, p = 0.59217209145843397
+	Collision Test Estimate (bit string) = 0.755912 / 1 bit(s)
+Bitstring Markov Estimate: P_0 = 0.50209037499999998, P_1 = 0.49790962500000002, P_0,0 = 0.50919592911933431, P_0,1 = 0.49080407088066569, P_1,0 = 0.49492503155693957, P_1,1 = 0.50507496844306043, p_max = 2.9865315590633695e-38
+	Markov Test Estimate (bit string) = 0.973866 / 1 bit(s)
+Bitstring Compression Estimate: X-bar = 5.2370437453729366, sigma-hat = 0.99244540955523142, p = 0.015625
+	Compression Test Estimate (bit string) = 1.000000 / 1 bit(s)
+
+Running Tuple Estimates...
+Bitstring t-Tuple Estimate: t = 76, p-hat_max = 0.850132475873848154999, p_u = 0.8504575401042795984195
+Bitstring LRS Estimate: u = 77, v = 178, p-hat = 0.84417724531338768, p_u = 0.84450754211850286
+	T-Tuple Test Estimate (bit string) = 0.233689 / 1 bit(s)
+	LRS Test Estimate (bit string) = 0.243818 / 1 bit(s)
+
+Running Predictor Estimates...
+Bitstring MultiMCW Prediction Estimate: N = 7999937, Pglobal' = 0.49974327984402972 (C = 3994272) Plocal can't affect result (r = 23)
+	Multi Most Common in Window (MultiMCW) Prediction Test Estimate (bit string) = 1.000000 / 1 bit(s)
+Bitstring Lag Prediction Estimate: N = 7999999, Pglobal' = 0.52600756732027698 (C = 4204422) Plocal = 0.5289570084040256 (r = 31)
+	Lag Prediction Test Estimate (bit string) = 0.918778 / 1 bit(s)
+Bitstring MultiMMC Prediction Estimate: N = 7999998, Pglobal' = 0.78613047553662119 (C = 6286053) Plocal = 0.82417766442753171 (r = 97)
+	Multi Markov Model with Counting (MultiMMC) Prediction Test Estimate (bit string) = 0.278973 / 1 bit(s)
+Bitstring LZ78Y Prediction Estimate: N = 7999983, Pglobal' = 0.50758875341870469 (C = 4057059) Plocal can't affect result (r = 22)
+	LZ78Y Prediction Test Estimate (bit string) = 0.978268 / 1 bit(s)
+
+h': 0.233689

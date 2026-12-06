@@ -1,0 +1,368 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+          Starting Alphabit:   nb = 100000000
+          Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells20_inv5_raw_bits16_main.bin
+
+
+smultin_MultinomialBitsOver test:
+-----------------------------------------------
+   N =  1,  n = 100000000,  r =  0,   s = 32,   L =    2,
+       Sparse =  FALSE
+
+       Number of bits = n = 100000000
+       Number of cells = 2^L =                  4
+       Expected number per cell =    25000000
+       Hashing =  FALSE
+
+   For Delta > -1, we use the ChiSquare approximation
+   Correction factor of the ChiSquare: 
+       Delta =     1,    Mu =  5.0000001e-09,    Sigma =          1
+
+-----------------------------------------------
+Test Results for Delta =   1.0000
+
+Number of degrees of freedom          :    2
+Value of the statistic                :    4.90
+p-value of test                       :    0.09
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.12
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells20_inv5_raw_bits16_main.bin
+
+
+smultin_MultinomialBitsOver test:
+-----------------------------------------------
+   N =  1,  n = 100000000,  r =  0,   s = 32,   L =    4,
+       Sparse =  FALSE
+
+       Number of bits = n = 100000000
+       Number of cells = 2^L =                 16
+       Expected number per cell =     6250000
+       Hashing =  FALSE
+
+   For Delta > -1, we use the ChiSquare approximation
+   Correction factor of the ChiSquare: 
+       Delta =     1,    Mu =  3.5000001e-08,    Sigma =          1
+
+-----------------------------------------------
+Test Results for Delta =   1.0000
+
+Number of degrees of freedom          :    8
+Value of the statistic                :   12.32
+p-value of test                       :    0.14
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.08
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells20_inv5_raw_bits16_main.bin
+
+
+smultin_MultinomialBitsOver test:
+-----------------------------------------------
+   N =  1,  n = 100000000,  r =  0,   s = 32,   L =    8,
+       Sparse =  FALSE
+
+       Number of bits = n = 100000000
+       Number of cells = 2^L =                256
+       Expected number per cell =      390625
+       Hashing =  FALSE
+
+   For Delta > -1, we use the ChiSquare approximation
+   Correction factor of the ChiSquare: 
+       Delta =     1,    Mu =  6.3500001e-07,    Sigma =          1
+
+-----------------------------------------------
+Test Results for Delta =   1.0000
+
+Number of degrees of freedom          :  128
+Value of the statistic                :  132.14
+p-value of test                       :    0.38
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.09
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells20_inv5_raw_bits16_main.bin
+
+
+smultin_MultinomialBitsOver test:
+-----------------------------------------------
+   N =  1,  n = 100000000,  r =  0,   s = 32,   L =   16,
+       Sparse =  FALSE
+
+       Number of bits = n = 100000000
+       Number of cells = 2^L =              65536
+       Expected number per cell =   1525.8789
+       Hashing =  FALSE
+
+   For Delta > -1, we use the ChiSquare approximation
+   Correction factor of the ChiSquare: 
+       Delta =     1,    Mu =    0.000163835,    Sigma =          1
+
+-----------------------------------------------
+Test Results for Delta =   1.0000
+
+Number of degrees of freedom          : 32768
+Value of the statistic                :32311.09
+p-value of test                       :    0.96
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.35
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells20_inv5_raw_bits16_main.bin
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 3125000,  r =  0,   s = 32,   L = 16,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          :  205
+Chi-square statistic                  :  188.77
+p-value of test                       :    0.79
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.02
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells20_inv5_raw_bits16_main.bin
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 1562500,  r =  0,   s = 32,   L = 32,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          :  377
+Chi-square statistic                  :  350.47
+p-value of test                       :    0.83
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.01
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells20_inv5_raw_bits16_main.bin
+
+
+sstring_HammingCorr test:
+-----------------------------------------------
+   N =  1,  n = 3125000,  r =  0,   s = 32,   L = 32
+
+
+
+-----------------------------------------------
+Normal statistic                      :    0.52
+p-value of test                       :    0.30
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.03
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells20_inv5_raw_bits16_main.bin
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 1562500,  r =  0,   s = 32,   L0 =   64,   L1 =   64
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   34
+ChiSquare statistic                   :   45.96
+p-value of test                       :    0.08
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   35
+ChiSquare statistic                   :   28.25
+p-value of test                       :    0.78
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :   32
+ChiSquare statistic                   :   18.82
+p-value of test                       :    0.97
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   26
+ChiSquare statistic                   :   27.16
+p-value of test                       :    0.40
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   17
+ChiSquare statistic                   :   16.24
+p-value of test                       :    0.51
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.46
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells20_inv5_raw_bits16_main.bin
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 312500,  r =  0,   s = 32,   L0 =  320,   L1 =  320
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   70
+ChiSquare statistic                   :   84.59
+p-value of test                       :    0.11
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   70
+ChiSquare statistic                   :   79.48
+p-value of test                       :    0.21
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :  160
+ChiSquare statistic                   :  168.47
+p-value of test                       :    0.31
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   63
+ChiSquare statistic                   :   69.86
+p-value of test                       :    0.26
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   35
+ChiSquare statistic                   :   32.55
+p-value of test                       :    0.59
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.37
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+
+========= Summary results of Alphabit =========
+
+ Version:          TestU01 1.2.3
+ File:             /data/s4084217/SSS/SSS2_TRNG/datasets/cells20_inv5_raw_bits16_main.bin
+ Number of bits:   100000000
+ Number of statistics:  17
+ Total CPU time:   00:00:01.53
+
+ All tests were passed
+
+
+

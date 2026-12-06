@@ -1,0 +1,866 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+          Starting Rabbit:   nb = 100000000
+          Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+smultin_MultinomialBitsOver test:
+-----------------------------------------------
+   N = 11,  n = 9090880,  r =  0,   s = 32,   L =   38,
+       Sparse =   TRUE
+
+       Number of bits = n = 9090880
+       Number of cells = 2^L =       274877906944
+       Expected number per cell =  1 /  30236.667
+       EColl = n^2 / (2k) =  150.3287407
+       Hashing =   TRUE
+
+       Collision test
+       CollisionOver:   density = n / k =  1 /   30236.67
+       Expected number of collisions = Mu =     150.33
+
+
+-----------------------------------------------
+Results of CollisionOver test:
+
+POISSON approximation                 :
+Expected number of collisions = N*Mu  :     1653.59
+Observed number of collisions         :     1842
+p-value of test                       :  2.8e-6    *****
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :    3023556978546
+  j =  1                              :         99995996
+  j =  2                              :             1842
+  j =  3                              :                0
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:00:29.33
+
+Generator state:
+ 99999680  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+snpair_ClosePairsBitMatch test:
+-----------------------------------------------
+   N =  1,  n = 1562500,  r =  0,  t = 2
+
+
+-----------------------------------------------
+Max of all bit distances              :   20.00
+p-value of test                       :    0.24
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.50
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+snpair_ClosePairsBitMatch test:
+-----------------------------------------------
+   N =  1,  n = 781250,  r =  0,  t = 4
+
+
+-----------------------------------------------
+Max of all bit distances              :    9.00
+p-value of test                       :    0.24
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.67
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+svaria_AppearanceSpacings test:
+-----------------------------------------------
+   N =  1,   Q = 3125000,   K = 3125000,   r = 0,   s = 30,   L = 15
+
+   Sequences of n = (K + Q)L =     93750000 bits
+   Q = 3125000 initialization blocks
+   K = 3125000 blocks for the test
+   the blocks have L = 15 bits
+
+
+
+-----------------------------------------------
+Normal statistic                      :  -23.66
+p-value of test                       : 1 - eps1    *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.05
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+scomp_LinearComp test:
+-----------------------------------------------
+   N =  1,  n = 29984,  r =  0,    s = 32
+
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    8
+Chi2 statistic for size of jumps      :   19.79
+p-value of test                       :    0.01
+
+
+-----------------------------------------------
+Normal statistic for number of jumps  :   -1.69
+p-value of test                       :    0.95
+
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.67
+
+Generator state:
+ 29984  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+scomp_LempelZiv test:
+-----------------------------------------------
+   N =  1,  n = 67108864,  r =  0,   s =   32,   k =   26
+
+
+-----------------------------------------------
+Normal statistic                      :  -22.56
+p-value of test                       : 1 - eps1    *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:02.00
+
+Generator state:
+ 67108864  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+sspectral_Fourier1 test:
+-----------------------------------------------
+   N =  1,  n = 1048576,  r =  0,   s =   32,   k =   20
+
+
+-----------------------------------------------
+Normal statistic                      :   -0.81
+p-value of test                       :    0.79
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.53
+
+Generator state:
+ 1048576  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+sspectral_Fourier3 test:
+-----------------------------------------------
+   N = 24224,  n = 4096,  r =  0,   s =   32,   k =   12
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.13
+p-value of test                       : 6.1e-15    *****
+
+Kolmogorov-Smirnov- statistic = D-    :    0.16
+p-value of test                       : 4.2e-23    *****
+
+Anderson-Darling statistic = A2       :  140.79
+p-value of test                       : 5.9e-63    *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.90
+
+Generator state:
+ 99996672  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+sstring_LongestHeadRun test:
+-----------------------------------------------
+   N =  1,  n = 600,  r =  0,   s = 32,   L = 166656
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    8
+Chi-square statistic                  :    5.69
+p-value of test                       :    0.68
+
+-----------------------------------------------
+Global longest run of 1               :   24.00
+p-value of test                       :    0.77
+
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.50
+
+Generator state:
+ 99993600  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+sstring_PeriodsInStrings test:
+-----------------------------------------------
+   N =  1,  n = 3125000,  r =  0,   s =   31
+
+
+-----------------------------------------------
+Number of degrees of freedom          :  138
+Chi-square statistic                  :  424.25
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.11
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+sstring_HammingWeight test:
+-----------------------------------------------
+   N =  1,  n = 3125000,  r =  0,   s = 32,   L = 32
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   24
+Chi-square statistic                  : 1612.16
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.02
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+sstring_HammingCorr test:
+-----------------------------------------------
+   N =  1,  n = 3125000,  r =  0,   s = 32,   L = 32
+
+
+
+-----------------------------------------------
+Normal statistic                      :   -0.87
+p-value of test                       :    0.81
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.00
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+sstring_HammingCorr test:
+-----------------------------------------------
+   N =  1,  n = 1562500,  r =  0,   s = 32,   L = 64
+
+
+
+-----------------------------------------------
+Normal statistic                      :    1.07
+p-value of test                       :    0.14
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.02
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+sstring_HammingCorr test:
+-----------------------------------------------
+   N =  1,  n = 781250,  r =  0,   s = 32,   L = 128
+
+
+
+-----------------------------------------------
+Normal statistic                      :    1.91
+p-value of test                       :    0.03
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.00
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 3125000,  r =  0,   s = 32,   L = 16,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          :  205
+Chi-square statistic                  : 3041.49
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.03
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 1562500,  r =  0,   s = 32,   L = 32,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          :  377
+Chi-square statistic                  : 1947.86
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.00
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 781250,  r =  0,   s = 32,   L = 64,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          :  665
+Chi-square statistic                  : 1886.89
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.02
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+sstring_AutoCor test:
+-----------------------------------------------
+   N =  1,  n = 99999937,  r =  0,   s = 32,   d = 1
+
+
+-----------------------------------------------
+Normal statistic                      :    4.42
+p-value of test                       :  5.0e-6    *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.04
+
+Generator state:
+ 99999968  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+sstring_AutoCor test:
+-----------------------------------------------
+   N =  1,  n = 99999938,  r =  0,   s = 32,   d = 2
+
+
+-----------------------------------------------
+Normal statistic                      :   15.59
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.03
+
+Generator state:
+ 99999968  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+sstring_Run test:
+-----------------------------------------------
+   N =  1,  n = 20000000,  r =  0,   s =   32
+
+
+-----------------------------------------------
+Total number of 1 runs:  20000003
+
+Number of degrees of freedom          :   40
+Chi2 statistic for number of runs     :10552.42
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+Total number of bits:  79965056
+
+Normal statistic for number of bits   :   -2.76
+p-value of test                       :    0.9971
+
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.36
+
+Generator state:
+ 79965056  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 97656,  r =  0,    s = 32,    L = 32,    k = 32
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    3
+Chi-square statistic                  :    0.41
+p-value of test                       :    0.94
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.42
+
+Generator state:
+ 99999744  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 976,  r =  0,    s = 32,    L = 320,    k = 320
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    2
+Chi-square statistic                  :    1.15
+p-value of test                       :    0.56
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.56
+
+Generator state:
+ 99942400  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 95,  r =  0,    s = 32,    L = 1024,    k = 1024
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    2
+Chi-square statistic                  :    1.23
+p-value of test                       :    0.54
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.81
+
+Generator state:
+ 99614720  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 781250,  r =  0,   s = 32,   L0 =  128,   L1 =  128
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   48
+ChiSquare statistic                   : 1150.98
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   47
+ChiSquare statistic                   :  493.00
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :   64
+ChiSquare statistic                   :  569.86
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   40
+ChiSquare statistic                   :  125.72
+p-value of test                       : 8.6e-11    *****
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   24
+ChiSquare statistic                   :  108.99
+p-value of test                       : 8.5e-13    *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.40
+
+Generator state:
+ 100000000  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 97656,  r =  0,   s = 32,   L0 = 1024,   L1 = 1024
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :  112
+ChiSquare statistic                   : 1086.17
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :  112
+ChiSquare statistic                   :  671.48
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :  512
+ChiSquare statistic                   : 1121.35
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :  107
+ChiSquare statistic                   :  116.49
+p-value of test                       :    0.25
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   58
+ChiSquare statistic                   :   73.20
+p-value of test                       :    0.09
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.32
+
+Generator state:
+ 99999744  bits have been read.
+
+
+
+
+***********************************************************
+HOST = drogium, Linux
+
+ufile_CreateReadBin:   /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 9984,  r =  0,   s = 32,   L0 = 10016,   L1 = 10016
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :  234
+ChiSquare statistic                   : 1299.83
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :  234
+ChiSquare statistic                   :  939.93
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :  867
+ChiSquare statistic                   : 1410.49
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :  233
+ChiSquare statistic                   :  225.45
+p-value of test                       :    0.63
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :  131
+ChiSquare statistic                   :  120.29
+p-value of test                       :    0.74
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.27
+
+Generator state:
+ 99999744  bits have been read.
+
+
+
+
+
+========= Summary results of Rabbit =========
+
+ Version:          TestU01 1.2.3
+ File:             /data/s4084217/SSS/SSS2_TRNG/datasets/cells3_inv5_raw_bits16_main.bin
+ Number of bits:   100000000
+ Number of statistics:  40
+ Total CPU time:   00:00:38.84
+ The following tests gave p-values outside [0.001, 0.9990]:
+ (eps  means a value < 1.0e-300):
+ (eps1 means a value < 1.0e-15):
+
+       Test                          p-value
+ ----------------------------------------------
+  1  MultinomialBitsOver             2.8e-6
+  4  AppearanceSpacings             1 - eps1
+  6  LempelZiv                      1 - eps1
+  8  Fourier3                       5.9e-63
+ 10  PeriodsInStrings                 eps  
+ 11  HammingWeight                    eps  
+ 15  HammingIndep, L = 16             eps  
+ 16  HammingIndep, L = 32             eps  
+ 17  HammingIndep, L = 64             eps  
+ 18  AutoCor                         5.0e-6
+ 19  AutoCor                          eps  
+ 20  Run of bits                      eps  
+ 24  RandomWalk1 H                    eps  
+ 24  RandomWalk1 M                    eps  
+ 24  RandomWalk1 J                    eps  
+ 24  RandomWalk1 R                  8.6e-11
+ 24  RandomWalk1 C                  8.5e-13
+ 25  RandomWalk1 H (L = 1024)         eps  
+ 25  RandomWalk1 M (L = 1024)         eps  
+ 25  RandomWalk1 J (L = 1024)         eps  
+ 26  RandomWalk1 H (L = 10016)        eps  
+ 26  RandomWalk1 M (L = 10016)        eps  
+ 26  RandomWalk1 J (L = 10016)        eps  
+ ----------------------------------------------
+ All other tests were passed
+
+
+
