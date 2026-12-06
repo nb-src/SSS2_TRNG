@@ -229,6 +229,7 @@ pyrightconfig.json
 # End of https://www.toptal.com/developers/gitignore/api/c,python
 
 # User-specific files
+.temp
 
 ## C debug information files
 *.dwo
