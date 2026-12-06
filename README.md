@@ -10,6 +10,14 @@ Initialize the submodules:
 git submodule update --init --recursive
 ```
 
+Set up the local Python environment (Python >= 3.11):
+
+```bash
+uv sync
+```
+
+Use the local `.venv` kernel for `analysis.ipynb`.
+
 ## FPGA and data collection
 
 - Vivado 2022.2
@@ -26,10 +34,23 @@ Notebooks:
 
 - `notebook.ipynb`: hardware debugging and verification.
 - `experiments.ipynb`: data collection and throughput measurements.
+- `analysis.ipynb`: analysis of the collected data and test results.
 
 Use the bitstreams in `design_bitstreams/experiments/`.
 
 Run the experiments notebook on PYNQ and copy the generated `.bin` and `.json` files to `datasets/` on the laptop.
+
+## Software RNG
+
+Generate the NumPy PCG64 baseline:
+
+```bash
+uv run python generate_numpy.py
+```
+
+Uses seed 42 and generates 100,000,000 bits.
+
+Skip this step if the baseline dataset and its metadata already exist.
 
 ## Test suite installation
 
@@ -98,15 +119,21 @@ gcc -O2 testu01_file.c \
 From the repository root:
 
 ```bash
-python3 run_tests.py --jobs 4
+uv run python run_tests.py --jobs 4
 ```
 
 Run individual suites:
 
 ```bash
-python3 run_tests.py --suite sts --jobs 4
-python3 run_tests.py --suite 90b --jobs 4
-python3 run_tests.py --suite testu01 --jobs 4
+uv run python run_tests.py --suite sts --jobs 4
+uv run python run_tests.py --suite 90b --jobs 4
+uv run python run_tests.py --suite testu01 --jobs 4
+```
+
+Test an individual dataset:
+
+```bash
+uv run python run_tests.py --jobs 3 datasets/numpy_pcg64_main.bin
 ```
 
 Test settings:
@@ -115,13 +142,25 @@ Test settings:
 - SP 800-90B: conditioned non-IID assessment, first 8,000,000 bits.
 - TestU01: Alphabit and Rabbit, 100,000,000 bits.
 
+Completed batch runs are skipped if their dataset, executable and test settings match. Incomplete runs are retained in `.part-*` directories.
+
+## Analysis
+
+Open `analysis.ipynb` locally and run all cells.
+
+The notebook uses the collection metadata and batch test results. The binary datasets are not required for the analysis itself.
+
+The final section exports figures and processed results for the report.
+
+Two Rabbit assessments exhaust their input data. Their completed Alphabit results are retained, and their Rabbit results are treated as missing.
+
 ## Data and results
 
 - `datasets/`: binary datasets and collection metadata.
 - `results/`: initial manual test results.
 - `results/batch/`: automated test results.
-
-Completed batch runs are skipped when rerunning the script.
+- `results/analysis/`: processed CSV results.
+- `figures/`: PDF figures for the LaTeX report.
 
 The `biased_` prefix indicates that the von Neumann de-biaser is disabled. The output is still mixed by neoTRNG.
 
@@ -132,3 +171,4 @@ The `biased_` prefix indicates that the von Neumann de-biaser is disabled. The o
 - [NIST SP 800-90B](https://csrc.nist.gov/pubs/sp/800/90/b/final)
 - [SP 800-90B implementation](https://github.com/usnistgov/SP800-90B_EntropyAssessment)
 - [TestU01](https://github.com/umontreal-simul/TestU01-2009)
+- [NumPy PCG64](https://numpy.org/doc/stable/reference/random/bit_generators/pcg64.html)
