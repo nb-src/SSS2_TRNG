@@ -3,6 +3,8 @@ name = "sss2-trng"
 version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
+    "ipykernel>=7.4.0",
+    "ipython>=9.19.1",
     "matplotlib>=3.11.2",
     "numpy>=2.4.6",
     "pandas>=3.1.2",
