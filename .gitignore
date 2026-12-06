@@ -236,3 +236,15 @@ pyrightconfig.json
 ## SSHFS mounts
 xilinx_mount/
 pynq_mount/
+
+## Collected data
+datasets/
+
+## Generated results
+results/
+
+## Temporary nist working dirs
+.nist-run.*/
+
+## Compiled test wrapper
+/testu01_file
