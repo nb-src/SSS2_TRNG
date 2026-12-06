@@ -1,3 +1,6 @@
 [submodule "suites/nist-sp800-90b"]
 	path = suites/nist-sp800-90b
 	url = https://github.com/usnistgov/SP800-90B_EntropyAssessment.git
+[submodule "suites/testu01-1.2.3"]
+	path = suites/testu01-1.2.3
+	url = https://github.com/umontreal-simul/TestU01-2009.git
