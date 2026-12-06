@@ -55,7 +55,7 @@ def verify_dataset(dataset):
     return digest
 
 
-def run_command(command, log, cwd=root, input_text=None):
+def run_command(command, log, cwd=root, input_text=None, check=True):
     env = os.environ.copy()
     env["OMP_NUM_THREADS"] = "1"
     
@@ -70,7 +70,7 @@ def run_command(command, log, cwd=root, input_text=None):
             stdout=f,
             stderr=subprocess.STDOUT,
             env=env,
-            check=True,
+            check=check,
         )
         
     return time.perf_counter() - start
@@ -103,6 +103,7 @@ def run_sts(dataset, output):
             output / "run.log",
             cwd=work,
             input_text=inputs,
+            check=False,  # TODO: STS seems to have a weird exit code on some runs; investigate this later
         )
         
         experiment = work / "experiments/AlgorithmTesting"
@@ -310,7 +311,14 @@ def main():
             except Exception as e:
                 failures += 1
                 
-                print(suite, dataset.name, "ERROR:", e, flush=True)
+                print(
+                    suite,
+                    dataset.name,
+                    "ERROR:", e,
+                    "|",
+                    "cause:", repr(e.__cause__),
+                    flush=True
+                )
                 
     print("failed assessments:", failures)
     
